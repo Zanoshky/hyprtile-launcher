@@ -366,7 +366,7 @@
   <dt>speed</dt><dd>a speed test: download, upload and ping, from Cloudflare</dd>
   <dt>uptime</dt><dd>your own sites, up or down this month</dd>
   <dt>hass</dt><dd>your Home Assistant, one tap away: lights, switches and readings. Your token stays on this phone, sealed. A plain http address is only asked on the wifi you set it up on, never on mobile data or another wifi; behind a VPN only a Tailscale style 100.64 address is asked.</dd>
-  <dt>people</dt><dd>your favourite people. Tap one to call or text.</dd>
+  <dt>people</dt><dd>the people you pick in Android's contact picker. Tap one to call or text.</dd>
   <dt>wifi</dt><dd>the wifi networks around you, their signal and channels</dd>
 </dl>
 <p>With pro, <code>icon pack</code> (menu, <code>home and apps</code>) uses any icon pack app you have for the dock, shelves and apps, and a hold on an app lets you <code>change icon</code> to any icon from any pack. <code>icon size</code> helps packs that draw small.</p>
@@ -425,7 +425,7 @@
 <p>Swipe up from the lower half of the screen. Start typing, and fuzzy search finds the app. Apps are listed most opened first; switch to a to z in the menu, <code>home and apps</code>, <code>app order</code>.</p>
 <p>A swipe that starts on a window that scrolls, like apps, scrolls that window instead. Every list glides on after a flick, and a touch stops it.</p>
 <p>Turn on <code>open the only match</code> in <code>home and apps</code>, and the app opens by itself once your typing leaves just one.</p>
-<p>With pro, <code>contacts in search</code>: type a name in rofi to call or text. Off until you turn it on.</p>
+<p>With pro, <code>contacts in search</code>: type a name in rofi to call or text the people you picked. Turned on, it opens Android's contact picker; <code>chosen people</code> adds more or removes them. Hyprtile never reads your other contacts.</p>
 
 </section>
 
@@ -721,7 +721,7 @@
 </dl>
 <h3>system</h3>
 <dl class="keys">
-  <dt>home and apps</dt><dd>top bar, status bar, app dock, rotation, app order, open the only match, loop pages, app view tabs, apps open on, contacts in search (pro), pull down, notifications, lock gesture, notification badges, quick actions (one list of switches that flip in place), real visualizer, hidden apps, private space (shown or hidden, Android 15 and later), app shelf labels, icon pack, icon size, hide passwords, how windows share the page, top bar items, lock layout, link devices, text editor, editor look</dd>
+  <dt>home and apps</dt><dd>top bar, status bar, app dock, rotation, app order, open the only match, loop pages, app view tabs, apps open on, contacts in search and chosen people (pro), pull down, notifications, lock gesture, notification badges, quick actions (one list of switches that flip in place), real visualizer, hidden apps, private space (shown or hidden, Android 15 and later), app shelf labels, icon pack, icon size, hide passwords, how windows share the page, top bar items, lock layout, link devices, text editor, editor look</dd>
   <dt>clock and weather</dt><dd>clock, units, weather places, calendar app</dd>
   <dt>lock screen and saver</dt><dd><a href="#lock">lock screen</a> and <a href="#saver">screen saver</a></dd>
   <dt>tour and gestures</dt><dd>tour, gestures, setup guide</dd>
@@ -822,7 +822,6 @@
   <dt>calendar</dt><dd>the calendar windows read your events on the phone, nothing is written</dd>
   <dt>notification access</dt><dd>the notifications window, badges and the music controls. Read on the phone, never sent.</dd>
   <dt>microphone</dt><dd>only for real audio bars in cava and cliamp: it reads how loud the music is. Nothing is recorded, kept or sent.</dd>
-  <dt>contacts</dt><dd>only for contacts in search (pro). Never saved or sent.</dd>
   <dt>camera</dt><dd>only to scan a 2fa QR code (pro). No picture is kept.</dd>
   <dt>nearby devices</dt><dd>the devices window (pro): names and battery of paired gear. It never scans.</dd>
   <dt>health and activity</dt><dd>the health window (pro) and steps on the lock screen, read only</dd>
