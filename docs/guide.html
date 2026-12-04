@@ -411,6 +411,12 @@
 </dl>
 <h3 id="pulldown">Pull down</h3>
 <p>Menu, <code>home and apps</code>, <code>pull down</code> picks what a pull down from the top part of home opens: the <code>hyprtile panel</code>, <code>android notifications</code>, <code>quick settings</code>, <code>app search</code>, <code>nothing</code>, or <code>open an app</code> you pick. Over a list that scrolls, the list comes first.</p>
+<p id="twostep">The pull down has two steps. The first pull opens a short sheet: the clock, six round toggles and your notifications. Pull again for everything. Switch it off with <code>two step pull</code> in the same menu, or <code>two_step = false</code> in <code>sheet { }</code>. People who update get it switched on once, along with the toggle arrows, notification tabs and snooze below, and each can be turned off again.</p>
+<dl class="keys">
+  <dt>toggles</dt><dd>four looks: <code>tiles</code>, <code>pills</code>, <code>rings</code> and <code>list</code>, set with <code>toggles_style</code>. <code>toggles_columns</code> is auto or 3 to 5 across, and <code>toggles_rows</code> is all, or 1 to 3 rows with a more row for the rest. Tiles are at most 72 dp tall so notifications get more room, and on a short phone the toggles window shrinks and scrolls instead of disappearing. Edit in place: tap the cross to remove a toggle, add one from the tray, and drag to reorder. That writes <code>toggles_pick</code>. With <code>toggles_mark</code> a small arrow marks a tile that only opens an Android panel.</dd>
+  <dt>notifications</dt><dd><code>notifications_tabs</code> adds tabs for all, people, alerts and quiet over the list. <code>notifications_snooze</code> adds a snooze 1h button on each card that is not quiet. Both are in the window menu.</dd>
+  <dt>brightness</dt><dd>the brightness toggle shows the true percent on phones whose scale does not end at 255, as some Xiaomi phones do.</dd>
+</dl>
 <p>The hyprtile panel is a full screen pull down of windows you pick. The same menu sets it up:</p>
 <dl class="keys">
   <dt>sheet clock</dt><dd>the clock big, small or off</dd>
