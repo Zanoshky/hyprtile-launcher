@@ -96,7 +96,7 @@
   <dt>tap a window</dt><dd>use it. Every window is live.</dd>
   <dt>double tap a window</dt><dd>full screen. Double tap again to tile it back.</dd>
   <dt>hold a window, drag</dt><dd>in edit mode: move. The middle of a window swaps, its edge splits it, empty space moves it.</dd>
-  <dt>hold a window, let go</dt><dd>the window menu: size, move, replace, move to a page, remove</dd>
+  <dt>hold a window, let go</dt><dd>the window menu: shows, look, options, place, remove, home screen</dd>
   <dt>hold an empty spot</dt><dd>edit mode. The strip on top has add, looks, pages, menu, lock and done.</dd>
   <dt>tap + or + add</dt><dd>add a window. It lands at its own size, half the page at most.</dd>
   <dt>drag a gap or an edge</dt><dd>in edit mode: resize. Windows on both sides follow.</dd>
@@ -171,7 +171,7 @@
 
 <section class="tile " id="edit" aria-labelledby="edit-h"><div class="title" aria-hidden="true">08</div><h2 id="edit-h">Edit mode</h2>
 
-<p>Hold an empty spot, or tap <code>edit home screen</code> in the window menu or the main menu. The strip on top reads:</p>
+<p>Hold an empty spot, or tap <code>edit home screen</code> under <code>home screen ›</code> in the window menu, or in the main menu. The strip on top reads:</p>
 <dl class="keys">
   <dt>+ add</dt><dd>add a window</dd>
   <dt>looks</dt><dd>whole looks, a picture of each. See <a href="#presets">looks</a>.</dd>
@@ -195,7 +195,7 @@
 </ol>
 <p>A new window opens at its own size and never takes more than half the page.</p>
 <h3 id="replace">Replace with</h3>
-<p>Hold a window, let go, and tap <code>replace with</code>. The same sheet opens, with every other window's live preview. The window you replace is pictured at the top with a <code>now</code> tag, and each row says <code>swap</code>. Tap one and it takes the same place and size. Pro kinds open the pro menu without pro.</p>
+<p>Hold a window, let go, tap <code>place ›</code> and then <code>replace with</code>. The same sheet opens, with every other window's live preview. The window you replace is pictured at the top with a <code>now</code> tag, and each row says <code>swap</code>. Tap one and it takes the same place and size. Pro kinds open the pro menu without pro.</p>
 <h3 id="androidwidgets">Android widgets</h3>
 <p>With <a href="#pro">pro</a>, pick <b>android widget</b> in the sheet. The chooser is a gallery: each app is a heading, and each of its widgets is a card with the picture the app ships for it (or the app's icon when it ships none), its name and the size it opens at. From <code>replace with</code>, a widget takes the window's place and size, and one widget can replace another. Some widgets ask you to set them up first.</p>
 
@@ -208,8 +208,8 @@
   <li><b>Move:</b> hold a window and drag it to empty space.</li>
   <li><b>Swap:</b> drop it on the middle of another window.</li>
   <li><b>Split:</b> drop it near another window's edge to share that space.</li>
-  <li><b>Size:</b> in edit mode drag an edge handle, or use the window menu, <code>size ›</code>: wider, narrower, taller, shorter.</li>
-  <li><b>By taps only:</b> the window menu has <code>move</code> with a spots list and <code>size ›</code>, so nothing needs a drag.</li>
+  <li><b>Size:</b> in edit mode drag an edge handle. The window menu shows the size in <code>place ›</code>.</li>
+  <li><b>By taps only:</b> the window menu, <code>place ›</code>, <code>rearrange</code> picks the window up. Tap a free spot or another window and it goes there.</li>
 </ul>
 <p>While you drag, the drop is named: "swap", "split 2x2", or the size.</p>
 <p><b>Landscape.</b> Turn the phone and a free page fits the screen. Edit it in landscape and it keeps its own landscape layout, while portrait stays as it was. <code>rotation</code> in <code>home and apps</code> steps through follow phone, portrait, landscape and always turns.</p>
@@ -223,7 +223,7 @@
   <li><b>Drag a gap</b> between two windows in edit mode to resize. Every window on both sides follows, and the split snaps to the middle with a tick.</li>
   <li><b>Double tap a gap</b> in edit mode to flip that split: side by side or stacked.</li>
   <li><b>Double tap a window</b> for full screen, and again to tile it back.</li>
-  <li><b>reset splits</b> in the window menu puts sizes and flips back.</li>
+  <li><b>reset splits</b> in the window menu, under <code>home screen ›</code>, puts sizes and flips back.</li>
 </ul>
 <p>Each workspace keeps its own sizes.</p>
 
@@ -231,19 +231,27 @@
 
 <section class="tile " id="winmenu" aria-labelledby="winmenu-h"><div class="title" aria-hidden="true">12</div><h2 id="winmenu-h">The window menu</h2>
 
-<p>Hold a window and let go. The menu starts with <code>what it shows</code>: an on or off row for each part of that window. Every window has a few parts on out of the box. Turn them all off and one big reading fills the box, like the temperature or the time. Then come rows for that window kind, like <code>radio ›</code> on cliamp or <code>album art blur</code> on cliamp and cava. Then:</p>
+<p>Hold a window and let go. Every window gets the same short menu, so you learn it once. Rows that a window does not need are left out.</p>
 <dl class="keys">
-  <dt>size, move</dt><dd>on free pages</dd>
-  <dt>replace with</dt><dd>turn this window into any other kind, or an Android widget, in the same place and size. See <a href="#replace">replace with</a>.</dd>
-  <dt>move to workspace</dt><dd>send it to another page, or a new one</dd>
-  <dt>fullscreen</dt><dd>same as a double tap</dd>
-  <dt>flip split</dt><dd>where two windows share a split</dd>
-  <dt>reset splits</dt><dd>on tiled pages: sizes and flips back</dd>
-  <dt>add a window</dt><dd>the picker</dd>
-  <dt>edit home screen</dt><dd>edit mode</dd>
-  <dt>remove</dt><dd>remove the window, with undo for 6 seconds</dd>
-  <dt>menu</dt><dd>the main menu, shown when the bar is hidden</dd>
+  <dt>shows ›</dt><dd>reads <code>all</code> or <code>3 of 5</code>: how many things the window shows. It opens two groups, <code>on the window</code> (each part, one switch each) and <code>motion</code> (its animations). <code>show everything</code> comes last, and only while something is hidden. Turn every part off and one big reading fills the box, like the temperature or the time.</dd>
+  <dt>look ‹ x ›</dt><dd>the window's one look, like the spectrum on cliamp or the style on cava. Tap to step on, or tap the left side to step back. Some windows have no look, and then the row is not there.</dd>
+  <dt>options N ›</dt><dd>every other setting this kind of window has, like <code>radio ›</code> on cliamp or <code>apps per row</code> on the shelf. The line under it names the first three.</dd>
+  <dt>one row per action</dt><dd>things the window does, like <code>refresh</code>, <code>reset</code> or <code>clear</code>, each with ↵. A fetch row reads <code>refresh</code>. A few read <code>reset</code> or <code>clear</code>.</dd>
+  <dt>place ›</dt><dd>reads the size and the workspace, like <code>2x3 · workspace 1 ›</code>. The size shows on free pages. It opens <code>rearrange</code>, <code>move to workspace</code> and <code>replace with</code>, below.</dd>
+  <dt>remove ✗</dt><dd>remove the window, with undo for 6 seconds</dd>
+  <dt>home screen ›</dt><dd>things about the page, not the window: <code>add a window</code>, <code>edit home screen</code>, <code>lock layout</code>, <code>fullscreen</code>, <code>flip split</code> where two windows share a split, <code>reset splits</code> on tiled pages (sizes and flips back), <code>customize</code>, and <code>menu</code> when the bar is hidden.</dd>
 </dl>
+<h3 id="winplace">Place</h3>
+<ul class="dots">
+  <li><b>rearrange:</b> edit mode opens with the window picked up. Drag it, or just tap where it goes: a free spot, or another window. No drag is needed.</li>
+  <li><b>move to workspace:</b> pick another page, or a new one.</li>
+  <li><b>replace with:</b> turn this window into any other kind, or an Android widget, in the same place and size. See <a href="#replace">replace with</a>.</li>
+</ul>
+<h3 id="winfocus">Where the menu opens</h3>
+<p>The menu opens as a sheet on the other side of the window from where it sits, and it is only as tall as its rows. Its sides line up with the window borders. The rest of the screen blurs, so only the window you are editing stays sharp, and you see it change as you tap. A tap outside the sheet closes it. The title's ‹ goes up one menu.</p>
+<p>Changing a row keeps the menu open where you are, so you can change the next one. A row that opens something else, like <code>replace with</code>, <code>remove</code> or <code>rearrange</code>, closes it.</p>
+<h3 id="winsettings">All windows in settings</h3>
+<p>Open the menu, <code>customize</code>, <code>windows</code>. It lists every kind of window, and each page has the same look, options and motion rows as the window's own menu, even for a window you have not added. Settings search finds these rows by their path, like <code>windows › clock</code>. Each change is a line in <code>hyprtile.conf</code>, see <a href="#conf">window settings in hyprtile.conf</a>.</p>
 
 </section>
 
@@ -382,8 +390,8 @@
 <ul class="dots">
   <li><b>Add an app:</b> tap a <code>+</code> on the shelf and pick from <code>add to the shelf</code>. Type to find one.</li>
   <li><b>Open an app:</b> tap its icon.</li>
-  <li><b>Change the shelf:</b> hold an app and let go. The window menu starts with <code>open</code>, <code>change app ›</code>, <code>move left</code>, <code>move right</code> and <code>remove from shelf</code>, then <code>apps on the shelf ›</code> and <code>labels</code>.</li>
-  <li><b>Size:</b> <code>size ›</code> in the same menu, or the edge handles in edit mode. A smaller shelf keeps the apps it cannot show for when it grows.</li>
+  <li><b>Change the shelf:</b> hold an app and let go. The window menu has <code>change app</code> and <code>remove from shelf</code> as rows of their own. <code>open</code>, <code>move left</code>, <code>move right</code>, <code>apps on the shelf ›</code>, <code>labels</code> and <code>apps per row</code> are under <code>options</code>.</li>
+  <li><b>Size:</b> the edge handles in edit mode. A smaller shelf keeps the apps it cannot show for when it grows.</li>
   <li><b>Labels:</b> auto, on or off. Auto shows names when there is room. The same row is in the menu, <code>home and apps</code>, <code>app shelf labels</code>.</li>
 </ul>
 <p>The icons follow the dock's <code>icons</code> style: color, theme or mono. TalkBack reads "app shelf, 4 apps, 4 by 1" and each app by name, and <code>apps on the shelf</code> lets you reorder by taps.</p>
@@ -392,7 +400,7 @@
 
 <section class="tile " id="school" aria-labelledby="school-h"><div class="title" aria-hidden="true">13b</div><h2 id="school-h">School holidays</h2>
 <p>The <b>holidays</b> window shows school breaks next to the public holidays. The dates come from OpenHolidays, for about 36 countries, per country and per zone: a German state, a French zone, a Swiss canton, a Belgian community or a Dutch region. They are fetched once a month and kept on the phone. While school is out, the big number gives way to "school's out", with a ring that fills as the break goes and the day school starts again.</p>
-<p>Hold the window and let go. After <code>country</code> and <code>region</code> come the school rows:</p>
+<p>Hold the window, let go and open <code>options</code>. After <code>country</code> and <code>region</code> come the school rows:</p>
 <dl class="keys">
   <dt>school holidays</dt><dd><code>with holidays</code> (the default), <code>only school</code> or <code>off</code>. Step it with ‹ and ›.</dd>
   <dt>school zone</dt><dd>where your school is. <code>pick for me</code> guesses from your region; a long list opens with the keyboard, so type to find yours. A country with one set of dates says <code>whole country</code>, and a country the feed lacks says <code>not in the feed</code>.</dd>
@@ -400,7 +408,7 @@
   <dt>your breaks</dt><dd>the breaks you typed, by date. Tap one to remove it.</dd>
   <dt>refresh now</dt><dd>asks the feeds again</dd>
 </dl>
-<p>In <code>what it shows</code>, <code>school breaks in the list</code>, <code>school band on the month</code> and <code>school bars on the strip</code> turn each part on or off. Each break gets its own art: a summer sun, autumn leaves, a tree, a ski slope or a spring flower. The same breaks show in a holidays window on the <a href="#lockwins">lock screen</a> and in the holidays <a href="#lockstat">stat wallpaper</a>, from one shared fetch.</p>
+<p>In <code>shows</code>, <code>school breaks in the list</code>, <code>school band on the month</code> and <code>school bars on the strip</code> turn each part on or off. Each break gets its own art: a summer sun, autumn leaves, a tree, a ski slope or a spring flower. The same breaks show in a holidays window on the <a href="#lockwins">lock screen</a> and in the holidays <a href="#lockstat">stat wallpaper</a>, from one shared fetch.</p>
 </section>
 
 <section class="tile " id="notifs" aria-labelledby="notifs-h"><div class="title" aria-hidden="true">14</div><h2 id="notifs-h">Notifications and pull down</h2>
@@ -414,7 +422,7 @@
 <p id="twostep">The pull down has two steps. The first pull opens a short sheet: the clock, six round toggles and your notifications. Pull again for everything. Switch it off with <code>two step pull</code> in the same menu, or <code>two_step = false</code> in <code>sheet { }</code>. People who update get it switched on once, along with the toggle arrows, notification tabs and snooze below, and each can be turned off again.</p>
 <dl class="keys">
   <dt>toggles</dt><dd>four looks: <code>tiles</code>, <code>pills</code>, <code>rings</code> and <code>list</code>, set with <code>toggles_style</code>. <code>toggles_columns</code> is auto or 3 to 5 across, and <code>toggles_rows</code> is all, or 1 to 3 rows with a more row for the rest. Tiles are at most 72 dp tall so notifications get more room, and on a short phone the toggles window shrinks and scrolls instead of disappearing. Edit in place: tap the cross to remove a toggle, add one from the tray, and drag to reorder. That writes <code>toggles_pick</code>. With <code>toggles_mark</code> a small arrow marks a tile that only opens an Android panel.</dd>
-  <dt>notifications</dt><dd><code>notifications_tabs</code> adds tabs for all, people, alerts and quiet over the list. <code>notifications_snooze</code> adds a snooze 1h button on each card that is not quiet. Both are in the window menu.</dd>
+  <dt>notifications</dt><dd><code>notifications_tabs</code> adds tabs for all, people, alerts and quiet over the list. <code>notifications_snooze</code> adds a snooze 1h button on each card that is not quiet. Both are in the notifications window, under <code>options</code>.</dd>
   <dt>brightness</dt><dd>the brightness toggle shows the true percent on phones whose scale does not end at 255, as some Xiaomi phones do.</dd>
 </dl>
 <p>The hyprtile panel is a full screen pull down of windows you pick. The same menu sets it up:</p>
@@ -501,11 +509,11 @@
 <h3>cliamp</h3>
 <p>The music window, styled after cliamp by Bjarne Øverli (MIT): track and artist, time, Playing or Paused, a block spectrum, a seek bar, three keys and the playlist when the player shares one. Keys follow what the player allows. Tap a playlist row to jump to it.</p>
 <p>More than one player? Swipe the track line or the <code>[app]</code> tag sideways to switch players. Tap the tag to open that app, and hold it for the list of players. Hyprtile stays on the app you last started, even between songs.</p>
-<p>Hold the window and let go for <code>real visualizer</code>, <code>spectrum</code>, <code>music source</code>, <code>queue</code> and <code>radio ›</code>. <code>album art</code> puts the cover behind the player, and <code>album art blur</code> sets it sharp, light or soft. cava has the same two rows.</p>
+<p>Hold the window and let go. <code>look</code> steps through the spectrum styles. Under <code>options</code> are <code>real visualizer</code>, <code>music source</code>, <code>queue</code> and <code>radio ›</code>. <code>album art</code> puts the cover behind the player, and <code>album art blur</code> sets it sharp, light or soft. cava has the same two rows.</p>
 <h3>Radio</h3>
 <p>cliamp radio is built in: Lofi, Synthwave, EDM, Chiptunes, Amiga, NCS House, Dubstep, Drum and Bass, Trap, Phonk, Chill and more. Pick a station, see the song title as it plays, and step stations with next and previous. Radio by cliamp, radio.cliamp.stream. It connects only while a station plays.</p>
 <h3>cava</h3>
-<p>A visualizer in seven styles: bars, blocks, mirror, wave, radial, term and dots. cava shows only the sound; turn on the track and play keys in <code>what it shows</code>. Colors run vertical, across or mono. The window menu has <code>cava look ›</code>, <code>music source</code> and <code>go to player</code>. Swipe cava sideways to switch players, or hold its title for the list.</p>
+<p>A visualizer in seven styles: bars, blocks, mirror, wave, radial, term and dots. cava shows only the sound; turn on the track and play keys in <code>shows</code>. Colors run vertical, across or mono. <code>look</code> steps through the styles, <code>music source</code> is under <code>options</code>, and <code>go to player</code> is a row of its own. Swipe cava sideways to switch players, or hold its title for the list.</p>
 <h3>The real visualizer</h3>
 <p>Turn on <code>real visualizer</code> in the menu, <code>home and apps</code>. Android asks for the microphone, because that permission reads the sound the phone plays. Only the loudness per band is read; nothing is kept or sent. Some players keep their sound private, and then the window says "no audio from this player".</p>
 
@@ -707,7 +715,7 @@
 </section>
 <section class="tile " id="settings" aria-labelledby="settings-h"><div class="title" aria-hidden="true">23</div><h2 id="settings-h">The menu</h2>
 
-<p>There is one main menu, the door to every setting. Hold an empty spot and tap <code>menu</code> on the strip, or tap <code>≡</code> on the bar when it shows. With the bar hidden, the window menu has a <code>menu</code> row too. The rows, top down:</p>
+<p>There is one main menu, the door to every setting. Hold an empty spot and tap <code>menu</code> on the strip, or tap <code>≡</code> on the bar when it shows. With the bar hidden, <code>home screen ›</code> in the window menu has a <code>menu</code> row too. The rows, top down:</p>
 <dl class="keys">
   <dt>finish setup</dt><dd>only while the first setup steps are not done, with how many are left. See <a href="#setupguide">the setup guide</a>.</dd>
   <dt>search settings</dt><dd>find any row as you type</dd>
@@ -800,7 +808,7 @@
 <ul class="dots">
   <li>Touch targets are at least 48dp, even on a window drawn zoomed out.</li>
   <li>TalkBack reads menu rows, picker rows, the edit strip, handles and every window. A double tap on a window opens its menu.</li>
-  <li>Nothing in placement needs a drag: the size and spots menus do it all by taps.</li>
+  <li>Moving needs no drag: <code>rearrange</code> in the window menu picks a window up and you tap where it goes, and the add a window sheet has <code>spots ›</code>.</li>
   <li>The glass under text keeps a 7:1 contrast. Themes keep their original colours.</li>
   <li>The clock is lifted to 3:1 against the wallpaper under it, the rule for large text.</li>
   <li>The system font size is honoured: windows zoom with it.</li>
