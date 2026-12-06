@@ -39,10 +39,11 @@
 
 <p>The first start has three screens, one choice each. The title tells you where you are, like <code>1 of 3 · pick your look</code>.</p>
 <ol class="steps">
-  <li><code>pick your look</code>: every look as a card, in four groups. Tap one and your home changes behind the screen. Then <code>next ›</code>.</li>
+  <li><code>pick your look</code>: four looks as cards: midnight bloom, pastel haze, night launch and neon hyper. Tap one and your home changes behind the screen. Then <code>next ›</code>.</li>
   <li><code>pick your pages</code>: the free <a href="#ready">ready workspaces</a> as cards. Tick up to three; at a glance and music are ticked to begin with. They take the place of the starter pages. Untick them all and you get <code>keep the starter pages ›</code>.</li>
   <li><code>make it your home</code>: tap <code>make it my home</code> and pick Hyprtile when Android asks which app opens on home. Then <code>take the tour ›</code>, or <code>later, take the tour ›</code>.</li>
 </ol>
+<p id="firsthint">Since 3.22 a new install starts on the look <b>midnight bloom</b>, and the sample pages leave empty rows, so there is room to hold and to add windows. Until you have opened the main menu 3 times, the biggest empty space shows a glass pill, <code>menu and settings</code>, with <code>hold empty space to edit your home</code> under it. Tap the pill to open the main menu. This is only for new installs: people who update keep their pages and never see it.</p>
 <p>Each screen has <code>‹ back</code>. The first run asks for no permission. Location, calendar and notification access are asked the first time a window needs them. People who update from an older Hyprtile never see the first run and keep their pages.</p>
 <h3 id="setupguide">The setup guide</h3>
 <p>While the first steps are not done, the main menu starts with <code>finish setup</code>, with how many are left. The setup guide has 8 steps; the first three count for <code>finish setup</code>. Tap a step to open its page. Done steps show a tick.</p>
@@ -68,19 +69,16 @@
 
 <section class="tile " id="tour" aria-labelledby="tour-h"><div class="title" aria-hidden="true">04</div><h2 id="tour-h">The tour and the cheat sheet</h2>
 
-<p>The tour starts by itself at the end of the first run. It has 8 steps on your real desktop, and edit mode comes first, since the layout is locked outside it:</p>
+<p>The tour starts by itself at the end of the first run. Since 3.22 it has 5 steps on your real desktop, and it starts with the menu:</p>
 <ol class="steps">
   <li><code>hold an empty spot</code>: edit mode. Keep your finger still until it buzzes.</li>
-  <li><code>tap + add</code>: pick a window. It lands in free space at its own size. Hold one and drag it out to drop it where you like.</li>
-  <li><code>drag a window</code>: drop it in the middle of another to swap, on its edge to split, or on free space to move it.</li>
-  <li><code>drag a gap or an edge</code>: resize. The windows beside it follow.</li>
+  <li><code>tap menu</code>: tap <code>menu</code> on the strip. Settings, looks and pages live there. Close it to go on.</li>
   <li><code>tap done</code>: done saves the layout, and outside edit mode nothing moves by accident.</li>
   <li><code>swipe sideways</code>: move between pages.</li>
-  <li><code>double tap a window</code>: it fills the screen. Double tap again to tile it back.</li>
   <li><code>swipe up from the bottom</code>: find an app. Type to filter, tap to launch.</li>
 </ol>
 <p>A ghost finger acts each one out on your own windows, and a step is done when you do it yourself. The card has back, skip and end. TalkBack hears each step.</p>
-<p>The end card, <code>tour done</code>, offers the <code>gesture cheat sheet</code>, and <code>undo the tour</code> if the tour changed your layout.</p>
+<p>The end card, <code>tour done</code>, offers the <code>gesture cheat sheet</code>, and <code>undo the tour</code> if the tour changed your layout. Since 3.23, ending the tour early takes you home, and leaves edit mode if the tour turned it on.</p>
 <p>The <code>gestures</code> cheat sheet lists every gesture with what it does and how. Find both in the menu under <code>tour and gestures</code>, or type <code>tour</code> or <code>gestures</code> in the terminal.</p>
 
 </section>
@@ -251,7 +249,7 @@
 <p>The menu opens as a sheet on the other side of the window from where it sits, and it is only as tall as its rows. Its sides line up with the window borders. The rest of the screen blurs, so only the window you are editing stays sharp, and you see it change as you tap. A tap outside the sheet closes it. The title's ‹ goes up one menu.</p>
 <p>Changing a row keeps the menu open where you are, so you can change the next one. A row that opens something else, like <code>replace with</code>, <code>remove</code> or <code>rearrange</code>, closes it.</p>
 <h3 id="winsettings">All windows in settings</h3>
-<p>Open the menu, <code>customize</code>, <code>windows</code>. It lists every kind of window, and each page has the same look, options and motion rows as the window's own menu, even for a window you have not added. Settings search finds these rows by their path, like <code>windows › clock</code>. Each change is a line in <code>hyprtile.conf</code>, see <a href="#conf">window settings in hyprtile.conf</a>.</p>
+<p>Open the menu, <code>settings</code>, <code>windows</code>. It lists every kind of window, and each page has the same look, options and motion rows as the window's own menu, even for a window you have not added. Settings search finds these rows by their path, like <code>windows › clock</code>. Each change is a line in <code>hyprtile.conf</code>, see <a href="#conf">window settings in hyprtile.conf</a>.</p>
 
 </section>
 
@@ -458,14 +456,14 @@
   <dt>clear</dt><dd>clear the screen</dd>
   <dt>t ls</dt><dd>run a command in your Termux (see below)</dd>
 </dl>
-<p>Under <code>customize</code>, <code>for ricers</code>, <code>kitty</code> you set its text size, cursor (block, bar or underline), blink, how many lines it keeps and whether it opens with fetch or clear.</p>
+<p>Under <code>settings</code>, <code>for ricers</code>, <code>kitty</code> you set its text size, cursor (block, bar or underline), blink, how many lines it keeps and whether it opens with fetch or clear.</p>
 
 </section>
 
 <section class="tile " id="termux" aria-labelledby="termux-h"><div class="title" aria-hidden="true">16b</div><h2 id="termux-h">Termux scripts</h2>
 
 <p>Early access: Insiders have it now, and from 1 February 2027 it is part of pro. Hyprtile does not bring Linux with it. It asks your own Termux to run a command and shows what comes back. Use the Termux from F-Droid or GitHub: the Google Play one cannot take commands from other apps.</p>
-<ol class="steps"><li>Open the menu, <code>customize</code>, <code>for ricers</code>, <code>termux</code>.</li><li><code>get termux</code> if you have none.</li><li><code>turn on commands</code> copies one line and opens Termux. Paste it there and press enter.</li><li><code>allow hyprtile</code>, then <code>test</code>. It says ok when all is ready.</li></ol>
+<ol class="steps"><li>Open the menu, <code>settings</code>, <code>for ricers</code>, <code>termux</code>.</li><li><code>get termux</code> if you have none.</li><li><code>turn on commands</code> copies one line and opens Termux. Paste it there and press enter.</li><li><code>allow hyprtile</code>, then <code>test</code>. It says ok when all is ready.</li></ol>
 <p>Then type <code>t</code> and a command in kitty, like <code>t ls</code>. Or add a <b>script</b> window: pick a script from <code>~/.shortcuts</code> (the folder Termux:Widget uses) or type a command. It shows what the script prints, colours and all, and runs it again on a timer while it is on screen. Hold it for its menu: run every, name, text size, start at the top or the end, time out, and which parts it shows. Drag to scroll.</p>
 <p>Seven ready widgets (bar, btop, weather, ping, colours, calendar and crypto) install with one line from <a href="https://termux.zanoski.com/widgets">termux.zanoski.com/widgets</a>. The whole setup is at <a href="https://termux.zanoski.com">termux.zanoski.com</a>. Android hides cpu load and uptime from apps, so scripts that read them show nothing; memory, disk, network and anything from the web work.</p>
 <p>Only apps you allow can send commands to Termux, and only after you turn commands on. Hyprtile runs only what you type in kitty or set in a script window, and nothing leaves your phone.</p>
@@ -549,25 +547,44 @@
   <dt>feel</dt><dd>haptics, scroll ticks, try every effect, pomodoro on time</dd>
 </dl>
 <h3 id="presets">Looks</h3>
-<p>Menu, <code>looks</code> holds 78 whole looks, as cards in seven groups: mesh, whole builds, top rices, calm, neon, editor themes and light. One tap changes the whole look: wallpaper, colours, glass, borders, fonts and clock. Your windows stay, and <code>your own look</code> at the end brings back the conf and wallpaper you had before trying these. Each card shows the look painted for real. A look built on a pro theme shows a pro tag, and without pro a tap opens the pro menu. 23 are pro, among them classy black, liquid glass, black and gold, and vice city. The six mesh looks are free.</p>
-<p>The six mesh looks lead the list, each with its own free theme, a drifting gradient wallpaper, few calm windows and one accent. Pastel haze is what a fresh install wears. Light ones: pastel haze, peach fizz and mono ink. Dark ones: midnight bloom, mint frost and onyx gold. The light looks frame the clock, and the terminal wears the look's own colours. A mesh look from an older version is swapped for the closest of the six.</p>
-<p>Then the painted looks:</p>
+<p>Menu, <code>looks</code> holds 30 whole looks, as cards in five groups: mesh, whole builds, top rices, calm and neon. One tap changes the whole look: wallpaper, colours, glass, borders, fonts and clock. Your windows stay, and <code>your own look</code> at the end brings back the conf and wallpaper you had before trying these. Each card shows the look painted for real. A look built on a pro theme shows a pro tag, and without pro a tap opens the pro menu. 7 are pro: earthrise, vice city, synthwave 84, hackerman, crt boot, flexoki paper and neon canal. The five mesh looks are free.</p>
+<p id="cutlooks">Since 3.24 there are 30 looks, down from 78: one per scene, none alike. A look you had that was cut stays on as your own look, shown under <code>your own</code> in <code>looks</code>, so nothing changes on your home. All the themes and all the wallpaper scenes are still in their own pickers, so you can build any of the old combinations by hand.</p>
+<p>The five mesh looks lead the list, each with its own free theme, a drifting gradient wallpaper, few calm windows and one accent. Midnight bloom is what a fresh install wears since 3.22. Light ones: pastel haze and peach fizz. Dark ones: midnight bloom, mint frost and onyx gold. A mesh look from an older version is swapped for the closest one kept.</p>
+<p>Then the whole builds, which change borders, glass, corners, fonts and the clock, not only the colours:</p>
 <dl class="keys">
-  <dt>classy black</dt><dd>pure black, hairline white borders, a thin clock (pro)</dd>
-  <dt>liquid glass</dt><dd>clear white glass over a flowing colour field (pro)</dd>
-  <dt>cream and forest</dt><dd>cream paper, forest green ink and silk, a serif clock</dd>
-  <dt>deep forest</dt><dd>forest green night, cream silk, brass borders</dd>
-  <dt>eink paper</dt><dd>grey ink on still paper, nothing glows or moves. Every window prints in ink only, and the weather holds still.</dd>
-  <dt>latte paper</dt><dd>catppuccin latte on a light honeycomb</dd>
-  <dt>black and gold</dt><dd>gold borders round a black hole (pro)</dd>
-  <dt>tokyo rain</dt><dd>wet neon alleys, live weather on</dd>
-  <dt>area 51 cat</dt><dd>new, by Bro8302, shared on Reddit: a saucer lifts cats out of the pines, sunset theme, clear glass at 30 percent, no borders and no glow</dd>
-  <dt>vice city</dt><dd>miami pink and teal, palms at sunset, heavy type (pro)</dd>
-  <dt>rgb glow</dt><dd>a rainbow border on true black, every window lit</dd>
+  <dt>floating</dt><dd>no borders, clear glass and wide air over a lone tree at night</dd>
+  <dt>paper</dt><dd>ink on paper, a bare tree, thin dark lines and a serif clock</dd>
+  <dt>neon</dt><dd>thick pink to cyan borders that glow on every window</dd>
+  <dt>minimal</dt><dd>grey pines, no borders, no bar, a thin clock and lots of air</dd>
 </dl>
-<p>Then the looks from the ricing scene: neon hyper, night city, aurora glass, outrun drive, deep space, vapor dream, blood moon, toxic circuit, glacier, oled void, sakura, mocha cozy, dracula, github dark, one dark, monokai, gruvbox retro, nord lights, event horizon, warp drive, the deep, honeycomb, digital rain, field map, hanami, polygon dusk and vice beach.</p>
+<p>Then the top rices, set up like the Hyprland and Omarchy favourites:</p>
+<dl class="keys">
+  <dt>latte paper</dt><dd>catppuccin latte on a light honeycomb</dd>
+  <dt>night launch</dt><dd>the milky way, tokyo night colours</dd>
+  <dt>arctic night</dt><dd>cold ice and snow in nord</dd>
+  <dt>night highway</dt><dd>Tokyo Night blues and neon</dd>
+  <dt>rainy window</dt><dd>soft purple and warm lamp</dd>
+  <dt>crt boot</dt><dd>green on black (pro)</dd>
+  <dt>neon canal</dt><dd>neon canal in the rain (pro)</dd>
+  <dt>mocha cozy</dt><dd>warm catppuccin over the stars</dd>
+  <dt>oled void</dt><dd>true black, only the windows glow</dd>
+  <dt>synthwave 84</dt><dd>neon pink and cyan on the sunset grid (pro)</dd>
+  <dt>hackerman</dt><dd>green on black, falling glyphs, square tiles (pro)</dd>
+  <dt>flexoki paper</dt><dd>flexoki ink on a light paper map (pro)</dd>
+</dl>
+<p>Then the calm looks: <b>earthrise</b> (earth over the moon, black and blue, pro) and <b>aurora glass</b> (clear glass under green lights, a thin clock).</p>
+<p>And the neon looks, with glow, gradients and bold type:</p>
+<dl class="keys">
+  <dt>vice city</dt><dd>miami pink and teal, palms at sunset, heavy type (pro)</dd>
+  <dt>neon hyper</dt><dd>violet night, four colour borders</dd>
+  <dt>night city</dt><dd>yellow and red neon over a skyline</dd>
+  <dt>warp drive</dt><dd>stars streaming past, every window lit</dd>
+  <dt>blood moon</dt><dd>red peaks, sharp corners, a serif clock</dd>
+  <dt>polygon dusk</dt><dd>faceted peaks at dusk, the real rain and snow</dd>
+  <dt>area 51 cat</dt><dd>by Bro8302, shared on Reddit: a saucer lifts cats out of the pines</dd>
+</dl>
 <div class="pair"><figure><div class="phone"><img src="img/look-pastel-haze.webp" width="540" height="1200" loading="lazy" alt="The pastel haze look: a violet clock over a lilac and pink gradient with dark rounded windows."></div><figcaption>pastel haze</figcaption></figure><figure><div class="phone"><img src="img/look-midnight-bloom.webp" width="540" height="1200" loading="lazy" alt="The midnight bloom look: a mesh look in violet and pink."></div><figcaption>midnight bloom</figcaption></figure><figure><div class="phone"><img src="img/look-peach-fizz.webp" width="540" height="1200" loading="lazy" alt="The peach fizz look: a mesh look in warm sunset colours."></div><figcaption>peach fizz</figcaption></figure></div>
-<div class="pair"><figure><div class="phone"><img src="img/look-mint-frost.webp" width="540" height="1200" loading="lazy" alt="The mint frost look: a mesh look in aurora green."></div><figcaption>mint frost</figcaption></figure><figure><div class="phone"><img src="img/look-mono-ink.webp" width="540" height="1200" loading="lazy" alt="The mono ink look: a mesh look in silver grey with dark windows."></div><figcaption>mono ink</figcaption></figure><figure><div class="phone"><img src="img/look-onyx-gold.webp" width="540" height="1200" loading="lazy" alt="The onyx gold look: a mesh look in black and old gold."></div><figcaption>onyx gold</figcaption></figure></div>
+<div class="pair"><figure><div class="phone"><img src="img/look-mint-frost.webp" width="540" height="1200" loading="lazy" alt="The mint frost look: a mesh look in aurora green."></div><figcaption>mint frost</figcaption></figure><figure><div class="phone"><img src="img/look-onyx-gold.webp" width="540" height="1200" loading="lazy" alt="The onyx gold look: a mesh look in black and old gold."></div><figcaption>onyx gold</figcaption></figure></div>
 <h3>The themes</h3>
 <p>40 themes, each in its own original colours: the six mesh themes, one for each mesh look, and 34 more. The house looks: hyper, synthwave, cyberpunk, vaporwave, outrun, borealis, sunset, toxic, ice, blood moon, deep ocean, sakura, navy, forest, cream and eink, grey ink on paper. And the themes people use most: Tokyo Night, Catppuccin Mocha and Latte, Gruvbox, Nord, Rose Pine, Everforest, Kanagawa, Dracula, GitHub Dark, One Dark, Monokai, Solarized Dark, Night Owl, Ayu Mirage, Palenight, Matte Black, Osaka Jade and Ristretto.</p>
 <p>With pro, 29 more under <code>pro themes</code>: pure black, pure white, gold, ember, jade, orchid, rose gold, blueprint, dune, nebula, miami, glacier, c64, c128, night red, and the top rice variants like gruvbox material, rose pine moon and dawn, tokyo night storm and moon, kanagawa dragon, catppuccin frappe, oxocarbon, synthwave 84, monokai pro, flexoki light, lumon, cyberdream, hackerman and ethereal. Night red is reds on black only, like an astronomy app, so your eyes keep their dark sight.</p>
@@ -662,7 +679,7 @@
 <section class="tile " id="lock" aria-labelledby="lock-h"><div class="title" aria-hidden="true">21</div><h2 id="lock-h">Lock screen</h2>
 
 <p>Android does not let an app replace the lock screen, but it shows your wallpaper behind it. Hyprtile comes with a live wallpaper in the hyprlock style: the same moving scene, a big clock, and widgets for battery, weather, your next event and more.</p>
-<p>Open the menu, <code>customize</code>, <code>lock screen</code>. The main rows are there, the rest under <code>fine tune</code>:</p>
+<p>Open the menu, <code>settings</code>, <code>lock screen</code>. The main rows are there, the rest under <code>fine tune</code>:</p>
 <dl class="keys">
   <dt>set as lock screen</dt><dd>opens the live wallpaper picker. Pick "Lock screen" or "Home and lock screen".</dd>
   <dt>widgets on the lock</dt><dd>your own Hyprtile windows on the lock screen. See <a href="#lockwins">below</a>.</dd>
@@ -722,7 +739,7 @@
 </dl>
 <h3>look</h3>
 <dl class="keys">
-  <dt>looks</dt><dd>78 whole looks. See <a href="#presets">looks</a>.</dd>
+  <dt>looks</dt><dd>30 whole looks. See <a href="#presets">looks</a>.</dd>
   <dt>wallpaper</dt><dd>your own picture, live weather and every scene. See <a href="#wallpapers">wallpapers</a>.</dd>
   <dt>fine tune</dt><dd>theme, day and night, glass, borders and glow, font, load font file, clock weight, big numbers, motion and battery, feel</dd>
 </dl>
@@ -761,7 +778,7 @@
 </dl>
 <p>Any row that is simply on or off, like <code>loop pages</code> or <code>app view tabs</code>, is drawn as a switch, so its state shows where you set it.</p>
 <p><code>rate us</code> sits in the main menu just above help: rate Hyprtile on Google Play, or tell us what is wrong. After a few good starts, never on the first, Google Play may show its own short rating sheet, at most once in 60 days.</p>
-<p>New rows elsewhere: <code>clock font</code> (block, round, led, ascii, shade and round led) in the look's <code>fine tune</code>, <code>date</code> in <code>clock and weather</code> for how the date reads, <code>hidden apps</code> in <code>customize</code>, <code>home</code> to bring a hidden app back, and <code>hinge gap</code> in home's <code>fine tune</code>, which keeps every window off the fold on a two screen phone. Work profile apps say "(work)".</p>
+<p>New rows elsewhere: <code>clock font</code> (block, round, led, ascii, shade and round led) in the look's <code>fine tune</code>, <code>date</code> in <code>clock and weather</code> for how the date reads, <code>hidden apps</code> in <code>settings</code>, <code>home</code> to bring a hidden app back, and <code>hinge gap</code> in home's <code>fine tune</code>, which keeps every window off the fold on a two screen phone. Work profile apps say "(work)".</p>
 <p id="foldable">On a foldable, the folded and the open screen each keep their own pages and windows, with their own places, sizes and splits. The first time you fold, the folded screen starts as a copy of the open one, and from then on a change on one screen leaves the other alone. While you edit, a short note says which screen's layout you are changing. In <code>hyprtile.conf</code> the folded screen has its own <code>folded_workspace</code> and <code>folded_split</code> lines (see <a href="config.html#s-workspace">workspace and split lines</a>). Turning the open screen keeps its layout, only resized, so every window stays where you put it (since 3.08). Since 3.09 a turned layout saved before 3.08 no longer replaces the page's own layout when the open screen of an unfolded foldable turns; phones and tablets turned keep their own turned layouts as before. A phone turned on its side still packs the page for the wide screen. On the short cover screen the windows stay above the keyboard and its toolbar. Phones that do not fold work as before.</p>
 <h3>support the developer</h3>
 <p>A short note says you can support Hyprtile if it helps you, then <code>insider</code>: an optional 0.99 a month subscription through Google Play that pays for bug fixes and the live feeds (weather, radar, the ISS, quakes and more). Insiders get new features before everyone else (each one opens to every user on a set date), their bug reports and ideas read first, and an Insider mark in About with their date. Nothing free or in Pro ever moves behind it. The <a href="#browser">browser</a> window is the one thing made for Insiders alone: it stays with Insider and does not come to pro. Once you subscribe, the row says thank you and opens Google Play, where you cancel any time. Last comes <code>about</code> with the version, which opens hyprtile.zanoski.com, and one line under it: Hyprtile has no server of its own, so we never see what it shows or fetches.</p>
@@ -780,7 +797,7 @@
 <p>Windows with nothing new to show do not redraw, and an open menu, rofi or the picker rests between changes. The bar, the dock and the weather redraw only when something changed.</p>
 <p>Battery saver brings motion to about 30 frames a second and holds the weather sky still, unless you picked a frame rate yourself. A page where nothing moves, like a black or image wallpaper with still windows, drops to one frame a second.</p>
 <p><a href="#liveweather">Live weather</a> costs about half a point of CPU while rain, snow, fog or thunder falls, and nothing under a clear sky.</p>
-<p>To save the most: frame rate 30, animations off, a black page, or the oled void or eink paper look. With animations off the weather sky stays still too. Solid one colour borders never redraw on their own.</p>
+<p>To save the most: frame rate 30, animations off, a black page, or the oled void or paper look. With animations off the weather sky stays still too. Solid one colour borders never redraw on their own.</p>
 
 </section>
 
@@ -799,7 +816,7 @@
   <li>Lock screen pills for steps today, last night's sleep and your buds' battery.</li>
   <li>Icon packs, and <code>change icon</code> on any app.</li>
   <li>Contacts in search.</li>
-  <li>29 more themes, night red among them, the 23 looks built on them, and the black page.</li>
+  <li>29 more themes, night red among them, the 7 looks built on them, and the black page.</li>
 </ul>
 <p><code>restore purchase</code>, right under it in the menu, brings pro back on a new phone. Since 3.07 the menu stays open and what Google Play answered shows under the restore row: pro restored, no pro on this google account, or why Play could not answer. If it says no pro on this google account, switch to the account you bought with in the Play Store and tap restore again.</p>
 </section>
@@ -852,7 +869,7 @@
 
 <section class="tile " id="reset" aria-labelledby="reset-h"><div class="title" aria-hidden="true">29</div><h2 id="reset-h">Store look and reset</h2>
 
-<p>The store look, and the look of a fresh install, is <b>pastel haze</b>, in the mesh group of <a href="#presets">looks</a>. One tap brings it back.</p>
+<p>The store look is <b>pastel haze</b>, and since 3.22 the look of a fresh install is <b>midnight bloom</b>, both in the mesh group of <a href="#presets">looks</a>. One tap brings it back.</p>
 <p><code>reset to defaults</code> (the last row of <code>help</code>) asks <code>reset hyprtile.conf?</code> and offers <code>yes reset it</code>, <code>bring back the saved copy</code> and <code>keep my config</code>. A reset always saves a copy first.</p>
 
 </section>
