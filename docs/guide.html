@@ -64,6 +64,7 @@
 <section class="tile " id="home" aria-labelledby="home-h"><div class="title" aria-hidden="true">03</div><h2 id="home-h">Set as home screen</h2>
 
 <p>The easiest way is the third screen of the first run, <code>make it my home</code>, or later the setup step <code>default home</code>. You can also do it in Android settings. On most phones it is under Apps, then Default apps, then Home app. To go back, pick your old launcher there.</p>
+<p id="homebutton"><b>The home button.</b> Since 3.28, home after an app brings you back to the page you left. Home while you are already home goes to page 1. To change it, open the menu, <code>settings</code>, <code>home and apps</code>, <code>home button</code>: the page you left, first page, or stays put. In hyprtile.conf it is <code>general</code>, <code>return_page = last</code>, <code>first</code> or <code>stay</code>.</p>
 
 </section>
 
@@ -258,9 +259,10 @@
 <p>Hyprtile has 70 window kinds: 51 free and 19 with <a href="#pro">pro</a>, plus Android widgets with pro. They are listed here in the groups of <code>+ add</code>. Kinds marked pro come with pro; without it they show a pro card, fetch nothing, and the picker still shows what each looks like.</p>
 <h3 id="win-time">Time and weather</h3>
 <dl class="keys">
-  <dt>clock</dt><dd>the time in big gradient digits, with the date. Tap it to open your clock app.</dd>
+  <dt id="clockpic">clock</dt><dd>the time in big gradient digits, with the date. Tap it to open your clock app. Since 3.30 the clock menu has <code>picture</code>: pick a photo from this phone and it sits behind the time. The photo is kept only on this phone, out of backups, and never goes in hyprtile.conf. <code>dim</code> darkens it so the time reads, and <code>remove picture</code> takes it off. <code>size</code>, <code>across</code> and <code>down</code> set how big the clock is and where it sits, and <code>layout</code> is auto, one row or two rows. See <a href="cookbook.html#clockpic">a clock over your own photo</a>.</dd>
   <dt>world</dt><dd>a clock card for each city you pick</dd>
   <dt>weather</dt><dd>now, the next hours and the coming days, with sunrise and sunset</dd>
+  <dt>wind</dt><dd>new in 3.27: wind speed in knots, direction, gusts and the day ahead, in six looks. Every part and effect has its own on or off switch.</dd>
   <dt>forecast</dt><dd>the week as range bars, a chart of highs and lows</dd>
   <dt>sun</dt><dd>sunrise, sunset and golden hour today</dd>
   <dt>moon</dt><dd>the moon phase tonight and the next full moon</dd>
@@ -315,6 +317,7 @@
 <h3 id="win-tools">Tools</h3>
 <dl class="keys">
   <dt>notes</dt><dd>a todo list kept on the phone</dd>
+  <dt>emergency info</dt><dd>new in 3.27: your blood type, allergies and contacts for paramedics, sealed on the phone. It can show on the lock screen. Every part and effect has its own on or off switch.</dd>
   <dt>notepad</dt><dd>a free text pad like a small vim</dd>
   <dt>pomodoro</dt><dd>a focus timer with rounds and breaks</dd>
   <dt>alarm</dt><dd>your next alarm, sleep cycles and quick alarms, set in the clock app</dd>
@@ -700,8 +703,8 @@
 <p>A running countdown, pomodoro or stopwatch, and your work time while you are clocked in to punch, show as pills with the time ticking each second. No notification is needed, on every Android version Hyprtile runs on.</p>
 <h3 id="lockwins">Your windows on the lock screen</h3>
 <p>Android keeps app widgets off the lock screen, but Hyprtile's own windows can draw there, in frosted cards. <code>widgets on the lock</code> lists the ones that may: anyone holding the phone sees them, so only windows with nothing private are offered. No notes, passwords, 2fa, clipboard, calendar titles, terminal, browser, notifications or Android widgets. Windows on the lock screen take no touch.</p>
-<p>The kinds: holidays, weather, forecast, sun, moon, battery, countdown, since, progress, life dots, word clock, gauges, storage, uptime, pomodoro, stopwatch, water, habits, clock, planets, world, donut, matrix, fire, aurora, and with pro, health and devices. Health and devices show once you allowed them in their window on home.</p>
-<p>Tap a kind to add it or take it off; the number is its place. Two show side by side on a phone, three on a tablet or in landscape. On a short screen the windows step aside before they cover the clock. <code>none</code> takes them all off.</p>
+<p>The kinds: holidays, weather, forecast, sun, moon, battery, countdown, since, progress, life dots, word clock, gauges, storage, uptime, pomodoro, stopwatch, water, habits, clock, planets, world, donut, matrix, fire, aurora, wind, emergency info, and with pro, health and devices. Health and devices show once you allowed them in their window on home. Emergency info shows once you filled it in.</p>
+<p>Tap a kind to add it or take it off; the number is its place. Two show side by side on a phone, three on a tablet or in landscape. On a short screen the windows step aside before they cover the clock. Since 3.27 the windows get smaller while the phone charges, instead of hiding. <code>none</code> takes them all off.</p>
 <h3 id="lockstat">Stat wallpaper</h3>
 <p><code>stat wallpaper</code> steps with ‹ and › through a live picture of your phone's own numbers, drawn between the scene and the clock, in the lock's theme:</p>
 <dl class="keys">
@@ -754,7 +757,7 @@
 </dl>
 <h3>system</h3>
 <dl class="keys">
-  <dt>home and apps</dt><dd>top bar, status bar, app dock, rotation, app order, open the only match, loop pages, app view tabs, apps open on, contacts in search and chosen people (pro), pull down, notifications, lock gesture, notification badges, quick actions (one list of switches that flip in place), real visualizer, hidden apps, private space (shown or hidden, Android 15 and later), app shelf labels, icon pack, icon size, hide passwords, how windows share the page, top bar items, lock layout, link devices, text editor, editor look</dd>
+  <dt>home and apps</dt><dd>top bar, status bar, app dock, rotation, app order, open the only match, loop pages, app view tabs, apps open on, contacts in search and chosen people (pro), pull down, notifications, lock gesture, notification badges, quick actions (one list of switches that flip in place), real visualizer, hidden apps, private space (shown or hidden, Android 15 and later), app shelf labels, icon pack, icon size, hide passwords, how windows share the page, home button, top bar items, lock layout, link devices, text editor, editor look</dd>
   <dt>clock and weather</dt><dd>clock, units, weather places, calendar app</dd>
   <dt>pull down</dt><dd>since 3.26 a row on the settings page: what the pull opens, <code>two step pull</code>, <code>notification tabs</code>, <code>app filters</code> and the windows on the sheet. See <a href="#pulldown">pull down</a>.</dd>
   <dt>lock screen and saver</dt><dd><a href="#lock">lock screen</a> and <a href="#saver">screen saver</a></dd>
