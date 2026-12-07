@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.hyprtile"><b>Google Play</b></a> ·
-  <a href="https://hyprtile.zanoski.com"><b>hyprtile.zanoski.com</b></a> ·
+  <a href="https://zanoshky.github.io/hyprtile-launcher/privacy.html"><b>Privacy</b></a> ·
   <a href="https://zanoshky.github.io/hyprtile-launcher/"><b>User guide</b></a> ·
   <a href="https://github.com/Zanoshky/hyprtile-launcher/issues/new/choose"><b>Report a bug</b></a>
 </p>

@@ -3,6 +3,6 @@ contact_links:
   - name: User guide
     url: https://zanoshky.github.io/hyprtile-launcher/
     about: Setup, gestures, recipes and answers to common questions.
-  - name: hyprtile.zanoski.com
-    url: https://hyprtile.zanoski.com
-    about: The Hyprtile website, with the privacy policy and contact details.
+  - name: Privacy policy
+    url: https://zanoshky.github.io/hyprtile-launcher/privacy.html
+    about: How Hyprtile handles your data, and the contact details.

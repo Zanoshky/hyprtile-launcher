@@ -773,10 +773,10 @@
   <dt>tour and gestures</dt><dd>the tour, the cheat sheet of gestures and the setup guide</dd>
   <dt>user guide</dt><dd>this guide, in the browser</dd>
   <dt>report a bug or ask for a feature</dt><dd>the <a href="report.html">report page</a></dd>
-  <dt>privacy and permissions</dt><dd>the privacy page, with every permission and what it is for, and the full <a href="https://hyprtile.zanoski.com/privacy">privacy policy</a>. See <a href="#privacy">privacy</a>.</dd>
+  <dt>privacy and permissions</dt><dd>the privacy page, with every permission and what it is for, and the full <a href="privacy.html">privacy policy</a>. See <a href="#privacy">privacy</a>.</dd>
   <dt>apps by us</dt><dd>our other apps</dd>
   <dt>insider</dt><dd>see below</dd>
-  <dt>about</dt><dd>the version, and hyprtile.zanoski.com</dd>
+  <dt>about</dt><dd>the version, and this user guide</dd>
   <dt>reset to defaults</dt><dd>the last row of help, see <a href="#reset">reset</a></dd>
 </dl>
 <p>Any row that is simply on or off, like <code>loop pages</code> or <code>app view tabs</code>, is drawn as a switch, so its state shows where you set it.</p>
@@ -784,7 +784,7 @@
 <p>New rows elsewhere: <code>clock font</code> (block, round, led, ascii, shade and round led) in the look's <code>fine tune</code>, <code>date</code> in <code>clock and weather</code> for how the date reads, <code>hidden apps</code> in <code>settings</code>, <code>home</code> to bring a hidden app back, and <code>hinge gap</code> in home's <code>fine tune</code>, which keeps every window off the fold on a two screen phone. Work profile apps say "(work)".</p>
 <p id="foldable">On a foldable, the folded and the open screen each keep their own pages and windows, with their own places, sizes and splits. The first time you fold, the folded screen starts as a copy of the open one, and from then on a change on one screen leaves the other alone. While you edit, a short note says which screen's layout you are changing. In <code>hyprtile.conf</code> the folded screen has its own <code>folded_workspace</code> and <code>folded_split</code> lines (see <a href="config.html#s-workspace">workspace and split lines</a>). Turning the open screen keeps its layout, only resized, so every window stays where you put it (since 3.08). Since 3.09 a turned layout saved before 3.08 no longer replaces the page's own layout when the open screen of an unfolded foldable turns; phones and tablets turned keep their own turned layouts as before. A phone turned on its side still packs the page for the wide screen. On the short cover screen the windows stay above the keyboard and its toolbar. Phones that do not fold work as before.</p>
 <h3>support the developer</h3>
-<p>A short note says you can support Hyprtile if it helps you, then <code>insider</code>: an optional 0.99 a month subscription through Google Play that pays for bug fixes and the live feeds (weather, radar, the ISS, quakes and more). Insiders get new features before everyone else (each one opens to every user on a set date), their bug reports and ideas read first, and an Insider mark in About with their date. Nothing free or in Pro ever moves behind it. The <a href="#browser">browser</a> window is the one thing made for Insiders alone: it stays with Insider and does not come to pro. Once you subscribe, the row says thank you and opens Google Play, where you cancel any time. Last comes <code>about</code> with the version, which opens hyprtile.zanoski.com, and one line under it: Hyprtile has no server of its own, so we never see what it shows or fetches.</p>
+<p>A short note says you can support Hyprtile if it helps you, then <code>insider</code>: an optional 0.99 a month subscription through Google Play that pays for bug fixes and the live feeds (weather, radar, the ISS, quakes and more). Insiders get new features before everyone else (each one opens to every user on a set date), their bug reports and ideas read first, and an Insider mark in About with their date. Nothing free or in Pro ever moves behind it. The <a href="#browser">browser</a> window is the one thing made for Insiders alone: it stays with Insider and does not come to pro. Once you subscribe, the row says thank you and opens Google Play, where you cancel any time. Last comes <code>about</code> with the version, which opens this user guide, and one line under it: Hyprtile has no server of its own, so we never see what it shows or fetches.</p>
 
 </section>
 
@@ -807,7 +807,7 @@
 <section class="tile " id="link" aria-labelledby="link-h"><div class="title" aria-hidden="true">25</div><h2 id="link-h">Link devices</h2>
 
 <p>Menu, <code>home and apps</code>, <code>link devices</code> syncs your theme with Phosphor or another Hyprtile on the same wifi, and with an Omarchy computer through the Phone Sync plugin. Turn link on, pick the device, and check that both screens show the same six digit code, then <code>same code, pair</code>.</p>
-<p>On Android 17 it asks for local network access, after a short note, when you turn link on. It stays on your own network and only sends the theme and this phone's name to devices you paired. It only answers devices on the same wifi or ethernet, never over mobile data. It is off by default. Full steps on the <a href="https://hyprtile.zanoski.com/phone-sync">Phone Sync page</a>.</p>
+<p>On Android 17 it asks for local network access, after a short note, when you turn link on. It stays on your own network and only sends the theme and this phone's name to devices you paired. It only answers devices on the same wifi or ethernet, never over mobile data. It is off by default. Full steps on the <a href="phone-sync.html">Phone Sync page</a>.</p>
 
 </section>
 
@@ -866,7 +866,7 @@
   <dt>run commands in termux</dt><dd>only for Termux scripts: kitty's <code>t</code> and script windows ask your Termux to run what you set. Output stays on the phone.</dd>
 </dl>
 <p>Given without asking: internet, alarms, do not disturb, uninstall apps, pull down the shade, vibrate, network state, audio settings, radio playback and Google Play billing.</p>
-<p>Location, calendar and notification access are asked only the first time a window needs them. Microphone, contacts, clipboard history and notification access each show a short note with <code>agree</code> and <code>not now</code> before Android asks. Nothing is sent to us: Hyprtile has no server of its own. Only when you turn them on: the weather and the network windows you place (air quality, rain radar, news, holidays, on this day, aurora, quakes, space station, launches, rates, ping and git), the radio when you press play, the browser window and the sites you open in it, link to your own paired devices on the same wifi, and Android backup to your own Google account. Never in a backup, and not moved to a new phone: 2fa codes, the Home Assistant token, the clipboard history, health, steps, cycle, mood and habits, the link keys and pairings, the pro purchase flag (restore purchase brings pro back) and the browser's logins and cookies. Read the full <a href="https://hyprtile.zanoski.com/privacy">privacy policy</a>, also under <code>help</code>, <code>privacy policy</code>.</p>
+<p>Location, calendar and notification access are asked only the first time a window needs them. Microphone, contacts, clipboard history and notification access each show a short note with <code>agree</code> and <code>not now</code> before Android asks. Nothing is sent to us: Hyprtile has no server of its own. Only when you turn them on: the weather and the network windows you place (air quality, rain radar, news, holidays, on this day, aurora, quakes, space station, launches, rates, ping and git), the radio when you press play, the browser window and the sites you open in it, link to your own paired devices on the same wifi, and Android backup to your own Google account. Never in a backup, and not moved to a new phone: 2fa codes, the Home Assistant token, the clipboard history, health, steps, cycle, mood and habits, the link keys and pairings, the pro purchase flag (restore purchase brings pro back) and the browser's logins and cookies. Read the full <a href="privacy.html">privacy policy</a>, also under <code>help</code>, <code>privacy policy</code>.</p>
 
 </section>
 
@@ -883,7 +883,8 @@
   <div class="tile quiet">
   <ul>
     <li><a href="https://play.google.com/store/apps/details?id=com.zanoshky.hyprtile">Google Play</a></li>
-    <li><a href="https://hyprtile.zanoski.com">hyprtile.zanoski.com</a></li>
+    <li><a href="privacy.html">Privacy policy</a></li>
+    <li><a href="terms.html">Terms</a></li>
     <li><a href="https://github.com/Zanoshky/hyprtile-launcher/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/hyprtile-launcher/blob/main/LICENSE">License</a></li>
   </ul>
