@@ -47,4 +47,4 @@ The guide source is plain HTML in [docs](docs).
 
 ## License
 
-The guide text and images in this repo are shared under [CC BY 4.0](LICENSE). The Hyprtile app itself is proprietary and is not covered by this license.
+We share the guide text and images in this repo under [CC BY 4.0](LICENSE). The Hyprtile app itself is proprietary and is not covered by this license.
