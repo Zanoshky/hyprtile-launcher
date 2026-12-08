@@ -202,13 +202,13 @@ animations {
     # on or off. The master switch for window motion.
     enabled = true
     # Free form lines of this section:
-    # Defines a named curve. x stays in 0 to 1. y may overshoot from -2 to 3. Repeat the line for more
-    # curves.
-    bezier = name, x1, y1, x2, y2
-    # One animation. Names: windows, fade, border, borderangle, workspaces. on is 1 or 0. speed runs 0
-    # to 10000 in units of 100 ms. curve is a bezier name. style is optional, like popin 75%, slide or
-    # loop.
-    animation = name, on, speed, curve, style
+    # Defines a named curve: bezier = name, x1, y1, x2, y2. x stays in 0 to 1. y may overshoot from -2
+    # to 3. Repeat the line for more curves.
+    bezier = overshot, 0.05, 0.9, 0.1, 1.08
+    # One animation: animation = name, on, speed, curve, style. Names: windows, fade, border,
+    # borderangle, workspaces. on is 1 or 0. speed runs 0 to 10000 in units of 100 ms. curve is a
+    # bezier name. style is optional, like popin 75%, slide or loop.
+    animation = windows, 1, 6, overshot, popin 75%
 }
 
 # ===== dwindle { } =====
@@ -381,9 +381,9 @@ debug {
 # Which parts of a window show. Free form lines, one per window kind.
 parts {
     # Free form lines of this section:
-    # The parts of a window kind that show, joined by plus signs. Set it from the window's what it
-    # shows menu.
-    <kind> = part+part
+    # The parts of a window kind that show, joined by plus signs: kind = part+part. Set it from the
+    # window's what it shows menu.
+    weather = rain+moon
 }
 
 # ===== windows { } =====

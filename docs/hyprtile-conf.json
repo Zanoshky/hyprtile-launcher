@@ -543,8 +543,8 @@
     { "section": "", "pattern": "folded_workspace = 1, grid 4x8, clock 4x2+0+0", "about": "The same as workspace, for the folded screen of a foldable. The plain lines are the open screen's." },
     { "section": "", "pattern": "split = 1, 0.5, 0.4h, -", "about": "The sizes a page keeps after you drag the gaps between its windows. The number is the page. Each ratio runs 0.05 to 0.95, a dash keeps the default, and h or v forces a direction." },
     { "section": "", "pattern": "folded_split = 1, 0.5, 0.4h, -", "about": "The same as split, for the folded screen of a foldable." },
-    { "section": "animations", "pattern": "bezier = name, x1, y1, x2, y2", "about": "Defines a named curve. x stays in 0 to 1. y may overshoot from -2 to 3. Repeat the line for more curves." },
-    { "section": "animations", "pattern": "animation = name, on, speed, curve, style", "about": "One animation. Names: windows, fade, border, borderangle, workspaces. on is 1 or 0. speed runs 0 to 10000 in units of 100 ms. curve is a bezier name. style is optional, like popin 75%, slide or loop." },
-    { "section": "parts", "pattern": "<kind> = part+part", "about": "The parts of a window kind that show, joined by plus signs. Set it from the window's what it shows menu." }
+    { "section": "animations", "pattern": "bezier = overshot, 0.05, 0.9, 0.1, 1.08", "about": "Defines a named curve: bezier = name, x1, y1, x2, y2. x stays in 0 to 1. y may overshoot from -2 to 3. Repeat the line for more curves." },
+    { "section": "animations", "pattern": "animation = windows, 1, 6, overshot, popin 75%", "about": "One animation: animation = name, on, speed, curve, style. Names: windows, fade, border, borderangle, workspaces. on is 1 or 0. speed runs 0 to 10000 in units of 100 ms. curve is a bezier name. style is optional, like popin 75%, slide or loop." },
+    { "section": "parts", "pattern": "weather = rain+moon", "about": "The parts of a window kind that show, joined by plus signs: kind = part+part. Set it from the window's what it shows menu." }
   ]
 }
