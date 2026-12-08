@@ -143,6 +143,8 @@ function referenceText() {
 
 // ---------- llms.txt ----------
 function llmsText() {
+  const nestedSections = spec.sections.some((x) => x.name.includes('.'));
+  const hasColor = spec.options.some((o) => o.kind === 'color');
   const sample = [];
   const top = spec.options.find((o) => o.section === '' && o.default != null);
   if (top) sample.push(top.key + ' = ' + top.default);
@@ -153,6 +155,7 @@ function llmsText() {
     const p = nested.section.split('.');
     sample.push('', p[0] + ' {', '    ' + p[1] + ' {', '        ' + nested.key + ' = ' + nested.default, '    }', '}');
   }
+  while (sample[0] === '') sample.shift();
   const guide = [];
   for (const [f, label] of [['index.html', 'Home'], ['guide.html', 'User guide'], ['cookbook.html', 'Cookbook of short recipes'], ['runbook.html', 'Runbook: what to do when something breaks'], ['faq.html', 'FAQ']]) {
     if (fs.existsSync(path.join(docs, f))) guide.push('- [' + label + '](' + siteUrl + (f === 'index.html' ? '' : f) + ')');
@@ -175,11 +178,11 @@ function llmsText() {
     '## How to write a conf',
     '',
     '- ' + spec.format + '.',
-    '- A line is `key = value`. A section starts with `name {` and ends with `}`. Sections can nest.',
+    '- A line is `key = value`. A section starts with `name {` and ends with `}`.' + (nestedSections ? ' Sections can nest.' : ''),
     '- A line that starts with `#` is a comment.',
     '- An option that is not in the file keeps its default. A bad value or an unknown key is skipped and listed as a note.',
-    '- A number must be inside its range. A word option takes only the listed words. A colour is `rgba(rrggbbaa)`, `rgb(rrggbb)` or `0xaarrggbb`.',
-    '- In the JSON, an option of section `a.b` is written as `a { b { key = value } }`.',
+    '- A number must be inside its range. A word option takes only the listed words.' + (hasColor ? ' A colour is `rgba(rrggbbaa)`, `rgb(rrggbb)` or `0xaarrggbb`.' : ''),
+    ...(nestedSections ? ['- In the JSON, an option of section `a.b` is written as `a { b { key = value } }`.'] : []),
     '',
     'Example:',
     '',
@@ -558,9 +561,17 @@ const editorJs = String.raw`
 
 function pageHtml() {
   const desc = 'Edit ' + FILE + ' online. Pick a value for every option, see the file change, copy it or download it. ' + spec.options.length + ' options of ' + appName + ' ' + spec.version + '.';
-  const howMenu = APP === 'hyprtile'
-    ? 'In ' + appName + ', open the menu, then <code>text and json editor</code>.'
-    : 'In ' + appName + ', open <code>Settings</code>, then <code>phosphor.conf</code>.';
+  // where the app takes the text: the rows are named in the app
+  const HOW = {
+    hyprtile: {
+      paste: 'In ' + appName + ', open the menu, then <code>text and json editor</code>, and open <code>' + FILE + '</code>. Paste the text and save. ' + appName + ' reloads the file at once.',
+      file: 'Move the file to your phone. In the same editor, tap <code>open from phone</code>, pick the file and save.',
+    },
+    phosphor: {
+      paste: 'To add a few settings, press <code>Copy</code>. In ' + appName + ', open <code>Settings</code>, then <code>config file</code>, then <code>paste settings</code>. The app changes only the settings that are in the text. To replace your whole setup, turn on <code>Show every line</code>, press <code>Copy</code>, open <code>' + FILE + '</code> in the same place, paste the text and save. A setting with no line then goes back to its default.',
+      file: 'Move the file to your phone. Open <code>' + FILE + '</code> in <code>Settings</code>, <code>config file</code>. In the editor tap <code>open from phone</code>, pick the file and save. Save the full file (with every line) to replace your whole setup.',
+    },
+  }[APP] || { paste: 'Paste the text into ' + appName + ' and save.', file: 'Move the file to your phone and open it in the app.' };
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -586,8 +597,8 @@ ${/\.eyebrow\s*\{/.test(css) ? '<div class="eyebrow">~/config</div>\n' : ''}<h1>
 <ol>
 <li>Pick values in the controls below. Only the lines that differ from the default go into the file. Turn on <code>show every line</code> to see the whole file.</li>
 <li>Check the text in the box <em>Your ${esc(FILE)}</em>. It changes as you type. A bad value shows a message and stays at its default.</li>
-<li>Press <strong>Copy</strong>. ${howMenu} Paste the text and save. ${esc(appName)} reloads the file at once.</li>
-<li>Or press <strong>Download</strong>. Move the file to your phone and open it in the app.</li>
+<li>${APP === 'phosphor' ? '' : 'Press <strong>Copy</strong>. '}${HOW.paste}</li>
+<li>Or press <strong>Download</strong>. ${HOW.file}</li>
 <li>To change a file you already have, paste it in <em>Read an existing file</em>, or open it from your computer. The controls then show your values.</li>
 </ol>
 <p>The same data is here as plain text for scripts and AI: <a href="${esc(APP)}.conf.txt">${esc(APP)}.conf.txt</a>, <a href="${esc(APP)}-conf.json">${esc(APP)}-conf.json</a> and <a href="llms.txt">llms.txt</a>.</p>
