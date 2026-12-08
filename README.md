@@ -48,3 +48,16 @@ The guide source is plain HTML in [docs](docs).
 ## License
 
 We share the guide text and images in this repo under [CC BY 4.0](LICENSE). The Hyprtile app itself is proprietary and is not covered by this license.
+
+## Config pages
+
+`docs/config.html` is the online editor and reference for `hyprtile.conf`. `docs/hyprtile.conf.txt`, `docs/hyprtile-conf.json` and `docs/llms.txt` come from the same data. A script writes all four from the spec the app makes from its own source. Do not edit them by hand.
+
+After each release, make the spec in the app repo, then make the pages here:
+
+```
+cd ~/coding/hyprtile && ./gradlew :app:testDebugUnitTest --tests '*ConfSpecExportTest*'
+cd ~/coding/hyprtile-launcher && node scripts/conf-pages.mjs ~/coding/hyprtile/app/build/conf-spec/hyprtile-conf.json
+```
+
+Then commit and push. The script needs only Node. The text in `scripts/conf-intro.html` and the mockup in `scripts/conf-lab.html` go into the page as they are.

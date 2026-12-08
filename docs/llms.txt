@@ -1,0 +1,44 @@
+# Hyprtile conf
+
+> hyprtile.conf is the settings file of Hyprtile 3.32, an Android launcher. It has 512 options in 19 sections. This index lists the full reference in forms that scripts and AI can read.
+
+## Config
+
+- [Config editor and reference](https://zanoshky.github.io/hyprtile-launcher/config.html): pick values, see the file change, copy or download it
+- [hyprtile.conf.txt](https://zanoshky.github.io/hyprtile-launcher/hyprtile.conf.txt): every option with its default, range and meaning, as plain text
+- [hyprtile-conf.json](https://zanoshky.github.io/hyprtile-launcher/hyprtile-conf.json): the same data as JSON (sections, options, free form lines)
+
+## Guide
+
+- [Home](https://zanoshky.github.io/hyprtile-launcher/)
+- [User guide](https://zanoshky.github.io/hyprtile-launcher/guide.html)
+- [Cookbook of short recipes](https://zanoshky.github.io/hyprtile-launcher/cookbook.html)
+- [Runbook: what to do when something breaks](https://zanoshky.github.io/hyprtile-launcher/runbook.html)
+- [FAQ](https://zanoshky.github.io/hyprtile-launcher/faq.html)
+
+## How to write a conf
+
+- Hyprland style: section { key = value }, # comments, one setting per line.
+- A line is `key = value`. A section starts with `name {` and ends with `}`. Sections can nest.
+- A line that starts with `#` is a comment.
+- An option that is not in the file keeps its default. A bad value or an unknown key is skipped and listed as a note.
+- A number must be inside its range. A word option takes only the listed words. A colour is `rgba(rrggbbaa)`, `rgb(rrggbb)` or `0xaarrggbb`.
+- In the JSON, an option of section `a.b` is written as `a { b { key = value } }`.
+
+Example:
+
+```
+theme = hyper
+
+general {
+    gaps_in = 5
+}
+
+decoration {
+    blur {
+        enabled = true
+    }
+}
+```
+
+Paste the text into the app and save. The app reloads at once.

@@ -1,0 +1,1374 @@
+# hyprtile.conf reference for Hyprtile 3.32
+# Hyprland style: section { key = value }, # comments, one setting per line.
+# Every option is shown as key = default, with its kind, range and meaning above it.
+# An option that is not in your file keeps its default. An option marked unset has no default value.
+# Live editor: https://zanoshky.github.io/hyprtile-launcher/config.html
+
+# ===== Top of the file =====
+# Top of the file. Lines with no section set the look of the whole phone.
+# text. The colour palette of every window, the bar, menus, borders and the lock screen. An unknown
+# name falls back to the first theme.
+theme = hyper
+# text. What is drawn behind the windows. A name from the list plain, black, dragon_sunset, cats_paw,
+# falcon_heavy, kennedy_sunset, apollo_earthrise, iss_aurora, great_wave, synthwave, circuit, city,
+# hex, warp, matrix, topo, lowpoly, palms, ufo, nightfall, arctic, highway, canal, mesh, phone, image,
+# video, or a gradient line: gradient, two or more colour stops and an optional angle in deg. image
+# and video use your own file picked in the menu.
+wallpaper = synthwave
+# on or off. Draws rain, snow, fog and thunder over the wallpaper from the real weather. A clear sky
+# adds nothing.
+wallpaper_weather = off
+# one of the words, off, sun, hours. Switches the theme by time. sun turns at sunrise and sunset where
+# the weather is. hours means night from 22 to 7. off keeps one theme.
+theme_auto = off
+# text. The theme used by day when theme_auto is on. Empty keeps the main theme.
+theme_day = catppuccin-latte
+# text. The theme used by night when theme_auto is on. Empty keeps the main theme.
+theme_night =
+# whole number, 0 to 80. Blue light filter strength. It warms home, lock and the screen saver at
+# night. 0 is off, 10 to 80 is the strength.
+night_filter = 0
+# text. The place for weather and sun times. Empty uses your location. Write several places with
+# commas, and here means your location.
+weather_place =
+# on or off. Lets a live wallpaper move. Turn it off to draw it still.
+wallpaper_motion = true
+# Free form lines of this section:
+# One page. The number runs 1 to 9. Then come the windows in tiling order. A page with grid puts each
+# window on its own cells: width x height + column + row. Add name:Title to name the page. A slash
+# gives the layout for the other turn of the phone.
+workspace = 1, grid 4x8, clock 4x2+0+0, weather 2x2+0+2
+# The same as workspace, for the folded screen of a foldable. The plain lines are the open screen's.
+folded_workspace = 1, grid 4x8, clock 4x2+0+0
+# The sizes a page keeps after you drag the gaps between its windows. The number is the page. Each
+# ratio runs 0.05 to 0.95, a dash keeps the default, and h or v forces a direction.
+split = 1, 0.5, 0.4h, -
+# The same as split, for the folded screen of a foldable.
+folded_split = 1, 0.5, 0.4h, -
+
+# ===== general { } =====
+# The spacing, borders, layout and behaviour of home.
+general {
+    # whole number, 0 to 60. Space between two tiled windows, in dp.
+    gaps_in = 5
+    # whole number, 0 to 80. Space between the windows and the screen edge, in dp.
+    gaps_out = 12
+    # whole number, 0 to 20. Border thickness in dp. 0 removes borders.
+    border_size = 3
+    # text. The border of the window you use. One colour is solid. Two or more colours make a gradient
+    # that turns by an angle in deg. theme takes the theme's own gradient.
+    col.active_border = theme 45deg
+    # number, 0 to 1. How bright the dimmed gradient on inactive windows is.
+    inactive_glow = 0.6
+    # one of the words, dwindle, master. How a page without a grid tiles. dwindle halves the space
+    # again for each window. master keeps one big window and stacks the rest beside it.
+    layout = dwindle
+    # one of the words, used, name. The order of the launcher (rofi): most opened first, or by name.
+    drun_sort = used
+    # on or off. When typing leaves exactly one app, open it at once.
+    drun_open_single = true
+    # on or off. Swipe past the last page to reach the first, and back.
+    loop_pages = true
+    # one of the words, last, first, stay. The home button. last keeps the page you left. first always
+    # goes to page 1. stay never moves.
+    return_page = last
+    # one of the words, system, 200, 300, 400, 500, 700, 1000. How long a long press takes, in
+    # milliseconds. system uses the time Android sets.
+    hold_time = system
+    # one of the words, full, quiet, bare. Text around window content. quiet drops counts, headings
+    # and hints. bare drops titles too.
+    text_lines = full
+    # text. What a pull down on home opens: sheet, notifications, quick, search, none, or an app
+    # written as com.app/.Main.
+    pull_down = sheet
+    # one of the words, off, double_tap. double_tap: a double tap on empty space locks the phone.
+    lock_gesture = off
+    # one of the words, count, dot, none. Notification badges on app icons.
+    badges = count
+    # one of the words, system, portrait, landscape, auto. Whether home turns. system follows your
+    # auto rotate. auto always turns.
+    rotation = system
+    # text. Two screen phones: the gap kept over the hinge. auto, off, or a size in dp from 8 to 80.
+    hinge_gap = auto
+    # on or off. true: sizes and places change only in edit mode. Hold an empty spot to edit.
+    lock_layout = true
+    # one of the words, phone, 12h, 24h. The clock format everywhere. phone follows Android.
+    clock = phone
+    # one of the words, c, f. The temperature unit: c or f.
+    units = c
+    # text. The date format. auto, or a pattern like %A %e %B, %e %b %Y, %b %e %Y, %d.%m.%Y, %m/%d/%Y,
+    # %Y-%m-%d.
+    date = auto
+    # one of the words, auto, metno, ecmwf, icon, gfs, meteofrance. The forecast model. auto picks the
+    # best one for each place.
+    weather_model = auto
+    # text. Pro. The package name of an icon pack, or none.
+    icon_pack = none
+    # number, 0.6 to 1.5. Icons in their box. Raise it for packs that draw small.
+    icon_size = 1.0
+    # text. The border of the other windows. theme means the same gradient, dimmed. A colour turns the
+    # gradient off for them.
+    col.inactive_border = theme
+    # text. The app a calendar tap opens. ask lets you choose each time. Or give a package name.
+    calendar_app = ask
+}
+
+# ===== decoration { } =====
+# Corners, opacity, glass, glow and shadow.
+decoration {
+    # whole number, 0 to 80. Corner radius of windows, in dp. 0 is sharp.
+    rounding = 16
+    # number, 0.1 to 1. Opacity of the window you use.
+    active_opacity = 1.0
+    # number, 0.1 to 1. Opacity of the other windows.
+    inactive_opacity = 0.92
+    # number, 0 to 1. Darkens windows without focus. true means 0.25 and false means 0.
+    dim_inactive = 0.0
+    # text. The window fill. 0 is fully clear and 1 is solid. auto keeps text readable.
+    glass_opacity = auto
+    # number, 0.2 to 1. Opacity of rofi and the menus.
+    menu_opacity = 0.88
+    # on or off. A neon ring where your finger lands.
+    ripple = true
+}
+
+# ===== decoration { blur { } } =====
+# Frosted glass behind windows. Written as blur { } inside decoration { }.
+decoration {
+    blur {
+        # on or off. Frosted glass behind windows.
+        enabled = true
+        # whole number, 1 to 40. How far the blur spreads.
+        size = 8
+        # whole number, 1 to 4. Blur quality. More passes are smoother and cost more.
+        passes = 3
+        # number, 0 to 1. How much colour bleeds through the glass.
+        vibrancy = 0.75
+        # number, 0 to 1. Theme colour laid over the glass. 0 is clear and 1 is solid.
+        glass = 0.3
+    }
+}
+
+# ===== decoration { glow { } } =====
+# Border colours that bloom around the focused window. Written as glow { } inside decoration { }.
+decoration {
+    glow {
+        # on or off. Border colours bloom out around the focused window.
+        enabled = true
+        # whole number, 1 to 60. How far the glow reaches, in dp.
+        range = 26
+        # number, 0 to 1. Glow strength.
+        power = 1.0
+        # one of the words, touch, focus, all. Which window glows. touch is the one you use, focus the
+        # focused one, all every window.
+        follow = touch
+    }
+}
+
+# ===== decoration { shadow { } } =====
+# The drop shadow under windows. Written as shadow { } inside decoration { }.
+decoration {
+    shadow {
+        # on or off. A drop shadow under windows.
+        enabled = true
+        # whole number, 0 to 100. How far the shadow spreads.
+        range = 20
+        # colour. The shadow colour, as rgba(rrggbbaa).
+        color = rgba(05020cee)
+    }
+}
+
+# ===== fonts { } =====
+# Terminal and clock type.
+fonts {
+    # one of the words, jetbrains-mono, fira-code, meslo, hack, caskaydia-mono, system, file. The
+    # terminal font of every window, the bar, rofi and the menus. file is your own monospace ttf or
+    # otf font.
+    mono = jetbrains-mono
+    # text. The font of the big clock and temperature. Any Android family works: sans-serif,
+    # sans-serif-condensed, serif, monospace, serif-monospace, casual, cursive.
+    clock = sans-serif
+    # text. The thickness of the clock font, from 100 to 1000. Words work too: thin, light, regular,
+    # medium, semibold, bold, black.
+    clock_weight = 800
+    # number, 0.5 to 1. The size of big numbers in windows, like the temperature, the clock and
+    # timers.
+    big_size = 1.0
+}
+
+# ===== animations { } =====
+# Motion curves and speeds, written as in Hyprland.
+animations {
+    # on or off. The master switch for window motion.
+    enabled = true
+    # Free form lines of this section:
+    # Defines a named curve. x stays in 0 to 1. y may overshoot from -2 to 3. Repeat the line for more
+    # curves.
+    bezier = name, x1, y1, x2, y2
+    # One animation. Names: windows, fade, border, borderangle, workspaces. on is 1 or 0. speed runs 0
+    # to 10000 in units of 100 ms. curve is a bezier name. style is optional, like popin 75%, slide or
+    # loop.
+    animation = name, on, speed, curve, style
+}
+
+# ===== dwindle { } =====
+# The tiling ratio of the dwindle layout.
+dwindle {
+    # number, 0.1 to 0.9. Where the first split falls. Drag the gap between two windows to change it.
+    # Each page keeps its own as a split line.
+    split_ratio = 0.5
+    # number, 0.2 to 1.8. Hyprland's own key, where 1 is an even split. The app halves it and keeps it
+    # in range.
+    # default_split_ratio = (unset)
+}
+
+# ===== master { } =====
+# The tiling ratio of the master layout.
+master {
+    # number, 0.1 to 0.9. The share of the screen for the big master window.
+    mfact = 0.55
+}
+
+# ===== bar { } =====
+# The bar and the dock.
+bar {
+    # one of the words, show, hide. Hide gives windows the bar's space. Hold an empty spot for
+    # settings.
+    visible = hide
+    # one of the words, top, bottom. Where the bar sits.
+    position = top
+    # list, words such as workspaces, clock, cpu, memory, network, battery. The bar modules in the
+    # left zone, in any order.
+    modules_left = workspaces
+    # list, words such as workspaces, clock, cpu, memory, network, battery. The bar modules in the
+    # centre zone, in any order.
+    modules_center = clock
+    # list, words such as workspaces, clock, cpu, memory, network, battery. The bar modules in the
+    # right zone, in any order.
+    modules_right = cpu, memory, network, battery
+    # text. The bar clock. auto shows the date when it fits, else the time. Or give a pattern like
+    # %H:%M, %I:%M %p, %a %d %b, %A, %B, %Y.
+    clock_format = auto
+    # one of the words, active, all, off. Pills with a name show it: for the page on show, for all
+    # pages, or never.
+    workspace_names = active
+    # number, 0 to 1. Bar opacity. 0 is clear and 1 is solid.
+    opacity = 0.5
+    # one of the words, show, hide. Android's own status bar on top.
+    status_bar = hide
+    # one of the words, show, hide. An app dock along the bottom.
+    dock = hide
+    # whole number, 3 to 10. The number of apps in the dock.
+    dock_apps = 5
+    # on or off. Fill the slots after your own apps with the ones you open most.
+    dock_fill = true
+    # one of the words, color, theme, mono. The icon style in the dock and in app shelves. theme uses
+    # two tones of the theme.
+    dock_icons = color
+}
+
+# ===== haptics { } =====
+# Touch feedback.
+haptics {
+    # one of the words, off, soft, normal, strong. How strong the thunk, pop and click feel.
+    strength = normal
+    # on or off. Little clicks while scrolling and on sliders.
+    ticks = true
+}
+
+# ===== notifications { } =====
+# What the notification window, the pull down, badges and the lock screen list.
+notifications {
+    # one of the words, off, system, quiet. off lists everything. system hides ongoing, background and
+    # system notices. quiet hides silent ones too.
+    filter = system
+    # list. Apps that are never listed, by package name, separated by commas. Hold a card to add one.
+    hide_apps = none
+}
+
+# ===== lockscreen { } =====
+# The lock screen. The wallpaper shows there too.
+lockscreen {
+    # number, 0.5 to 1.6. The size of the clock.
+    clock_size = 1.0
+    # number, 0 to 2. Bloom strength of the clock.
+    clock_glow = 1.3
+    # whole number, 0 to 600. Seconds for the colours to turn once. 0 holds them.
+    gradient_speed = 30
+    # one of the words, ring, trace, off. How the seconds show.
+    seconds = ring
+    # on or off. Show the date.
+    date = true
+    # on or off. Show now playing. It needs notification access.
+    media = true
+    # one of the words, pills, card. Show the lock widgets as pills or as a card.
+    style = pills
+    # on or off. Borders bloom like the focused window.
+    glow = true
+    # number, 0 to 2. How far the scene drifts.
+    parallax = 1.0
+    # on or off. Bloom in when the screen turns on.
+    wake = true
+    # on or off. Show the clock.
+    clock = true
+    # on or off. Show the weather.
+    weather = true
+    # list. The lock widgets, separated by commas. Also network, uptime, inbox. Pro: steps, sleep,
+    # buds.
+    widgets = battery, weather, next, alarm
+    # one of the words, names, full, off. Anyone who holds the locked phone can read this list. names
+    # shows app, time and a count. full adds the title and text. off shows no list.
+    notifications = names
+    # list, words such as holidays, weather, forecast, sun, moon, battery, countdown, since, progress,
+    # lifedots, wordclock, gauges, storage, uptime, pomodoro, stopwatch, water, habits, clock,
+    # planets, world, donut, matrix, fire, aurora, health, devices, wind, emergency. Your own windows
+    # on the lock screen, in frosted cards. Up to 2, or 3 on a tablet. Only kinds that are safe for a
+    # stranger to see work. none shows no window.
+    windows = none
+    # one of the words, off, battery, day, year, weather, steps, holidays, moon. A live stat
+    # wallpaper.
+    stat = off
+    # text. home uses the desktop scene. A scene name sets the lock screen alone.
+    wallpaper = home
+    # text. Your own clock gradient, as two or more colours. Without it the clock wears the border
+    # colours.
+    # col.clock = (unset)
+}
+
+# ===== sheet { } =====
+# The pull down sheet, when pull_down is sheet.
+sheet {
+    # list. The windows on the sheet, top down. Any window kinds.
+    windows = toggles, cliamp, notifications, calendar
+    # one of the words, big, small, off. The clock on the sheet.
+    clock = big
+    # on or off. Show the next alarm, the next event and the weather under the clock.
+    glance = true
+    # on or off. Show buttons for Android's own shade and quick settings.
+    shade = true
+    # on or off. true: the first pull opens a short sheet and a second pull opens the full one. false:
+    # one full sheet.
+    two_step = true
+}
+
+# ===== screensaver { } =====
+# The screen saver while the phone charges or docks.
+screensaver {
+    # one of the words, live, blur, off. The live wallpaper, the frosted still, or black.
+    scene = live
+    # whole number, 1 to 3. Charge, plus current, plus heat.
+    rings = 3
+    # on or off. The bar on top: host, date, alarm, uptime.
+    bar = true
+    # on or off. A track under the clock that fills each minute.
+    seconds = true
+    # on or off. Volts, health and cycles in the battery box.
+    readings = true
+    # on or off. Dot graphs of the last day and the power draw.
+    graph = true
+    # on or off. Let Android dim the screen.
+    dim = false
+}
+
+# ===== debug { } =====
+# Tools for testing.
+debug {
+    # on or off. Shows frame statistics on the screen, for testing.
+    stats = false
+}
+
+# ===== parts { } =====
+# Which parts of a window show. Free form lines, one per window kind.
+parts {
+    # Free form lines of this section:
+    # The parts of a window kind that show, joined by plus signs. Set it from the window's what it
+    # shows menu.
+    <kind> = part+part
+}
+
+# ===== windows { } =====
+# Options for single windows. Every key starts with the window kind, like clock_seconds.
+windows {
+    # ---- air ----
+    # one of the words, eu, us. eu (European AQI) or us (US AQI).
+    air_scale = eu
+    # ---- aurora ----
+    # one of the words, now, tonight, 3days. now, tonight or 3days.
+    aurora_view = now
+    # ---- binary ----
+    # one of the words, bcd, binary. bcd (a column per digit) or binary (one row per unit).
+    binary_style = bcd
+    # on or off. The seconds row.
+    binary_seconds = true
+    # ---- breathe ----
+    # one of the words, box, 478, coherent, sigh. box, 478, coherent or sigh.
+    breathe_pattern = box
+    # one of the words, 1, 2, 3, 5, 10. A session: 1, 2, 3, 5 or 10 minutes.
+    breathe_minutes = 3
+    # on or off. A soft tick at each phase.
+    breathe_tick = true
+    # ---- browser ----
+    # one of the words, 9, 11, 13, 15. Text size: 9, 11, 13 or 15.
+    browser_text = 11
+    # ---- convert ----
+    # one of the words, length, weight, temp, volume, speed, area, data, time, money. The converter's
+    # kind: length, weight, temp, volume, speed, area, data, time, money.
+    convert_kind = length
+    # list. From and to per kind, as kind:from>to, comma separated (length:km>mi).
+    convert_units = none
+    # ---- cycle ----
+    # on or off. Plain words and no colours.
+    cycle_discreet = false
+    # on or off. A tip for the phase.
+    cycle_tips = true
+    # on or off. A heads up before the period.
+    cycle_heads_up = true
+    # ---- dice ----
+    # one of the words, coin, 1d6, 2d6, 3d6, 4d6, 5d6, d20. coin, 1d6 to 5d6, or d20.
+    dice_mode = 2d6
+    # ---- donut ----
+    # one of the words, slow, normal, fast. slow, normal or fast.
+    donut_speed = normal
+    # ---- git ----
+    # one of the words, both, github, gitlab. both, github or gitlab.
+    git_site = both
+    # one of the words, theme, green. theme or green.
+    git_colors = theme
+    # one of the words, auto, monday, sunday. The week starts: auto (your phone), monday or sunday.
+    git_week = auto
+    # ---- glyph ----
+    # one of the words, off, 10, 30. Turn the toy: off, every 10 or 30 seconds.
+    glyph_turn = off
+    # one of the words, 1, 3, 5, 10, 15, 25. The timer: 1, 3, 5, 10, 15 or 25 minutes.
+    glyph_minutes = 5
+    # ---- habits ----
+    # one of the words, monday, sunday. The week starts: monday or sunday.
+    habits_week = monday
+    # one of the words, auto, list, weeks, graph. auto, list, weeks or graph.
+    habits_view = auto
+    # ---- holidays ----
+    # text. Auto (your phone's country) or a two letter code (at, de, fr).
+    holidays_country = auto
+    # text. All, or a region code of the country (at-9).
+    holidays_region = all
+    # one of the words, auto, local, english. auto (local when it is the app's language), local or
+    # english.
+    holidays_names = auto
+    # one of the words, off, with, only. School breaks: off, with the holidays, or only.
+    holidays_school = with
+    # text. The school zone: auto (from the region) or its code (fr-zc).
+    holidays_zone = auto
+    # ---- iss ----
+    # one of the words, iss, tiangong, hubble. iss, tiangong or hubble.
+    iss_craft = iss
+    # one of the words, world, you. The map's middle: world or you.
+    iss_centre = world
+    # ---- life ----
+    # one of the words, soup, glider, pentomino, acorn. soup, glider, pentomino or acorn.
+    life_seed = soup
+    # one of the words, slow, normal, fast. slow, normal or fast.
+    life_speed = normal
+    # ---- lyrics ----
+    # one of the words, 0, 500, 1000, -500, -1000. Lines early (plus) or late (minus): 0, 500, 1000,
+    # -500 or -1000 ms.
+    lyrics_offset = 0
+    # one of the words, auto, wide. Line spacing: auto or wide.
+    lyrics_spacing = auto
+    # ---- matchday ----
+    # list. Teams to follow as sport/league/id:name, comma separated (soccer/eng.1/359:arsenal).
+    matchday_teams = none
+    # ---- news ----
+    # list. Default, none, or feed addresses, comma separated.
+    news_feeds = default
+    # one of the words, auto, list, ticker. auto, list or ticker.
+    news_style = auto
+    # one of the words, slow, medium, fast. The ticker: slow, medium or fast.
+    news_speed = medium
+    # text. All feeds, or the address of the one feed to show.
+    news_only = all
+    # ---- notifications ----
+    # on or off. Tabs all, people, alerts and quiet over the list. A new install writes true, a
+    # missing line means false.
+    notifications_tabs = true
+    # on or off. A snooze 1h button on each card that is not quiet. A new install writes true, a
+    # missing line means false.
+    notifications_snooze = true
+    # ---- onthisday ----
+    # one of the words, picks, events, births, deaths. picks, events, births or deaths.
+    onthisday_kind = picks
+    # ---- people ----
+    # one of the words, call, text. A tap on a person: call or text.
+    people_tap = call
+    # ---- ping ----
+    # list. Up to 6 hosts to ping (router is your gateway), comma separated.
+    ping_hosts = 1.1.1.1, 8.8.8.8, router
+    # list. Sites to time (dns, connect, first byte), comma separated.
+    ping_sites = none
+    # one of the words, 1, 2, 5. A ping every 1, 2 or 5 seconds.
+    ping_every = 2
+    # ---- portfolio ----
+    # one of the words, EUR, USD, GBP, CHF, JPY, CAD, AUD. The home currency of the totals: EUR, USD,
+    # GBP, CHF, JPY, CAD, AUD.
+    portfolio_currency = EUR
+    # on or off. Money amounts as dots, percents stay.
+    portfolio_hide = false
+    # ---- passwords ----
+    # one of the words, password, phrase. password (letters and signs) or phrase (words).
+    passwords_kind = password
+    # whole number, 8 to 128. A password's length: 8 to 128.
+    passwords_length = 20
+    # list, words such as upper, lower, digits, symbols. What a password uses, joined by +: upper,
+    # lower, digits, symbols.
+    passwords_chars = upper+lower+digits+symbols
+    # on or off. Leave out look alike signs (I O l 0 1).
+    passwords_avoid = true
+    # whole number, 3 to 12. A phrase's words: 3 to 12.
+    passwords_words = 6
+    # one of the words, dot, space, underscore, comma, plus, none. Between a phrase's words: dot,
+    # space, underscore, comma, plus or none.
+    passwords_sep = dot
+    # on or off. Each word of a phrase starts with a capital.
+    passwords_caps = false
+    # on or off. A number in the phrase.
+    passwords_number = false
+    # on or off. Dots until you tap.
+    passwords_hide = true
+    # ---- progress ----
+    # one of the words, monday, sunday. The week starts: monday or sunday.
+    progress_week = monday
+    # ---- punch ----
+    # number, 1 to 120. Hours a week: 1 to 120.
+    punch_goal = 40
+    # ---- quakes ----
+    # one of the words, today, week, significant. today (2.5 and up), week (4.5 and up) or significant
+    # (a month).
+    quakes_show = today
+    # one of the words, newest, nearest. newest or nearest first.
+    quakes_order = newest
+    # ---- rates ----
+    # text. Auto (your phone's currency) or a code: eur, usd, gbp, chf, jpy, cny, cad, aud, nzd, sek,
+    # nok, dkk, pln, czk, huf, ron, try, inr, brl, mxn, krw, sgd, hkd, zar.
+    rates_base = auto
+    # list, words such as eur, usd, gbp, chf, jpy, cny, cad, aud, nzd, sek, nok, dkk, pln, czk, huf,
+    # ron, try, inr, brl, mxn, krw, sgd, hkd, zar. Currencies to show against the base, comma
+    # separated.
+    rates_pairs = usd, gbp, chf, jpy
+    # one of the words, 30, 90, 365. The chart: 30, 90 or 365 days.
+    rates_range = 30
+    # one of the words, 1, 10, 100, 1000. The amount converted: 1, 10, 100 or 1000.
+    rates_amount = 100
+    # ---- sea ----
+    # one of the words, metres, feet. Waves in metres or feet.
+    sea_units = metres
+    # ---- wind ----
+    # one of the words, knots, kmh, ms, mph, beaufort. knots, kmh, ms, mph or beaufort.
+    wind_unit = knots
+    # one of the words, rose, streaks, windsock, barbs, bars, calm. rose (compass), streaks (the
+    # window flows), windsock, barbs (a wind barb), bars (the next hours big) or calm (numbers,
+    # nothing moves).
+    wind_style = rose
+    # on or off. Streaks of wind behind the words (rose, streaks, windsock and barbs).
+    wind_streaks = true
+    # on or off. The streaks flow the way the wind blows, as quick as it blows.
+    wind_drift = true
+    # on or off. The needle sways with the gusts and the windsock flaps.
+    wind_sway = true
+    # on or off. Beaufort colours on the speed and the bars, calm blue to gale red.
+    wind_ramp = true
+    # on or off. A soft ring when the gusts beat the mean.
+    wind_pulse = true
+    # on or off. The strongest hour glows.
+    wind_peak_glow = true
+    # on or off. The speed counts up when it changes or comes into view.
+    wind_count = true
+    # on or off. The speed and the needle glow.
+    wind_glow = true
+    # ---- emergency ----
+    # on or off. Keep the home out of screenshots and casting while the card shows.
+    emergency_secure = true
+    # one of the words, red, accent. The header band: red or accent (the theme's colour).
+    emergency_band = red
+    # on or off. A heartbeat line runs along the header.
+    emergency_ecg = true
+    # on or off. The cross glows and breathes slowly.
+    emergency_breathe = true
+    # on or off. A soft ring pulses round the blood type.
+    emergency_pulse = true
+    # on or off. A scan line runs down the card when it comes into view.
+    emergency_scan = true
+    # on or off. A star of life instead of the plain cross.
+    emergency_star = false
+    # on or off. Nothing moves on the lock screen, so it reads at a glance.
+    emergency_lock_still = true
+    # ---- shelf ----
+    # list. Apps per row of each shelf by its id, comma separated: id:2 to id:8 (home:5); a shelf left
+    # out is auto.
+    shelf_row = none
+    # ---- ticker ----
+    # list. Yahoo symbols to watch, comma separated.
+    ticker_symbols = ^GSPC, AAPL, NVDA, BTC-USD, ETH-USD
+    # one of the words, 1d, 5d, 1mo, 1y. The chart: 1d, 5d, 1mo or 1y.
+    ticker_range = 1d
+    # ---- tldr ----
+    # list, words such as git, linux, hyprland, vim, adb. The packs, joined by +: git, linux,
+    # hyprland, vim, adb.
+    tldr_packs = git+linux+hyprland+vim+adb
+    # ---- toggles ----
+    # one of the words, tiles, pills, rings, list. tiles, pills, rings (conky) or list (btop).
+    toggles_style = tiles
+    # one of the words, auto, 3, 4, 5. auto, 3, 4 or 5 across (fewer when text is large).
+    toggles_columns = auto
+    # one of the words, all, 1, 2, 3. all, or 1, 2 or 3 rows with a more row for the rest.
+    toggles_rows = all
+    # on or off. A small arrow on tiles that only open an Android panel. A new install writes true, a
+    # missing line means false.
+    toggles_mark = true
+    # list, words such as torch, wifi, bluetooth, sound, dnd, location, saver, airplane, data, nfc,
+    # hotspot, volume, brightness, rotation, cast, camera, timer, calculator, screen. The actions
+    # shown, in order, comma separated: torch, wifi, bluetooth, sound, dnd, location, saver, airplane,
+    # data, nfc, hotspot, volume, brightness, rotation, cast, camera, timer, calculator, screen.
+    toggles_pick = torch, wifi, bluetooth, sound, dnd, location, saver
+    # ---- water ----
+    # one of the words, water, tea, coffee. What a tap logs: water, tea or coffee.
+    water_kind = water
+    # one of the words, 250, 330, 500. A glass: 250, 330 or 500 ml.
+    water_size = 250
+    # whole number, 250 to 8000. Ml a day: 250 to 8000.
+    water_goal = 2000
+    # ---- wifi ----
+    # one of the words, all, 2.4, 5, 6. The band shown: all, 2.4, 5 or 6 (GHz).
+    wifi_band = all
+    # ---- clock ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    clock_hours = auto
+    # ---- weather ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    weather_hours = auto
+    # ---- terminal ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    terminal_hours = auto
+    # ---- calendar ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    calendar_hours = auto
+    # ---- dash ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    dash_hours = auto
+    # ---- alarm ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    alarm_hours = auto
+    # ---- world ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    world_hours = auto
+    # ---- sun ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    sun_hours = auto
+    # ---- meeting ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    meeting_hours = auto
+    # ---- aurora ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    aurora_hours = auto
+    # ---- launches ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    launches_hours = auto
+    # ---- radar ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    radar_hours = auto
+    # ---- punch ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    punch_hours = auto
+    # ---- ping ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    ping_hours = auto
+    # ---- inbox ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    inbox_hours = auto
+    # ---- brief ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    brief_hours = auto
+    # ---- forecast ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    forecast_hours = auto
+    # ---- matchday ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    matchday_hours = auto
+    # ---- ring ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    ring_hours = auto
+    # ---- fasting ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    fasting_hours = auto
+    # ---- planets ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    planets_hours = auto
+    # ---- countdown ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    countdown_hours = auto
+    # ---- glyph ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    glyph_hours = auto
+    # ---- sea ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    sea_hours = auto
+    # ---- wind ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    wind_hours = auto
+    # ---- binary ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    binary_hours = auto
+    # ---- air ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    air_hours = auto
+    # ---- iss ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    iss_hours = auto
+    # ---- script ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    script_hours = auto
+    # ---- lock ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    lock_hours = auto
+    # ---- bar ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    bar_hours = auto
+    # ---- pull ----
+    # one of the words, auto, 12h, 24h. auto (follow general clock), 12h or 24h.
+    pull_hours = auto
+    # ---- apps ----
+    # on or off. Tabs in the apps window: all, frequent, recent, new.
+    apps_tabs = true
+    # one of the words, all, frequent, recent, new. The tab the apps window opens on: all, frequent,
+    # recent or new.
+    apps_open_on = all
+    # one of the words, grid, list. grid (icons with names) or list (one app per row).
+    apps_layout = grid
+    # on or off. List layout: a small icon before each name.
+    apps_list_icons = true
+    # one of the words, 1, 2, 3, auto. List layout: apps side by side, 1, 2, 3 or auto (by the
+    # window's width).
+    apps_list_cols = 1
+    # one of the words, small, medium, large. List layout: small, medium or large rows.
+    apps_list_size = medium
+    # one of the words, color, theme, mono, outline. color, theme, mono or outline (the app's own one
+    # colour icon).
+    apps_icons = color
+    # on or off. A window frame (false: the apps sit on the wallpaper).
+    apps_frame = true
+    # on or off. The A to Z letters on the right of the list (false: hidden, the edge still scrolls by
+    # letter).
+    apps_rail = true
+    # ---- world ----
+    # list. The cities of the world clock, as time zone names separated by commas.
+    world_clock = America/New_York, Europe/London, Asia/Tokyo, Australia/Sydney
+    # ---- pomodoro ----
+    # list. Focus, short break and long break, in minutes, each 1 to 180.
+    pomodoro = 25, 5, 15
+    # on or off. The watch beeper when a round ends.
+    pomodoro_sound = true
+    # on or off. The phone vibrates when a round ends.
+    pomodoro_vibrate = true
+    # ---- stopwatch ----
+    # on or off. The stopwatch shows tenths of a second.
+    stopwatch_tenths = true
+    # on or off. A ring that sweeps round once a minute while it runs.
+    stopwatch_ring = true
+    # on or off. Glowing digits.
+    stopwatch_glow = true
+    # on or off. Lap bars grow in on each lap.
+    stopwatch_bars = true
+    # on or off. A graph of the lap times.
+    stopwatch_graph = true
+    # on or off. A soft flash on each lap.
+    stopwatch_pulse = true
+    # ---- countdown ----
+    # on or off. A ring of the wait so far around the days.
+    countdown_ring = true
+    # on or off. Glowing digits.
+    countdown_glow = true
+    # on or off. A dot for each day or week of the wait.
+    countdown_dots = true
+    # on or off. The time left ticks each second.
+    countdown_seconds = true
+    # ---- wordclock ----
+    # one of the words, auto, english, deutsch. english, deutsch, or auto for the phone's language.
+    wordclock_language = auto
+    # on or off. New words light up letter by letter.
+    wordclock_ignite = true
+    # on or off. A shimmer over the letters each minute.
+    wordclock_shimmer = true
+    # ---- aurora ----
+    # on or off. The curtain sways.
+    aurora_sway = true
+    # on or off. Stars twinkle over it.
+    aurora_stars = true
+    # on or off. A shimmer runs along a strong storm.
+    aurora_shimmer = true
+    # ---- launches ----
+    # on or off. The rocket vents steam on its pad.
+    launches_steam = true
+    # on or off. It lifts off at T zero.
+    launches_liftoff = true
+    # ---- radar ----
+    # one of the words, town, region, country. town, region or country.
+    radar_zoom = region
+    # on or off. A radar arm sweeps round.
+    radar_sweep = true
+    # on or off. The last hour plays on a loop.
+    radar_loop = true
+    # on or off. Your place pulses.
+    radar_pulse = true
+    # ---- snake ----
+    # on or off. true: the walls kill; false: wrap round.
+    snake_walls = true
+    # one of the words, calm, normal, fast. calm, normal or fast.
+    snake_speed = normal
+    # one of the words, random, daily. random, or daily: the same apples for everyone today.
+    snake_apples = random
+    # on or off. It plays itself until you tap.
+    snake_attract = true
+    # on or off. It breaks into pieces when it dies.
+    snake_shatter = true
+    # on or off. The body fades along its length.
+    snake_trail = true
+    # on or off. A ring bursts where it eats.
+    snake_burst = true
+    # ---- since ----
+    # on or off. Changed digits roll like an odometer.
+    since_roll = true
+    # on or off. A milestone day turns the digits gold.
+    since_gold = true
+    # on or off. A reset lets the old count fall as ash.
+    since_ash = true
+    # on or off. A light runs along the milestone gauge.
+    since_sheen = true
+    # ---- punch ----
+    # on or off. The in dot pulses while you work.
+    punch_pulse = true
+    # on or off. A clock out grows the day into the week.
+    punch_slide = true
+    # on or off. The week goal turns the bars gold.
+    punch_gold = true
+    # ---- water ----
+    # on or off. The water sloshes and settles after a glass.
+    water_slosh = true
+    # on or off. Bubbles climb for a few seconds.
+    water_bubbles = true
+    # on or off. The glass glows at the goal.
+    water_glow = true
+    # ---- breathe ----
+    # on or off. The dot leaves a fading trail.
+    breathe_trail = true
+    # on or off. The inside fills as you breathe in.
+    breathe_fill = true
+    # on or off. The shape blooms open at the end.
+    breathe_bloom = true
+    # ---- tally ----
+    # on or off. The number rolls up or down on a tap.
+    tally_roll = true
+    # on or off. A spark flies with each tap.
+    tally_spark = true
+    # on or off. The number turns gold at the goal.
+    tally_gold = true
+    # ---- dice ----
+    # on or off. Dice hop and tumble as they roll.
+    dice_bounce = true
+    # on or off. The rims flash and spark on landing.
+    dice_flash = true
+    # on or off. Faces lit from the top with a side.
+    dice_3d = true
+    # on or off. A chart of the last rolls.
+    dice_chart = true
+    # ---- fortune ----
+    # on or off. A new quote types itself in.
+    fortune_type = true
+    # on or off. The bubble and cow in the border colours.
+    fortune_tint = true
+    # on or off. The cow blinks now and then.
+    fortune_blink = true
+    # ---- pet ----
+    # on or off. The pet looks round, bounces and wiggles.
+    pet_idle = true
+    # on or off. A bubble says what it wants; hearts after care.
+    pet_bubbles = true
+    # on or off. The pet lit from the top, with a shadow.
+    pet_shade = true
+    # ---- binary ----
+    # on or off. Binary lights along the border colours.
+    binary_gradient = true
+    # on or off. A light flashes on and fades off.
+    binary_afterglow = true
+    # on or off. A soft halo round each lit light.
+    binary_halo = true
+    # ---- progress ----
+    # on or off. Progress bars along the border colours.
+    progress_gradient = true
+    # on or off. A light runs down the bars each minute.
+    progress_shimmer = true
+    # on or off. The year map in colour.
+    progress_map = true
+    # ---- habits ----
+    # on or off. Longer runs light brighter.
+    habits_heat = true
+    # on or off. The running streak glows.
+    habits_glow = true
+    # on or off. A light runs down the streak when marked.
+    habits_sweep = true
+    # on or off. Sparks when every habit of the day is done.
+    habits_party = true
+    # ---- cycle ----
+    # on or off. Today glows on the cycle ring.
+    cycle_glow = true
+    # ---- inbox ----
+    # on or off. The lit tab slides across.
+    inbox_slide = true
+    # on or off. A running event's bar glows.
+    inbox_glow = true
+    # ---- brief ----
+    # on or off. The big date and the curve glow.
+    brief_glow = true
+    # on or off. A cursor blinks after the last line.
+    brief_cursor = true
+    # ---- notepad ----
+    # on or off. Heads and the cursor glow.
+    notepad_glow = true
+    # on or off. A rule along the line numbers.
+    notepad_rule = true
+    # ---- forecast ----
+    # on or off. The chart and the now dot glow.
+    forecast_glow = true
+    # on or off. The band between highs and lows is filled.
+    forecast_fill = true
+    # ---- qr ----
+    # on or off. A new code assembles in a sweep.
+    qr_sweep = true
+    # on or off. A scan line passes when it shows.
+    qr_scan = true
+    # ---- term ----
+    # one of the words, small, normal, large, huge. Kitty text: small, normal, large or huge.
+    term_size = normal
+    # one of the words, block, bar, underline. Kitty cursor: block, bar or underline.
+    term_cursor = block
+    # on or off. The kitty cursor blinks.
+    term_blink = true
+    # whole number, 100 to 2000. Lines kitty keeps to scroll back: 100 to 2000.
+    term_lines = 400
+    # one of the words, fastfetch, clear. Kitty opens with fastfetch or a clean prompt (clear).
+    term_open = fastfetch
+    # ---- qr ----
+    # on or off. The finder squares glow.
+    qr_finder = true
+    # ---- tldr ----
+    # on or off. The command types itself out.
+    tldr_type = true
+    # on or off. Flags, placeholders and pipes in colour.
+    tldr_colour = true
+    # on or off. A copied example lights up.
+    tldr_flash = true
+    # ---- air ----
+    # on or off. Specks drift, as thick as the air.
+    air_specks = true
+    # on or off. Pollen grains float up in season.
+    air_grains = true
+    # on or off. The 24 hour trace draws in.
+    air_draw = true
+    # ---- quakes ----
+    # on or off. Rings go out from a new quake.
+    quakes_ripples = true
+    # on or off. The night side of the map is shaded.
+    quakes_night = true
+    # on or off. The seismograph trembles.
+    quakes_seismo = true
+    # on or off. An M6 or more shakes the map.
+    quakes_shake = true
+    # ---- iss ----
+    # on or off. The station glints in sunlight.
+    iss_glint = true
+    # on or off. The night side of the map is shaded.
+    iss_night = true
+    # on or off. The ring of places that can see it.
+    iss_footprint = true
+    # on or off. An arrow pulses during a pass.
+    iss_lookup = true
+    # ---- rates ----
+    # on or off. The rates chart draws in.
+    rates_draw = true
+    # on or off. Its last point pulses.
+    rates_pulse = true
+    # on or off. A move of 1% in a day flashes the rate.
+    rates_flash = true
+    # ---- holidays ----
+    # on or off. A tree, fireworks, an egg or a calendar page.
+    holidays_art = true
+    # on or off. Confetti falls once on the day.
+    holidays_confetti = true
+    # ---- ping ----
+    # on or off. The ping trace head beats with each probe.
+    ping_beat = true
+    # on or off. Spikes and outages light up.
+    ping_flash = true
+    # on or off. A green sweep when a host answers again.
+    ping_sweep = true
+    # ---- git ----
+    # on or off. The contribution graph fills in column by column.
+    git_fill = true
+    # on or off. Today and the streak flame pulse a few beats.
+    git_pulse = true
+    # on or off. A snake eats through the graph once per show.
+    git_snake = true
+    # on or off. A new contribution bursts in sparks.
+    git_spark = true
+    # ---- onthisday ----
+    # on or off. The year rolls back to the event's.
+    onthisday_roll = true
+    # on or off. The timeline cursor slides to its dot.
+    onthisday_slide = true
+    # on or off. Events before 1900 fade in from sepia.
+    onthisday_sepia = true
+    # ---- cliamp ----
+    # one of the words, bars, off. cliamp, the music window. bars shows a real spectrum while music
+    # plays, once real visualizer is on in settings. off shows no spectrum.
+    cliamp_visualizer = bars
+    # on or off. List the player's queue when the tile is tall.
+    cliamp_queue = true
+    # ---- album ----
+    # on or off. The song's cover, soft and dimmed, behind cliamp and cava.
+    album_art = true
+    # one of the words, sharp, light, soft. How soft that cover is: sharp, light or soft.
+    album_blur = soft
+    # ---- btop ----
+    # on or off. Btop lists the apps you open most, under cpu.
+    btop_apps = false
+    # ---- shelf ----
+    # one of the words, auto, on, off. App names under the app shelf icons: auto (when tall enough) on
+    # off.
+    shelf_labels = auto
+    # ---- otp ----
+    # on or off. Pro: 2fa codes show as dots until tapped.
+    otp_hide = false
+    # ---- passwords ----
+    # on or off. A new password decodes in, under a second.
+    passwords_decode = true
+    # on or off. Letters, digits and symbols in their own colours.
+    passwords_colors = true
+    # on or off. The strength meter in segments with a glow.
+    passwords_meter = true
+    # on or off. A glow pulse on copy.
+    passwords_glow = true
+    # on or off. A ring round copy runs down the 30 s clipboard clear.
+    passwords_ring = true
+    # ---- friend ----
+    # on or off. Idle frames, thoughts, naps and twinkles, as fli animate.
+    friend_life = true
+    # on or off. A soft glow under the pet in the border gradient.
+    friend_glow = true
+    # on or off. Hearts after a pat, a hop after a meal or a game.
+    friend_hearts = true
+    # ---- gps ----
+    # on or off. Degrees minutes seconds instead of decimal degrees.
+    gps_dms = false
+    # one of the words, gps, balanced, low. gps (satellites, a fix a second), balanced (wifi and cell)
+    # or low.
+    gps_mode = gps
+    # on or off. The town name, from android's geocoder, once per km moved.
+    gps_place = true
+    # ---- sensors ----
+    # one of the words, turn, fixed. turn: the compass card turns with you; fixed: north up with a
+    # needle.
+    sensors_card = turn
+    # ---- health ----
+    # whole number, 1000 to 50000. The day's step goal, 1000 to 50000.
+    health_goal = 10000
+    # ---- clock ----
+    # on or off. A window frame like every other window (off: sits on the wallpaper).
+    clock_frame = false
+    # one of the words, border, split, sunset, aurora, mono, flow. border split sunset aurora mono
+    # flow (flow drifts).
+    clock_colors = border
+    # one of the words, off, soft, neon, ultra. off soft neon ultra.
+    clock_glow = neon
+    # on or off. A faded mirror under the digits.
+    clock_reflect = true
+    # on or off. A bright band crosses the digits every few seconds.
+    clock_shimmer = true
+    # one of the words, blink, steady, pulse. blink steady pulse.
+    clock_colon = blink
+    # one of the words, seconds, day, off. The bottom line: seconds, day (with hour ticks) or off.
+    clock_rail = seconds
+    # on or off. Seconds digits beside the time.
+    clock_seconds = false
+    # one of the words, auto, side, stacked. auto side stacked.
+    clock_layout = auto
+    # one of the words, full, short, upper, dots. full short upper dots.
+    clock_date_style = full
+    # one of the words, none, roll, fade. none roll fade: how a digit changes.
+    clock_digit_fx = roll
+    # on or off. Your own picture behind the clock, picked in the clock menu (it stays on this phone).
+    clock_picture = false
+    # number, 0 to 0.9. How much the picture is darkened so the clock reads, 0 to 0.9.
+    clock_dim = 0.4
+    # number, 0.5 to 2. The clock's size, 0.5 to 2 (it never grows out of its window).
+    clock_size = 1
+    # number, 0 to 1. Across the window: 0 left, 0.5 centre, 1 right.
+    clock_x = 0.5
+    # number, 0 to 1. Down the window: 0 top, 0.5 middle, 1 bottom.
+    clock_y = 0.5
+    # ---- ring ----
+    # one of the words, arcs, dots, blocks, radial, timeline. arcs dots blocks radial timeline.
+    ring_style = arcs
+    # on or off. A 12 hour face instead of the whole day.
+    ring_twelve = false
+    # on or off. All day events as a band round the ring.
+    ring_allday = true
+    # on or off. The arcs sweep in when it shows.
+    ring_sweep = true
+    # on or off. The event now shimmers every few seconds.
+    ring_shimmer = true
+    # on or off. The event now and the hand glow.
+    ring_glow = true
+    # ---- screentime ----
+    # one of the words, bars, line, dots, heat. The hours as bars line dots heat.
+    screentime_style = bars
+    # one of the words, arc, ring. The total on an arc or a full ring.
+    screentime_gauge = arc
+    # whole number, 0 to 1440. Minutes a day, 0 for no limit.
+    screentime_limit = 180
+    # on or off. The ring and the bars grow in.
+    screentime_grow = true
+    # on or off. The bars in the border gradient.
+    screentime_grad = true
+    # on or off. The total glows.
+    screentime_glow = true
+    # ---- data ----
+    # one of the words, bars, area, dots, calendar. The days as bars area dots calendar.
+    data_style = bars
+    # whole number, 0 to 1000. Your plan in GB a month, 0 for none.
+    data_cap = 0
+    # whole number, 1 to 28. The day of the month the plan starts again, 1 to 28.
+    data_renews = 1
+    # one of the words, mobile, wifi, both. What the big number counts: mobile wifi both.
+    data_count = mobile
+    # on or off. The bars rise in.
+    data_rise = true
+    # on or off. The gauge and bars in the border gradient.
+    data_grad = true
+    # on or off. A mark where the month should be by today.
+    data_pace = true
+    # ---- ticker ----
+    # one of the words, line, area, bars, candles, dots. The chart as line area bars candles dots.
+    ticker_style = area
+    # on or off. The chart draws in.
+    ticker_draw = true
+    # on or off. Its last point pulses.
+    ticker_pulse = true
+    # on or off. A price that moved flashes.
+    ticker_flash = true
+    # on or off. Every price glides along a tall window.
+    ticker_tape = true
+    # ---- lyrics ----
+    # one of the words, karaoke, terminal, single, words. karaoke terminal single words.
+    lyrics_style = karaoke
+    # on or off. The line fills in as it is sung.
+    lyrics_sweep = true
+    # on or off. A glow under the line being sung.
+    lyrics_glow = true
+    # on or off. Each new line eases in.
+    lyrics_ease = true
+    # ---- live ----
+    # one of the words, bars, pills, rings, dots. bars pills rings dots.
+    live_style = bars
+    # on or off. A light runs along the bars.
+    live_sheen = true
+    # on or off. The heads of the bars glow.
+    live_glow = true
+    # one of the words, thin, normal, bold. thin normal bold.
+    live_weight = normal
+    # ---- lifedots ----
+    # one of the words, life, year, month, week, day. life year month week day; a tap steps to the
+    # next.
+    lifedots_span = year
+    # one of the words, dots, squares, braille, bar. dots squares braille bar.
+    lifedots_style = dots
+    # whole number, 70 to 100. The years a life is counted to, 70 to 100.
+    lifedots_years = 80
+    # on or off. The dots fill in when it shows.
+    lifedots_fill = true
+    # on or off. The dot for now blinks.
+    lifedots_blink = true
+    # one of the words, thin, normal, bold. thin normal bold.
+    lifedots_weight = normal
+    # ---- mood ----
+    # one of the words, pixels, dots, calendar, line. pixels dots calendar line.
+    mood_style = pixels
+    # on or off. Sparks on a tap.
+    mood_pop = true
+    # on or off. Today and the streak glow.
+    mood_glow = true
+    # one of the words, thin, normal, bold. thin normal bold.
+    mood_weight = normal
+    # ---- fasting ----
+    # whole number, 12 to 36. Hours, 12 to 36.
+    fasting_goal = 16
+    # one of the words, ring, arc, bar, timeline. ring arc bar timeline.
+    fasting_style = ring
+    # on or off. The ring sweeps in.
+    fasting_sweep = true
+    # on or off. A glow when the goal is met.
+    fasting_glow = true
+    # one of the words, thin, normal, bold. thin normal bold.
+    fasting_weight = normal
+    # ---- calendars ----
+    # one of the words, list, cards, big, bars. list cards big bars.
+    calendars_style = list
+    # on or off. The dates glow.
+    calendars_glow = true
+    # on or off. A light runs along the bars.
+    calendars_sheen = true
+    # one of the words, thin, normal, bold. thin normal bold.
+    calendars_weight = normal
+    # ---- planets ----
+    # one of the words, list, sky, tonight, compass. list sky tonight compass.
+    planets_style = list
+    # on or off. The planets glow.
+    planets_glow = true
+    # on or off. Faint stars behind the sky.
+    planets_stars = true
+    # one of the words, thin, normal, bold. thin normal bold.
+    planets_weight = normal
+    # ---- apod ----
+    # one of the words, dither, duotone, halftone, photo. dither duotone halftone photo.
+    apod_style = dither
+    # on or off. A new picture wipes in.
+    apod_develop = true
+    # on or off. A glow round the picture.
+    apod_glow = true
+    # ---- word ----
+    # one of the words, card, terminal, big, flash. card terminal big flash.
+    word_style = card
+    # on or off. The word glows.
+    word_glow = true
+    # ---- donut ----
+    # one of the words, ascii, shade, braille. ascii shade braille.
+    donut_style = ascii
+    # on or off. The brightest light glows.
+    donut_glow = true
+    # on or off. The light runs through the theme's colours.
+    donut_ramp = true
+    # ---- fire ----
+    # one of the words, ascii, blocks, braille. ascii blocks braille.
+    fire_style = ascii
+    # on or off. The hottest flames glow.
+    fire_glow = true
+    # on or off. Real fire colours, false for the theme's.
+    fire_real = true
+    # on or off. Embers lift off the flames.
+    fire_sparks = true
+    # ---- life ----
+    # one of the words, blocks, cells, braille. blocks cells braille.
+    life_style = blocks
+    # on or off. Dead cells leave a fading trace.
+    life_ghosts = true
+    # on or off. Newborn cells glow.
+    life_glow = true
+    # on or off. Young cells bright, old ones settle.
+    life_ramp = true
+    # ---- glyph ----
+    # one of the words, round, square, bare. round square bare.
+    glyph_style = round
+    # on or off. Bright dots glow.
+    glyph_glow = true
+    # on or off. Dots ease on and off like leds.
+    glyph_fade = true
+    # on or off. A dot sweeps the rim each second.
+    glyph_sweep = true
+    # ---- sea ----
+    # one of the words, waves, surf, calm. waves surf calm.
+    sea_style = waves
+    # on or off. Whitecaps on the crests.
+    sea_foam = true
+    # on or off. The wave height glows.
+    sea_glow = true
+    # on or off. The waves roll.
+    sea_drift = true
+    # ---- people ----
+    # one of the words, circles, list, letters. circles list letters.
+    people_style = circles
+    # on or off. A colour for each person.
+    people_hues = true
+    # on or off. Initials glow.
+    people_glow = true
+    # ---- wifi ----
+    # one of the words, list, channels, radar. list channels radar.
+    wifi_style = list
+    # on or off. A colour for each network.
+    wifi_hues = true
+    # on or off. The strongest glows.
+    wifi_glow = true
+    # on or off. The radar beam turns.
+    wifi_sweep = true
+    # ---- define ----
+    # one of the words, card, terminal, chips. card terminal chips.
+    define_style = card
+    # on or off. The word glows.
+    define_glow = true
+    # ---- convert ----
+    # one of the words, card, terminal, chart. card terminal chart.
+    convert_style = card
+    # on or off. The answer rolls to a new value.
+    convert_roll = true
+    # on or off. The answer glows.
+    convert_glow = true
+    # ---- speed ----
+    # one of the words, gauge, terminal, graph. gauge terminal graph.
+    speed_style = gauge
+    # on or off. The needle eases to each value.
+    speed_sweep = true
+    # on or off. The dial and the answer glow.
+    speed_glow = true
+    # ---- uptime ----
+    # one of the words, status, terminal, graph. status terminal graph.
+    uptime_style = status
+    # on or off. Status dots breathe, a down site blinks.
+    uptime_pulse = true
+    # on or off. The banner and bars glow.
+    uptime_glow = true
+    # ---- hass ----
+    # one of the words, tiles, terminal, graph. tiles terminal graph.
+    hass_style = tiles
+    # on or off. Lit lights glow in their own colour.
+    hass_glow = true
+    # on or off. Open doors and motion pulse, taps ripple.
+    hass_pulse = true
+    # ---- discord ----
+    # on or off. A new post slides in with a ring that fades.
+    discord_glow = true
+    # on or off. The live dot breathes.
+    discord_pulse = true
+    # one of the words, full, short. full short.
+    discord_embeds = full
+    # ---- cava ----
+    # one of the words, bars, blocks, mirror, wave, radial, term, dots. cava, the visualizer window.
+    # The style of the bars.
+    cava_style = bars
+    # one of the words, vertical, across, mono. How the colours run: vertical goes bottom to top like
+    # cava, across goes left to right, mono is one colour.
+    cava_colors = vertical
+    # one of the words, thin, normal, wide. The width of the bars.
+    cava_bars = normal
+    # on or off. Falling caps over the bars.
+    cava_peaks = true
+    # on or off. The bars glow.
+    cava_glow = true
+    # ---- editor ----
+    # on or off. Json keys, strings and numbers in theme colors.
+    editor_colors = true
+    # on or off. Line numbers in the border gradient.
+    editor_gutter = true
+    # on or off. A map of the whole file on the right, when wide.
+    editor_minimap = true
+    # on or off. A status bar: json ok or error, lines, words, size.
+    editor_status = true
+    # on or off. Colored depth guides in the json tree.
+    editor_guides = true
+    # on or off. A glow on the line you type on.
+    editor_caret = true
+}

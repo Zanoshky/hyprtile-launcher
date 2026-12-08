@@ -1,0 +1,10 @@
+<section class="tile" aria-labelledby="how-h"><div class="title" aria-hidden="true">how it works</div><h2 id="how-h">How the file works</h2>
+<ul class="dots">
+<li>Open it from the menu, <code>text and json editor</code>, or hold an empty spot and use settings. When you save, everything reloads live.</li>
+<li>The syntax follows Hyprland: <code>section { key = value }</code>. Sections can nest. <code>#</code> starts a comment.</li>
+<li>Hyprtile skips a bad value or an unknown key and lists it as a note. The rest of the file still loads, so one typo does not break home.</li>
+<li>Hyprtile does not reject a number outside the allowed range. It moves the number to the nearest end of the range.</li>
+<li>If a file crashes home 3 times, Hyprtile runs the fresh look from memory until you change the file. Hyprtile sets aside a file over 1 MB as <code>hyprtile.conf.toobig</code>.</li>
+<li>Reset to defaults is the last row of help. It saves your old file as <code>hyprtile.conf.bak</code>.</li>
+<li>Anything that is not in the file keeps its default. A shared file never has passwords, health data or running state.</li>
+</ul></section>
