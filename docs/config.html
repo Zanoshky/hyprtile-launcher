@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Config editor and reference · Hyprtile user guide</title>
 <meta name="description" content="Edit hyprtile.conf online. Pick a value for every option, see the file change, copy it or download it. 512 options of Hyprtile 3.32.">
-<meta name="theme-color" content="#0a0717">
+<meta name="theme-color" content="#e6e0ff">
 <meta property="og:title" content="Config editor and reference · Hyprtile user guide">
 <meta property="og:description" content="Edit hyprtile.conf online. Pick a value for every option, see the file change, copy it or download it. 512 options of Hyprtile 3.32.">
 <meta property="og:image" content="img/look-pastel-haze.webp">
@@ -84,7 +84,7 @@ textarea.ce-in { min-height: 96px; font-family: var(--mono, monospace); }
 .lab { display: grid; gap: var(--gap-out); grid-template-columns: minmax(0, 1fr); align-items: start; margin-bottom: var(--gap-out); }
 @media (min-width: 940px) { .lab { grid-template-columns: 340px minmax(0, 1fr); } .stage { position: sticky; top: 12px; } }
 .stage { display: grid; gap: 12px; justify-items: center; }
-.phone-mock { position: relative; width: 300px; height: 600px; border-radius: 34px; padding: 6px; background: linear-gradient(#130e27, #130e27) padding-box, linear-gradient(135deg, #00e5ff, #8b5cff 45%, #ff2bd6 80%, #ffb000) border-box; border: 2px solid transparent; box-shadow: 0 0 40px rgba(139, 92, 255, 0.35); }
+.phone-mock { position: relative; width: 300px; height: 600px; border-radius: 34px; padding: 6px; background: linear-gradient(#1a1626, #1a1626) padding-box, var(--edge) border-box; border: 1px solid transparent; box-shadow: 0 24px 60px rgba(26, 22, 38, 0.32); }
 .screen { position: relative; width: 100%; height: 100%; border-radius: 28px; overflow: hidden; background: #000; }
 .wall { position: absolute; inset: 0; }
 .wall::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 38%; background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 24px 24px; transform-origin: bottom; transform: perspective(160px) rotateX(55deg); opacity: 0.6; }
@@ -116,14 +116,14 @@ textarea.ce-in { min-height: 96px; font-family: var(--mono, monospace); }
 .row .l { display: flex; justify-content: space-between; gap: 8px; font: 600 13px var(--mono); color: #fff; }
 .row .l output { color: var(--link); }
 .row input[type=range] { width: 100%; min-height: 32px; accent-color: #ff5fd8; }
-.row select { width: 100%; min-height: 44px; background: #0f0a20; color: #fff; border: 1px solid rgba(139, 92, 255, 0.5); border-radius: 10px; padding: 0 10px; font: 600 14px var(--mono); }
+.row select { width: 100%; min-height: 44px; background: #1a1626; color: #fff; border: 1px solid rgba(199, 181, 255, 0.45); border-radius: 10px; padding: 0 10px; font: 600 14px var(--mono); }
 .row.chk { display: flex; align-items: center; gap: 10px; min-height: 44px; font: 600 13px var(--mono); color: #fff; cursor: pointer; }
 .row.chk input { width: 22px; height: 22px; accent-color: #ff5fd8; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chips button { min-height: 44px; padding: 0 14px; border-radius: 22px; border: 2px solid rgba(139, 92, 255, 0.5); background: #0f0a20; color: #fff; font: 700 13px var(--mono); cursor: pointer; }
-.chips button[aria-pressed=true] { border-color: #00e5ff; background: rgba(0, 229, 255, 0.16); }
+.chips button { min-height: 44px; padding: 0 14px; border-radius: 22px; border: 1px solid rgba(199, 181, 255, 0.45); background: #1a1626; color: #fff; font: 700 13px var(--mono); cursor: pointer; }
+.chips button[aria-pressed=true] { color: #1a1626; border-color: transparent; background: var(--grad); }
 .chips button:focus-visible, .row input:focus-visible, .row select:focus-visible, .copy:focus-visible { outline: 3px solid #ffb000; outline-offset: 2px; }
-.copy { min-height: 48px; padding: 0 18px; border: 0; border-radius: 24px; background: var(--grad); color: #0a0717; font: 800 14px var(--mono); cursor: pointer; }
+.copy { min-height: 48px; padding: 0 18px; border: 0; border-radius: 24px; background: var(--grad); color: #1a1626; font: 800 14px var(--mono); cursor: pointer; }
 pre.conf { overflow-x: auto; white-space: pre; }
 .tile { margin-bottom: var(--gap-out); }
 </style>
@@ -132,7 +132,7 @@ pre.conf { overflow-x: auto; white-space: pre; }
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <a class="brand" href="index.html"><img src="img/icon-192.png" alt="" width="30" height="30"><span>hyprtile</span></a>
-  <nav class="nav" aria-label="Guide pages"><ul><li><a href="index.html"><span class="ws" aria-hidden="true">1</span>home</a></li><li><a href="guide.html"><span class="ws" aria-hidden="true">2</span>guide</a></li><li><a href="use-cases.html"><span class="ws" aria-hidden="true">3</span>use cases</a></li><li><a href="cookbook.html"><span class="ws" aria-hidden="true">4</span>cookbook</a></li><li><a href="config.html" aria-current="page"><span class="ws" aria-hidden="true">5</span>config</a></li><li><a href="runbook.html"><span class="ws" aria-hidden="true">6</span>runbook</a></li><li><a href="faq.html"><span class="ws" aria-hidden="true">7</span>faq</a></li><li><a href="report.html"><span class="ws" aria-hidden="true">8</span>report a bug</a></li></ul></nav>
+  <nav class="nav" aria-label="Guide pages"><ul><li><a href="index.html">home</a></li><li><a href="guide.html">guide</a></li><li><a href="use-cases.html">use cases</a></li><li><a href="cookbook.html">cookbook</a></li><li><a href="config.html" aria-current="page">config</a></li><li><a href="runbook.html">runbook</a></li><li><a href="faq.html">faq</a></li><li><a href="report.html">report a bug</a></li></ul></nav>
 </header>
 <div class="wrap">
 <main id="main" class="ce ce-fade">

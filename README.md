@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/img/phone-1-home.webp" width="320" alt="The Hyprtile home screen">
+  <img src="docs/img/look-pastel-haze.webp" width="320" alt="The Hyprtile home screen">
 </p>
 
 This repo is the public home for Hyprtile users. It has the user guide, bug reports and feature requests. The app is a paid Android launcher. Its source is not here.
