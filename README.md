@@ -17,14 +17,14 @@
   <img src="docs/img/phone-1-home.webp" width="320" alt="The Hyprtile home screen">
 </p>
 
-This repo is the public home for Hyprtile users: the user guide, bug reports and feature requests. The app itself is a paid Android launcher and its source is not here.
+This repo is the public home for Hyprtile users. It has the user guide, bug reports and feature requests. The app is a paid Android launcher. Its source is not here.
 
 ## Quick start
 
 1. Install Hyprtile from Google Play. It runs on Android 10 or newer.
-2. Open it and take the tour. It acts out each gesture on your own windows.
-3. Tap set up your phone: default home, lock screen, notification access and more.
-4. Swipe sideways for workspaces, swipe up for rofi, double tap a window for full screen.
+2. Open it and take the tour. The tour acts out each gesture on your own windows.
+3. Tap set up your phone. It covers default home, lock screen, notification access and more.
+4. Swipe sideways for workspaces. Swipe up for rofi. Double tap a window for full screen.
 5. Hold an empty spot for edit mode, then pick a preset under look.
 
 ## The guide
@@ -43,7 +43,7 @@ The guide source is plain HTML in [docs](docs).
 
 1. Search the [open issues](https://github.com/Zanoshky/hyprtile-launcher/issues) first. If yours is there, add a thumbs up or a comment.
 2. Otherwise open a [bug report](https://github.com/Zanoshky/hyprtile-launcher/issues/new?template=bug_report.yml) or a [feature request](https://github.com/Zanoshky/hyprtile-launcher/issues/new?template=feature_request.yml).
-3. Add your app version, phone model and Android version, and a screenshot if you can. Crop out anything private first: issues are public.
+3. Add your app version, phone model and Android version. Add a screenshot if you can. Crop out all private data first, because issues are public.
 
 ## License
 
@@ -51,7 +51,7 @@ We share the guide text and images in this repo under [CC BY 4.0](LICENSE). The 
 
 ## Config pages
 
-`docs/config.html` is the online editor and reference for `hyprtile.conf`. `docs/hyprtile.conf.txt`, `docs/hyprtile-conf.json` and `docs/llms.txt` come from the same data. A script writes all four from the spec the app makes from its own source. Do not edit them by hand.
+`docs/config.html` is the online editor and reference for `hyprtile.conf`. `docs/hyprtile.conf.txt`, `docs/hyprtile-conf.json` and `docs/llms.txt` come from the same data. A script writes all four from the spec. The app makes the spec from its own source. Do not edit them by hand.
 
 After each release, make the spec in the app repo, then make the pages here:
 
@@ -60,4 +60,4 @@ cd ~/coding/hyprtile && ./gradlew :app:testDebugUnitTest --tests '*ConfSpecExpor
 cd ~/coding/hyprtile-launcher && node scripts/conf-pages.mjs ~/coding/hyprtile/app/build/conf-spec/hyprtile-conf.json
 ```
 
-Then commit and push. The script needs only Node. The text in `scripts/conf-intro.html` and the mockup in `scripts/conf-lab.html` go into the page as they are.
+Then commit and push. The script needs only Node. The text in `scripts/conf-intro.html` and the mockup in `scripts/conf-lab.html` go into the page without change.
