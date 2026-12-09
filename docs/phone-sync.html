@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Phone Sync · Hyprtile user guide</title>
-<meta name="description" content="Keep your Hyprtile theme in step with Omarchy on your computer, both ways. How to set up the Phone Sync plugin and pair your phone.">
+<meta name="description" content="Keep your Hyprtile theme the same as Omarchy on your computer, in both directions. Set up the Phone Sync plugin and pair your phone.">
 <meta name="theme-color" content="#0a0717">
 <meta property="og:title" content="Phone Sync · Hyprtile user guide">
-<meta property="og:description" content="Keep your Hyprtile theme in step with Omarchy on your computer, both ways. How to set up the Phone Sync plugin and pair your phone.">
+<meta property="og:description" content="Keep your Hyprtile theme the same as Omarchy on your computer, in both directions. Set up the Phone Sync plugin and pair your phone.">
 <meta property="og:image" content="img/look-pastel-haze.webp">
 <link rel="icon" type="image/png" href="img/icon-192.png">
 <link rel="stylesheet" href="style.css">
@@ -24,45 +24,46 @@
 <div class="eyebrow">~/phone-sync</div>
 <h1>Phone Sync</h1>
 <div class="underline" aria-hidden="true"></div>
-<p class="lede">Your phone and your Omarchy desktop, in the same colours.</p>
-<p>Pick a theme in Omarchy and Hyprtile follows, in the exact colours. Pick a theme in Hyprtile and Omarchy follows. It works over your own wifi. You do not install anything on the phone. You do not open ports on the computer.</p>
+<p class="lede">Your phone and your Omarchy desktop use the same colours.</p>
+<p>Pick a theme in Omarchy. Hyprtile changes to the exact same colours. Pick a theme in Hyprtile. Omarchy changes to it. This works over your own wifi. Do not install anything on the phone.</p>
+<p>Do not open ports on the computer.</p>
 <div class="tiles one">
 <section class="tile" id="what-you-need" aria-labelledby="what-you-need-h"><div class="title" aria-hidden="true">what you need</div><h2 id="what-you-need-h">What you need</h2>
 <ul class="dots">
-<li><strong>Hyprtile 1.3 or newer</strong> on your phone.</li>
-<li>A computer running <a href="https://omarchy.org/">Omarchy</a>, with the <strong>Phone Sync</strong> plugin.</li>
-<li>Both on the same wifi.</li>
+<li><strong>Hyprtile 1.3 or newer</strong> is on your phone.</li>
+<li>A computer that runs <a href="https://omarchy.org/">Omarchy</a> has the <strong>Phone Sync</strong> plugin.</li>
+<li>Both devices use the same wifi.</li>
 </ul>
 </section>
 <section class="tile" id="1-add-the-plugin-to-omarchy" aria-labelledby="1-add-the-plugin-to-omarchy-h"><div class="title" aria-hidden="true">1. add the plugin to omarchy</div><h2 id="1-add-the-plugin-to-omarchy-h">1. Add the plugin to Omarchy</h2>
-<p>Phone Sync is on its way to <a href="https://plugins.omarchy.org/">plugins.omarchy.org</a>. When that site lists it, install it from there, or run this in a terminal:</p>
+<p>Phone Sync will come to <a href="https://plugins.omarchy.org/">plugins.omarchy.org</a>. When that site lists it, install it from there. Or run this in a terminal:</p>
 <pre><code>omarchy plugin add https://github.com/Zanoshky/omarchy-phonesync.git --enable</code></pre>
-<p>If the phone icon is not on your bar yet, add "Phone Sync" from Setup, then Plugins.</p>
+<p>If the phone icon is not on your bar, add "Phone Sync" from Setup, then Plugins.</p>
 </section>
 <section class="tile" id="2-turn-on-link-in-hyprtile" aria-labelledby="2-turn-on-link-in-hyprtile-h"><div class="title" aria-hidden="true">2. turn on link in hyprtile</div><h2 id="2-turn-on-link-in-hyprtile-h">2. Turn on link in Hyprtile</h2>
-<p>Hold an empty spot on the desktop to open the menu, then tap <strong>link devices</strong> and turn <strong>link</strong> on. The menu shows your phone's name and its address on the wifi. Leave it open for now.</p>
+<p>Hold an empty spot on the desktop to open the menu. Tap <strong>link devices</strong>. Turn <strong>link</strong> on. The menu shows the name of your phone and its address on the wifi. Leave the menu open.</p>
 </section>
 <section class="tile" id="3-pair" aria-labelledby="3-pair-h"><div class="title" aria-hidden="true">3. pair</div><h2 id="3-pair-h">3. Pair</h2>
 <ol class="steps">
-<li>On the computer, click the phone icon in the bar. Your phone shows up in the list. Click it.</li>
-<li>Both screens now show a six digit code. Check that they match.</li>
-<li>Say yes on both. That is it.</li>
+<li>On the computer, click the phone icon in the bar. Your phone shows in the list. Click it.</li>
+<li>Both screens show a code of six digits. Make sure that the codes are the same.</li>
+<li>Say yes on both screens. Pairing ends.</li>
 </ol>
-<p>If the phone does not show up, click <strong>Pair by address</strong> and type the address from the phone's link menu. Some networks block finding devices.</p>
+<p>If the phone does not show in the list, click <strong>Pair by address</strong>. Type the address from the link menu of the phone. Some networks do not let devices find each other.</p>
 </section>
 <section class="tile" id="using-it" aria-labelledby="using-it-h"><div class="title" aria-hidden="true">using it</div><h2 id="using-it-h">How to use it</h2>
 <ul class="dots">
-<li><strong>Omarchy to phone.</strong> When you change the Omarchy theme, Hyprtile takes the same colours. For themes that Hyprtile already has, like Tokyo Night or Nord, Hyprtile uses its own version. Hyprtile copies any other theme exactly. It shows in your themes as "omarchy" plus its name.</li>
-<li><strong>Phone to Omarchy.</strong> When you pick a theme in Hyprtile, Omarchy changes to the theme with the same name. If Omarchy has no such theme, the plugin makes a full Omarchy theme from the phone's colours. It also makes a matching 4K background.</li>
-<li><strong>Newest wins.</strong> If you change the theme on one side while the other side is away, the newer pick wins when they connect again.</li>
-<li><strong>Right now.</strong> A middle click on the bar icon sends the current Omarchy theme to the phone at once.</li>
+<li><strong>Omarchy to phone.</strong> When you change the Omarchy theme, Hyprtile takes the same colours. Hyprtile has some themes already, such as Tokyo Night and Nord. For these, Hyprtile uses its own version. Hyprtile copies any other theme exactly. It shows in your themes as "omarchy" plus the name of the theme.</li>
+<li><strong>Phone to Omarchy.</strong> When you pick a theme in Hyprtile, Omarchy changes to the theme with the same name. If Omarchy has no such theme, the plugin makes a full Omarchy theme from the colours of the phone. It also makes a 4K background that matches.</li>
+<li><strong>Newest wins.</strong> Sometimes you change the theme on one side while the other side is away. When the devices connect again, the newer pick wins.</li>
+<li><strong>Right now.</strong> Click the bar icon with the middle button. This sends the current Omarchy theme to the phone at once.</li>
 </ul>
 </section>
 <section class="tile" id="privacy" aria-labelledby="privacy-h"><div class="title" aria-hidden="true">privacy</div><h2 id="privacy-h">Privacy</h2>
-<p>Everything goes straight between your phone and your computer on your own network. Hyprtile sends only the theme name and colours, and only to devices that you paired. Each message has a signature from a key that only those devices share. Nothing reaches the internet or us. The <a href="privacy.html">privacy policy</a> has the details.</p>
+<p>Everything goes straight between your phone and your computer on your own network. Hyprtile sends only the name and colours of the theme. It sends them only to devices that you paired. Each message has a signature from a key that only those devices share. Nothing goes to the internet or to us. The <a href="privacy.html">privacy policy</a> has the details.</p>
 </section>
 <section class="tile" id="to-stop" aria-labelledby="to-stop-h"><div class="title" aria-hidden="true">to stop</div><h2 id="to-stop-h">To stop</h2>
-<p>Turn link off on the phone, or forget the device in the link menu on either side.</p>
+<p>Turn link off on the phone. Or forget the device in the link menu on either side.</p>
 </section>
 </div>
 </main>
@@ -75,7 +76,7 @@
     <li><a href="https://github.com/Zanoshky/hyprtile-launcher/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/hyprtile-launcher/blob/main/LICENSE">License</a></li>
   </ul>
-  <p>We share the guide text and images under CC BY 4.0. The Hyprtile app itself is proprietary. Made by Marko Zanoski. Hyprtile is an independent app and is not affiliated with Hyprland, Omarchy, kitty or cliamp.</p>
+  <p>We share the guide text and images under CC BY 4.0. The Hyprtile app is proprietary. Marko Zanoski made it. Hyprtile is an independent app. It is not affiliated with Hyprland, Omarchy, kitty or cliamp.</p>
   </div>
 </footer>
 </div>
