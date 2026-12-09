@@ -1,7 +1,7 @@
 {
   "app": "hyprtile",
   "file": "hyprtile.conf",
-  "version": "3.33",
+  "version": "3.34",
   "format": "Hyprland style: section { key = value }, # comments, one setting per line",
   "sections": [
     { "name": "", "about": "Top of the file. Lines with no section set the look of the whole phone." },
@@ -120,7 +120,7 @@
     { "section": "windows", "key": "git_site", "group": "git", "kind": "word", "default": "both", "values": ["both", "github", "gitlab"], "about": "both, github or gitlab." },
     { "section": "windows", "key": "git_colors", "group": "git", "kind": "word", "default": "theme", "values": ["theme", "green"], "about": "theme or green." },
     { "section": "windows", "key": "git_week", "group": "git", "kind": "word", "default": "auto", "values": ["auto", "monday", "sunday"], "about": "The week starts: auto (your phone), monday or sunday." },
-    { "section": "windows", "key": "glyph_turn", "group": "glyph", "kind": "word", "default": "off", "values": ["off", "10", "30"], "about": "Turn the toy: off, every 10 or 30 seconds." },
+    { "section": "windows", "key": "glyph_turn", "group": "glyph", "kind": "word", "default": "off", "values": ["off", "10", "30"], "about": "Change the mode: off, every 10 or 30 seconds." },
     { "section": "windows", "key": "glyph_minutes", "group": "glyph", "kind": "word", "default": "5", "values": ["1", "3", "5", "10", "15", "25"], "about": "The timer: 1, 3, 5, 10, 15 or 25 minutes." },
     { "section": "windows", "key": "habits_week", "group": "habits", "kind": "word", "default": "monday", "values": ["monday", "sunday"], "about": "The week starts: monday or sunday." },
     { "section": "windows", "key": "habits_view", "group": "habits", "kind": "word", "default": "auto", "values": ["auto", "list", "weeks", "graph"], "about": "auto, list, weeks or graph." },

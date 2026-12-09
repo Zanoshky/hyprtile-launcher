@@ -1,6 +1,6 @@
 # Hyprtile conf
 
-> hyprtile.conf is the settings file of Hyprtile 3.33, an Android launcher. It has 512 options in 19 sections. This index lists the full reference in forms that scripts and AI can read.
+> hyprtile.conf is the settings file of Hyprtile 3.34, an Android launcher. It has 512 options in 19 sections. This index lists the full reference in forms that scripts and AI can read.
 
 ## Config
 

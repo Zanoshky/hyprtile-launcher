@@ -1,4 +1,4 @@
-# hyprtile.conf reference for Hyprtile 3.33
+# hyprtile.conf reference for Hyprtile 3.34
 # Hyprland style: section { key = value }, # comments, one setting per line.
 # Every option is shown as key = default, with its kind, range and meaning above it.
 # An option that is not in your file keeps its default. An option marked unset has no default value.
@@ -437,7 +437,7 @@ windows {
     # one of the words, auto, monday, sunday. The week starts: auto (your phone), monday or sunday.
     git_week = auto
     # ---- glyph ----
-    # one of the words, off, 10, 30. Turn the toy: off, every 10 or 30 seconds.
+    # one of the words, off, 10, 30. Change the mode: off, every 10 or 30 seconds.
     glyph_turn = off
     # one of the words, 1, 3, 5, 10, 15, 25. The timer: 1, 3, 5, 10, 15 or 25 minutes.
     glyph_minutes = 5
