@@ -43,8 +43,9 @@
   <li><code>pick your pages</code>: the free <a href="#ready">ready workspaces</a> as cards. Tick up to 3 pages. At a glance and music start ticked. They take the place of the starter pages. If you untick them all, you get <code>keep the starter pages ›</code>.</li>
   <li><code>make it your home</code>: tap <code>make it my home</code> and pick Hyprtile when Android asks which app opens on home. Then <code>take the tour ›</code>, or <code>later, take the tour ›</code>.</li>
 </ol>
-<p id="firsthint">Since 3.22 a new install starts on the look <b>midnight bloom</b>. The sample pages have empty rows. You can hold an empty row to add windows. Until you open the main menu 3 times, the biggest empty space shows a glass pill, <code>menu and settings</code>, with <code>hold empty space to edit your home</code> under it.
-Tap the pill to open the main menu. This is only for new installs. If you update, you keep your pages and you do not see it.</p>
+<p id="firsthint">Since 3.22 a new install starts on the look <b>midnight bloom</b>. The sample pages have empty rows. You can hold an empty row to add windows. Until you open the main menu 3 times, the biggest empty space shows a glass pill, <code>menu and settings</code>. The text <code>hold empty space to edit your home</code> is under it.
+Tap the pill to open the main menu.</p>
+<p>The pill is only for new installs. If you update, you keep your pages and you do not see the pill.</p>
 <p>Each screen has <code>‹ back</code>. The first run asks for no permission. Hyprtile asks for location, calendar and notification access the first time a window needs them. If you update from an older Hyprtile, you do not see the first run and you keep your pages.</p>
 <h3 id="setupguide">The setup guide</h3>
 <p>While the first steps are not done, the main menu starts with <code>finish setup</code>. It shows the number of steps that remain. The setup guide has 8 steps. The first 3 count for <code>finish setup</code>. Tap a step to open its page. Done steps show a tick.</p>
@@ -79,7 +80,7 @@ Tap the pill to open the main menu. This is only for new installs. If you update
   <li><code>swipe sideways</code>: move between pages.</li>
   <li><code>swipe up from the bottom</code>: find an app. Type to filter, tap to launch.</li>
 </ol>
-<p>A ghost finger acts each one out on your own windows, and a step is done when you do it yourself. The card has back, skip and end. TalkBack hears each step.</p>
+<p>A ghost finger shows each step on your own windows. A step is complete when you do it yourself. The card has back, skip and end. TalkBack hears each step.</p>
 <p>The end card, <code>tour done</code>, offers the <code>gesture cheat sheet</code>, and <code>undo the tour</code> if the tour changed your layout. Since 3.23, ending the tour early takes you home, and leaves edit mode if the tour turned it on.</p>
 <p>The <code>gestures</code> cheat sheet lists every gesture with what it does and how. Find both in the menu under <code>tour and gestures</code>, or type <code>tour</code> or <code>gestures</code> in the terminal.</p>
 
@@ -198,7 +199,8 @@ Tap the pill to open the main menu. This is only for new installs. If you update
 <p>Hold a window, let go, tap <code>place ›</code> and then <code>replace with</code>. The same sheet opens, with the live preview of every other window. At the top, the window that you replace has a <code>now</code> tag. Each row says <code>swap</code>. Tap a row and the new window takes the same place and size. Pro kinds open the pro menu without pro.</p>
 <h3 id="androidwidgets">Android widgets</h3>
 <p>With <a href="#pro">pro</a>, pick <b>android widget</b> in the sheet. The chooser is a gallery. Each app is a heading. Each widget of the app is a card.
-The card has the picture that the app ships for the widget, or the icon of the app if it ships none. It also has the name of the widget and the size that it opens at. From <code>replace with</code>, a widget takes the window's place and size, and one widget can replace another. Some widgets ask you to set them up first.</p>
+</p>
+<p>The card has the picture that the app ships for the widget. If the app ships none, the card has the icon of the app. The card also has the name of the widget and the size that it opens at. From <code>replace with</code>, a widget takes the place and size of the window. One widget can replace another widget. Some widgets ask you to set them up first.</p>
 
 </section>
 
@@ -213,7 +215,7 @@ The card has the picture that the app ships for the widget, or the icon of the a
   <li><b>By taps only:</b> the window menu, <code>place ›</code>, <code>rearrange</code> picks the window up. Tap a free spot or another window and it goes there.</li>
 </ul>
 <p>While you drag, the sheet names the drop: "swap", "split 2x2", or the size.</p>
-<p><b>Landscape.</b> Turn the phone and a free page fits the screen. Edit it in landscape and it keeps its own landscape layout, while portrait stays as it was. <code>rotation</code> in <code>home and apps</code> steps through follow phone, portrait, landscape and always turns.</p>
+<p><b>Landscape.</b> Turn the phone and a free page fits the screen. Edit the page in landscape. The page then keeps its own landscape layout. The portrait layout does not change. <code>rotation</code> in <code>home and apps</code> has four values: follow phone, portrait, landscape and always turns.</p>
 
 </section>
 
@@ -240,7 +242,7 @@ The card has the picture that the app ships for the widget, or the icon of the a
   <dt>one row per action</dt><dd>things the window does, like <code>refresh</code>, <code>reset</code> or <code>clear</code>, each with ↵. A fetch row reads <code>refresh</code>. A few read <code>reset</code> or <code>clear</code>.</dd>
   <dt>place ›</dt><dd>reads the size and the workspace, like <code>2x3 · workspace 1 ›</code>. The size shows on free pages. It opens <code>rearrange</code>, <code>move to workspace</code> and <code>replace with</code>, below.</dd>
   <dt>remove ✗</dt><dd>remove the window, with undo for 6 seconds</dd>
-  <dt>home screen ›</dt><dd>things about the page, not the window: <code>add a window</code>, <code>edit home screen</code>, <code>lock layout</code>, <code>fullscreen</code>, <code>flip split</code> where two windows share a split, <code>reset splits</code> on tiled pages (it sets sizes and flips back), <code>customize</code>, and <code>menu</code> when the bar is hidden.</dd>
+  <dt>home screen ›</dt><dd>things about the page, not the window. The rows are <code>add a window</code>, <code>edit home screen</code>, <code>lock layout</code>, <code>fullscreen</code>, <code>customize</code>, and <code>menu</code> when the bar is hidden. <code>flip split</code> shows where two windows share a split. <code>reset splits</code> shows on tiled pages. It sets sizes and flips back.</dd>
 </dl>
 <h3 id="winplace">Place</h3>
 <ul class="dots">
@@ -249,8 +251,8 @@ The card has the picture that the app ships for the widget, or the icon of the a
   <li><b>replace with:</b> turn this window into any other kind, or an Android widget, in the same place and size. See <a href="#replace">replace with</a>.</li>
 </ul>
 <h3 id="winfocus">Where the menu opens</h3>
-<p>The menu opens as a sheet on the other side of the window. The sheet is only as tall as its rows. Its sides line up with the window borders. The rest of the screen blurs, so only the window that you edit stays sharp.
-You see it change when you tap. A tap outside the sheet closes it. The title's ‹ goes up one menu.</p>
+<p>The menu opens as a sheet on the other side of the window. The sheet is only as tall as its rows. Its sides line up with the window borders. The rest of the screen blurs, so only the window that you edit stays sharp.</p>
+<p>You see the change when you tap. A tap outside the sheet closes it. The ‹ in the title goes up one menu.</p>
 <p>If you change a row, the menu stays open where you are. Then you can change the next row. A row that opens something else, like <code>replace with</code>, <code>remove</code> or <code>rearrange</code>, closes it.</p>
 <h3 id="winsettings">All windows in settings</h3>
 <p>Open the menu, <code>settings</code>, <code>windows</code>. It lists every kind of window. Each page has the same look, options and motion rows as the menu of the window. This is true for a window that you did not add too. Settings search finds these rows by their path, like <code>windows › clock</code>. Each change is a line in <code>hyprtile.conf</code>, see <a href="#conf">window settings in hyprtile.conf</a>.</p>
@@ -262,8 +264,8 @@ You see it change when you tap. A tap outside the sheet closes it. The title's �
 <p>Hyprtile has 70 window kinds: 51 free and 19 with <a href="#pro">pro</a>, plus Android widgets with pro. The groups below are the groups of <code>+ add</code>. Kinds that have a pro mark come with pro. Without pro, they show a pro card and fetch nothing. The picker still shows what each one looks like.</p>
 <h3 id="win-time">Time and weather</h3>
 <dl class="keys">
-  <dt id="clockpic">clock</dt><dd>the time in big gradient digits, with the date. Tap it to open your clock app. Since 3.30 the clock menu has <code>picture</code>: pick a photo from this phone and it sits behind the time. Hyprtile keeps the photo only on this phone and out of backups. It never writes the photo in hyprtile.conf.
-<code>dim</code> makes the photo dark, so the time is easy to read. <code>remove picture</code> takes it off. <code>size</code>, <code>across</code> and <code>down</code> set the size and the place of the clock. <code>layout</code> is auto, one row or two rows. See <a href="cookbook.html#clockpic">a clock over your own photo</a>.</dd>
+  <dt id="clockpic">clock</dt><dd>the time in big gradient digits, with the date. Tap it to open your clock app. Since 3.30 the clock menu has <code>picture</code>: pick a photo from this phone and it sits behind the time. Hyprtile keeps the photo only on this phone and out of backups. Hyprtile never writes the photo in hyprtile.conf.
+<code>dim</code> makes the photo dark, so the time is easy to read. <code>remove picture</code> takes the photo off. <code>size</code>, <code>across</code> and <code>down</code> set the size and the place of the clock. <code>layout</code> has three values: auto, one row and two rows. See <a href="cookbook.html#clockpic">a clock over your own photo</a>.</dd>
   <dt>world</dt><dd>a clock card for each city you pick</dd>
   <dt>weather</dt><dd>now, the next hours and the coming days, with sunrise and sunset</dd>
   <dt>wind</dt><dd>new in 3.27: wind speed in knots, direction, gusts and the day ahead, in six looks. Every part and effect has its own on or off switch.</dd>
@@ -292,7 +294,7 @@ You see it change when you tap. A tap outside the sheet closes it. The title's �
   <dt>notifications</dt><dd>your notifications as cards, mako style. Tap to open, swipe left to dismiss, hold for more.</dd>
   <dt>inbox</dt><dd>notifications and events as tabs</dd>
   <dt>brief</dt><dd>date, next event, weather, inbox, tasks and phone in one</dd>
-  <dt>apps</dt><dd>every app in a grid, pinned ones first. Tabs under the title switch the view: <code>all</code> (the grid as it was), <code>frequent</code> (opened most), <code>recent</code> (opened last) and <code>new</code> (installed last). Tap a tab or swipe sideways. At the first or last tab, a swipe turns the page. <code>app view tabs</code> turns the tabs off, and <code>apps open on</code> picks the view that opens first (conf keys <code>general:app_views</code> and <code>general:apps_open_on</code>). On Android 15 and later your private space has its own section at the end, with a lock and unlock button. While the section stays locked, its apps show nowhere, not even in search</dd>
+  <dt>apps</dt><dd>every app in a grid, pinned ones first. Tabs under the title switch the view: <code>all</code> (the grid as it was), <code>frequent</code> (opened most), <code>recent</code> (opened last) and <code>new</code> (installed last). Tap a tab or swipe sideways. At the first or last tab, a swipe turns the page. <code>app view tabs</code> turns the tabs off. <code>apps open on</code> picks the view that opens first. The conf keys are <code>general:app_views</code> and <code>general:apps_open_on</code>. On Android 15 and later your private space has its own section at the end, with a lock and unlock button. If you lock the section, its apps show nowhere, not even in search.</dd>
   <dt>app shelf</dt><dd>app icons you pick, one per cell, as a row or a block. See <a href="#shelf">the app shelf</a>.</dd>
   <dt>toggles</dt><dd>torch, ring mode, do not disturb and more</dd>
   <dt>battery</dt><dd>level, charge, heat and a graph of the day</dd>
@@ -355,7 +357,7 @@ You see it change when you tap. A tap outside the sheet closes it. The title's �
   <dt>editor</dt><dd>plain text and json files: format, check, tree</dd>
   <dt>passwords</dt><dd>strong passwords and passphrases, never saved. Hyprtile clears the clipboard after.</dd>
   <dt>clipboard</dt><dd>what you copy, sealed on this phone, with pins. Off until you turn it on.</dd>
-  <dt>friend</dt><dd>fli, the terminal pet, as a window: 18 pets with big line art, five traits (kindness, patience, playfulness, wisdom and humor) and 600 bits of everyday life advice. Roll an egg or type a seed; your terminal user name gives the same pet fli gave you.</dd>
+  <dt>friend</dt><dd>fli, the terminal pet, as a window. There are 18 pets with big line art. Each pet has five traits: kindness, patience, playfulness, wisdom and humor. The window has 600 bits of everyday life advice. Roll an egg or type a seed. Your terminal user name gives the same pet that fli gave you.</dd>
   <dt>gps</dt><dd>where you are and every satellite overhead, cgps style</dd>
   <dt>sensors</dt><dd>compass, level, motion, air pressure and light, live</dd>
   <dt>news</dt><dd>any RSS or Atom feed, riced like newsboat, that turns into a ticker tape when short</dd>
@@ -367,7 +369,7 @@ You see it change when you tap. A tap outside the sheet closes it. The title's �
   <dt>rates</dt><dd>currency rates from the central bank, with a chart of the month or the year</dd>
   <dt>ping</dt><dd>a gping style latency graph to a few hosts, and whether your sites are up</dd>
   <dt>git</dt><dd>your GitHub or GitLab contribution graph, the one in every ricer's readme</dd>
-  <dt>matchday</dt><dd>up to 3 teams from football, NBA, NFL, NHL and more: a countdown to kickoff, then the live score, goals, cards and stats, with form, the table and next fixtures. Each team has a lit badge in its colours. The score sits on a faint pitch. At full time the window says win, draw or loss. A goal bursts on screen in the colour of the scorer. It fetches only while the window is on screen.</dd>
+  <dt>matchday</dt><dd>up to 3 teams from football, NBA, NFL, NHL and more. First a countdown to kickoff shows. Then the live score, goals, cards and stats show, with form, the table and next fixtures. Each team has a lit badge in its colours. The score sits on a faint pitch. At full time the window says win, draw or loss. A goal bursts on screen in the colour of the scorer. The window fetches data only while it is on screen.</dd>
   <dt>devices</dt><dd>a verdict first, then your phone in the middle with your buds, headphones, watch and car around it, each with a battery ring. Away devices have a dashed ring. Each row has a gauge and the time left. The last day is a graph with a line for each device. Hold the window for a row to allow nearby devices.</dd>
   <dt>health</dt><dd>steps toward your goal, heart rate and sleep, from Health Connect or the phone's own step counter. It reads only what it shows, and nothing in the background.</dd>
   <dt>screen time</dt><dd>screen time today against your limit, your top apps, the hours and the week</dd>
@@ -385,13 +387,15 @@ You see it change when you tap. A tap outside the sheet closes it. The title's �
 <p>With pro, <code>icon pack</code> (menu, <code>home and apps</code>) uses any icon pack app that you have for the dock, shelves and apps. If you hold an app, you can use <code>change icon</code> to pick any icon from any pack. <code>icon size</code> helps packs that draw small.</p>
 <p>Windows show more when their tile is bigger. A tile too small for its content draws the window zoomed out, never squashed.</p>
 <h3 id="appswin">The apps window</h3>
-<p>The apps window shows a grid or, new in 2.70, a list with a letter rail down the edge. Open its menu, then <code>all settings</code>, to change it: hide the title, the count, the section headers or all apps; pick the frame, the rows and the icon style; set apps per row and the row size. <code>letter headers</code> and <code>letter rail</code> have switches. Turn them off if you do not want them. With the rail off the edge still scrolls by letter.</p>
-<p>Hold an app and choose <code>rename</code> to give it your own name. On Android 15 and later, you can hide or rename apps in your private space too. If you remove a work or private copy, Hyprtile removes only that copy. <code>hold time</code> in all settings sets how long a press must last to count as a hold.</p>
+<p>The apps window shows a grid or, new in 2.70, a list with a letter rail down the edge. Open its menu, then <code>all settings</code>, to change it. You can hide the title, the count, the section headers or all apps. You can pick the frame, the rows and the icon style. You can set apps per row and the row size.</p>
+<p><code>letter headers</code> and <code>letter rail</code> have switches. Turn them off if you do not want them. With the rail off, the edge still scrolls by letter.</p>
+<p>Hold an app and choose <code>rename</code> to give it your own name. On Android 15 and later, you can hide or rename apps in your private space too. If you remove a work or private copy, Hyprtile removes only that copy. <code>hold time</code> in all settings sets how long a press must last. A press of that length counts as a hold.</p>
 <h3 id="textlines">Text lines</h3>
 <p><code>text lines</code> has three levels: <code>full</code>, <code>quiet</code> and <code>bare</code>. One setting hides titles, counts and hints in every window. All settings is one scrolling column; rows show their value, and a row whose name wraps keeps its switch.</p>
 <p>Window options live in <code>hyprtile.conf</code> (<code>windows { kind_option }</code>), so you can share the look of a window with copy and paste. The app shelf has its own <code>shelf_row</code>, apps per row.</p>
 <h3 id="shelf">The app shelf</h3>
-<p>The app shelf is in the phone group of <code>+ add</code>. It holds one app per cell, at any size: 1x1 is one app, a 4x1 is a row of four, a 1x4 is a column, and 4x2 or bigger is a grid. It opens as a 4x1 row. Each shelf keeps its own apps, so you can have as many as you like.</p>
+<p>The app shelf is in the phone group of <code>+ add</code>. It holds one app per cell, at any size. A 1x1 shelf is one app. A 4x1 shelf is a row of four. A 1x4 shelf is a column. A shelf of 4x2 or bigger is a grid.</p>
+<p>The shelf opens as a 4x1 row. Each shelf keeps its own apps, so you can have as many as you like.</p>
 <ul class="dots">
   <li><b>Add an app:</b> tap a <code>+</code> on the shelf and pick from <code>add to the shelf</code>. Type to find one.</li>
   <li><b>Open an app:</b> tap its icon.</li>
@@ -404,7 +408,8 @@ You see it change when you tap. A tap outside the sheet closes it. The title's �
 </section>
 
 <section class="tile " id="school" aria-labelledby="school-h"><div class="title" aria-hidden="true">13b</div><h2 id="school-h">School holidays</h2>
-<p>The <b>holidays</b> window shows school breaks next to the public holidays. The dates come from OpenHolidays, for approximately 36 countries, for each country and each zone: a German state, a French zone, a Swiss canton, a Belgian community or a Dutch region. Hyprtile fetches them once a month and keeps them on the phone. While school is out, the big number changes to "school's out". A ring fills as the break goes. The ring ends on the day that school starts again.</p>
+<p>The <b>holidays</b> window shows school breaks next to the public holidays. The dates come from OpenHolidays, for approximately 36 countries. They are for each country and each zone. A zone is a German state, a French zone, a Swiss canton, a Belgian community or a Dutch region.</p>
+<p>Hyprtile fetches them once a month and keeps them on the phone. While school is out, the big number changes to "school's out". A ring fills as the break goes. The ring ends on the day that school starts again.</p>
 <p>Hold the window, let go and open <code>options</code>. After <code>country</code> and <code>region</code> come the school rows:</p>
 <dl class="keys">
   <dt>school holidays</dt><dd><code>with holidays</code> (the default), <code>only school</code> or <code>off</code>. Step it with ‹ and ›.</dd>
@@ -422,16 +427,18 @@ You see it change when you tap. A tap outside the sheet closes it. The title's �
   <dt>notifications ›</dt><dd>menu, <code>home and apps</code>: <code>filter</code> is show all, hide system, or hide system and silent. System noise like charging and USB notices stays out. To hide an app, hold it.</dd>
   <dt>notification badges</dt><dd>count, dot or none on app icons</dd>
 </dl>
-<p id="reply">Since 3.31 you can reply to a message without leaving home. A card has a <code>reply</code> pill if its app offers a reply, like WhatsApp, Telegram, Signal, Messages and other chat apps. <code>reply</code> is also in the long press menu of the card. It opens a field on the card with the keyboard, up to 3 of the app's ready made answers as pills, <code>send</code> and <code>cancel</code>. It works in the notifications window, the inbox and the pull down, never on the lock screen. The card shows <code>sent</code>.
-If the app refuses, the card says <code>could not send, open the app</code>. Your text goes only to the messaging app. Hyprtile never stores it and never logs it. To hide the pill, take the <code>reply</code> part out of what the window shows, or write <code>parts { notifications = reply }</code> in hyprtile.conf (join more parts with <code>+</code>); it covers the window, the inbox and the pull down. It is free and needs notification access. See <a href="cookbook.html#reply">reply to a message from home</a>.</p>
+<p id="reply">Since 3.31 you can reply to a message without leaving home. A card has a <code>reply</code> pill if its app offers a reply. Examples are WhatsApp, Telegram, Signal, Messages and other chat apps. <code>reply</code> is also in the long press menu of the card. It opens a field on the card with the keyboard. The field shows up to 3 ready made answers of the app as pills. It also shows <code>send</code> and <code>cancel</code>. It works in the notifications window, the inbox and the pull down. It never works on the lock screen.</p>
+<p>The card shows <code>sent</code>.
+If the app refuses, the card says <code>could not send, open the app</code>. Your text goes only to the messaging app. Hyprtile never stores it and never logs it. To hide the pill, take the <code>reply</code> part out of what the window shows. Or write <code>parts { notifications = reply }</code> in hyprtile.conf. Join more parts with <code>+</code>. The setting covers the window, the inbox and the pull down. The feature is free and needs notification access. See <a href="cookbook.html#reply">reply to a message from home</a>.</p>
 <h3 id="pulldown">Pull down</h3>
 <p>Menu, <code>home and apps</code>, <code>pull down</code> picks what a pull down from the top part of home opens: the <code>hyprtile panel</code>, <code>android notifications</code>, <code>quick settings</code>, <code>app search</code>, <code>nothing</code>, or <code>open an app</code> you pick. Over a list that scrolls, the list comes first.</p>
-<p>Since 3.26 the settings page also has its own <code>pull down</code> row, so everything about the pull is in one place: what it opens, <code>two step pull</code>, <code>notification tabs</code>, <code>app filters</code> and the windows on the sheet. The settings search finds the page too. With <code>two step pull</code> off, one pull opens everything.</p>
-<p id="twostep">The pull down has two steps. The first pull opens a short sheet: the clock, 6 round toggles and your notifications. Pull again for everything. To switch it off, use <code>two step pull</code> in the same menu, or <code>two_step = false</code> in <code>sheet { }</code>.
-When you update, Hyprtile switches it on one time. It does the same for the toggle arrows, notification tabs and snooze below. You can turn each one off again.</p>
+<p>Since 3.26 the settings page also has its own <code>pull down</code> row. Everything about the pull is in one place. It has what the pull opens, <code>two step pull</code>, <code>notification tabs</code>, <code>app filters</code> and the windows on the sheet. The settings search finds the page too. With <code>two step pull</code> off, one pull opens everything.</p>
+<p id="twostep">The pull down has two steps. The first pull opens a short sheet with the clock, 6 round toggles and your notifications. Pull again for everything. To switch it off, use <code>two step pull</code> in the same menu, or <code>two_step = false</code> in <code>sheet { }</code>.
+</p>
+<p>When you update, Hyprtile switches the two step pull on one time. It does the same for the toggle arrows, notification tabs and snooze below. You can turn each one off again.</p>
 <dl class="keys">
-  <dt>toggles</dt><dd>four looks: <code>tiles</code>, <code>pills</code>, <code>rings</code> and <code>list</code>, set with <code>toggles_style</code>. <code>toggles_columns</code> is auto or 3 to 5 across, and <code>toggles_rows</code> is all, or 1 to 3 rows with a more row for the rest. Tiles are at most 72 dp tall, so notifications get more room. On a short phone the toggles window gets smaller and scrolls. It does not disappear. Edit in place.
-Tap the cross to remove a toggle. Add one from the tray. Drag to change the order. That writes <code>toggles_pick</code>. With <code>toggles_mark</code> a small arrow marks a tile that only opens an Android panel.</dd>
+  <dt>toggles</dt><dd><code>toggles_style</code> sets one of four looks: <code>tiles</code>, <code>pills</code>, <code>rings</code> and <code>list</code>. <code>toggles_columns</code> is auto or 3 to 5 across. <code>toggles_rows</code> is all, or 1 to 3 rows with a more row for the rest. Tiles are at most 72 dp tall, so notifications get more room. On a short phone the toggles window gets smaller and scrolls. It does not disappear. Edit the toggles in place.
+Tap the cross to remove a toggle. Add one from the tray. Drag to change the order. This writes <code>toggles_pick</code>. With <code>toggles_mark</code>, a small arrow marks a tile that only opens an Android panel.</dd>
   <dt>notifications</dt><dd><code>notifications_tabs</code> adds tabs for all, people, alerts and quiet over the list. <code>notifications_snooze</code> adds a snooze 1h button on each card that is not quiet. Both are in the notifications window, under <code>options</code>. Since 3.26 <code>notification tabs</code> is also a switch on the <code>pull down</code> page in settings. It is the same option, so they always agree.</dd>
   <dt>app filters</dt><dd>the <code>app filters</code> switch on the <code>pull down</code> page in settings sets <code>apps_tabs</code> in <code>windows { }</code>: the tabs all, frequent, recent and new over the apps. It is the same option as <code>app view tabs</code> in the apps window.</dd>
   <dt>brightness</dt><dd>the brightness toggle shows the true % on phones where the scale does not end at 255, like some Xiaomi phones.</dd>
@@ -469,7 +476,7 @@ Tap the cross to remove a toggle. Add one from the tray. Drag to change the orde
   <dt>clear</dt><dd>clear the screen</dd>
   <dt>t ls</dt><dd>run a command in your Termux (see below)</dd>
 </dl>
-<p>Under <code>settings</code>, <code>for ricers</code>, <code>kitty</code> you set its text size, cursor (block, bar or underline), blink, how many lines it keeps and whether it opens with fetch or clear.</p>
+<p>Under <code>settings</code>, <code>for ricers</code>, <code>kitty</code> you set its text size, blink and how many lines it keeps. You also set the cursor (block, bar or underline) and whether the terminal opens with fetch or clear.</p>
 
 </section>
 
@@ -485,7 +492,8 @@ Tap the cross to remove a toggle. Add one from the tray. Drag to change the orde
 
 <section class="tile " id="browser" aria-labelledby="browser-h"><div class="title" aria-hidden="true">16c</div><h2 id="browser-h">The browser</h2>
 
-<p>For Insiders, the optional monthly subscription. It stays with Insider and does not come to pro. Add <b>browser</b> from the tools group. Web pages come in as plain text in your theme, like lynx and w3m: links in the accent colour, a tap follows one, and Back goes back. Tap the address at the top to type an address or words to search. A plain http address shows in red.</p>
+<p>This window is for Insiders, the optional monthly subscription. It stays with Insider and does not come to pro. Add <b>browser</b> from the tools group.</p>
+<p>Web pages come in as plain text in your theme, like lynx and w3m. Links have the accent colour. A tap follows a link. Back goes back. Tap the address at the top to type an address or words to search. A plain http address shows in red.</p>
 <p>The start page has a search box and your bookmarks. Search goes to DuckDuckGo, wiby or Wikipedia. Hold the window for its menu:</p>
 <dl class="keys">
   <dt>bookmark this, bookmarks</dt><dd>save the page, open or remove one, or put the first ones back</dd>
@@ -502,15 +510,15 @@ Tap the cross to remove a toggle. Add one from the tray. Drag to change the orde
 
 <section class="tile " id="discord" aria-labelledby="discord-h"><div class="title" aria-hidden="true">16d</div><h2 id="discord-h">The Discord window</h2>
 
-<p>For Insiders, the optional monthly subscription. It stays with Insider and does not come to pro. Add <b>discord</b> from the tools group. It shows the newest posts of one channel of your own Discord server, live, in your theme. It only reads: it never posts, reacts or marks anything.</p>
+<p>This window is for Insiders, the optional monthly subscription. It stays with Insider and does not come to pro. Add <b>discord</b> from the tools group. It shows the newest posts of one channel of your own Discord server, live, in your theme. It only reads: it never posts, reacts or marks anything.</p>
 <ol class="steps"><li>In the Discord Developer Portal make a bot of your own and invite it to your server with read access to one channel.</li><li>Open the window, paste the bot token, then pick the server and the channel.</li><li>The posts appear. Scroll up for older ones.</li></ol>
 <p>Nothing runs in the background and there are no notifications: the window asks Discord for new posts only while it is on screen. Hyprtile keeps the bot token sealed on this phone and out of backups. It sends the token only to discord.com. Posts go from Discord to your phone and nowhere else. Nothing goes to us. Without Insider, the window shows a faded sample and a tap opens the Insider menu.</p>
 
 </section>
 
 <section class="tile " id="portfolio" aria-labelledby="portfolio-h"><div class="title" aria-hidden="true">16e</div><h2 id="portfolio-h">The portfolio window</h2>
-<p>For Insiders, the optional monthly subscription. It stays with Insider and does not come to pro. Add <b>portfolio</b> from the tools group. It shows what your stocks and coins are worth and what you gained or lost. It has one total in your own currency.
-A bar shows how the total splits between holdings. Each holding has a row with its day line. The money on a row is in the own currency of that holding, with its sign, like +$1,722.10, +£31.90 or +€796.40. The total at the top stays in the currency that you chose.</p>
+<p>This window is for Insiders, the optional monthly subscription. It stays with Insider and does not come to pro. Add <b>portfolio</b> from the tools group. It shows what your stocks and coins are worth and what you gained or lost. It has one total in your own currency.</p>
+<p>A bar shows how the total splits between holdings. Each holding has a row with its day line. The money on a row is in the own currency of that holding, with its sign, like +$1,722.10, +£31.90 or +€796.40. The total at the top stays in the currency that you chose.</p>
 <ol class="steps"><li>Hold the window and tap <code>add holding</code>.</li><li>Type one line: the symbol, how many you own and the price you paid for each, like <code>NVDA 30 95</code> or <code>BTC-USD 0.15 52000</code>. Shares and buy price are optional, and a comma or a dot both work as the decimal mark.</li><li>Tap <code>holdings</code> to change the shares or the buy price of one, or to remove it.</li><li>Tap <code>currency</code> to pick the currency of the total: EUR, USD, GBP, CHF, JPY, CAD or AUD.</li></ol>
 <p><code>hide amounts</code> turns the money into dots and keeps the % values. Use it when someone looks over your shoulder. In <code>hyprtile.conf</code> the same two settings are <code>portfolio_currency</code> and <code>portfolio_hide</code>. The prices come from the same free quote feed as the ticker. If the feed has no exchange rate for a holding, Hyprtile leaves it out of the totals. The window then says that some totals are missing.</p>
 <p>Hyprtile keeps your holdings sealed on this phone and out of backups. It never writes them to the conf or to a log. It sends only the symbols to the quote feed, to ask for prices. Nothing goes to us. Without Insider, the window shows a faded sample and a tap opens the Insider menu.</p>
@@ -519,13 +527,13 @@ A bar shows how the total splits between holdings. Each holding has a row with i
 <section class="tile " id="music" aria-labelledby="music-h"><div class="title" aria-hidden="true">17</div><h2 id="music-h">Music, radio and cava</h2>
 
 <h3>cliamp</h3>
-<p>The music window, styled after cliamp by Bjarne Øverli (MIT): track and artist, time, Playing or Paused, a block spectrum, a seek bar, three keys and the playlist when the player shares one. Keys follow what the player allows. Tap a playlist row to jump to it.</p>
+<p>The music window has the style of cliamp by Bjarne Øverli (MIT). It shows track and artist, time, Playing or Paused, a block spectrum, a seek bar and three keys. It also shows the playlist when the player shares one. Keys follow what the player allows. Tap a playlist row to jump to it.</p>
 <p>More than one player? Swipe the track line or the <code>[app]</code> tag sideways to switch players. Tap the tag to open that app, and hold it for the list of players. Hyprtile stays on the app you last started, even between songs.</p>
 <p>Hold the window and let go. <code>look</code> steps through the spectrum styles. Under <code>options</code> are <code>real visualizer</code>, <code>music source</code>, <code>queue</code> and <code>radio ›</code>. <code>album art</code> puts the cover behind the player, and <code>album art blur</code> sets it sharp, light or soft. cava has the same two rows.</p>
 <h3>Radio</h3>
 <p>cliamp radio is part of the app: Lofi, Synthwave, EDM, Chiptunes, Amiga, NCS House, Dubstep, Drum and Bass, Trap, Phonk, Chill and more. Pick a station. The song title shows while it plays. Use next and previous to change stations. Radio by cliamp, radio.cliamp.stream. It connects only while a station plays.</p>
 <h3>cava</h3>
-<p>A visualizer in seven styles: bars, blocks, mirror, wave, radial, term and dots. cava shows only the sound; turn on the track and play keys in <code>shows</code>. Colors run vertical, across or mono. <code>look</code> steps through the styles, <code>music source</code> is under <code>options</code>, and <code>go to player</code> is a row of its own. Swipe cava sideways to switch players, or hold its title for the list.</p>
+<p>A visualizer in seven styles: bars, blocks, mirror, wave, radial, term and dots. cava shows only the sound. To show the track and play keys, turn them on in <code>shows</code>. Colors run vertical, across or mono. <code>look</code> steps through the styles, <code>music source</code> is under <code>options</code>, and <code>go to player</code> is a row of its own. Swipe cava sideways to switch players, or hold its title for the list.</p>
 <h3>The real visualizer</h3>
 <p>Turn on <code>real visualizer</code> in the menu, <code>home and apps</code>. Android asks for the microphone, because that permission reads the sound that the phone plays. Hyprtile reads only the loudness of each band. It keeps and sends nothing. Some players keep their sound private, and then the window says "no audio from this player".</p>
 
@@ -561,8 +569,8 @@ A bar shows how the total splits between holdings. Each holding has a row with i
   <dt>feel</dt><dd>haptics, scroll ticks, try every effect, pomodoro on time</dd>
 </dl>
 <h3 id="presets">Looks</h3>
-<p>Menu, <code>looks</code> holds 30 whole looks, as cards in five groups: mesh, whole builds, top rices, calm and neon. One tap changes the whole look: wallpaper, colours, glass, borders, fonts and clock. Your windows stay, and <code>your own look</code> at the end brings back the conf and wallpaper you had before trying these.
-Each card shows the look painted for real. A look built on a pro theme shows a pro tag, and without pro a tap opens the pro menu. 7 are pro: earthrise, vice city, synthwave 84, hackerman, crt boot, flexoki paper and neon canal. The five mesh looks are free.</p>
+<p>Menu, <code>looks</code> has 30 whole looks, as cards in five groups: mesh, whole builds, top rices, calm and neon. One tap changes the whole look: wallpaper, colours, glass, borders, fonts and clock. Your windows stay. <code>your own look</code> at the end brings back the conf and wallpaper that you had before you tried these.</p>
+<p>Each card shows the look painted for real. A look built on a pro theme has a pro tag. Without pro, a tap opens the pro menu. 7 looks are pro: earthrise, vice city, synthwave 84, hackerman, crt boot, flexoki paper and neon canal. The five mesh looks are free.</p>
 <p id="cutlooks">Since 3.24 there are 30 looks, down from 78. There is one look for each scene, and no two are alike. If you had a look that we cut, it stays as your own look. It shows under <code>your own</code> in <code>looks</code>, so nothing changes on your home. All the themes and all the wallpaper scenes are still in their own pickers. You can build any of the old combinations by hand.</p>
 <p>The five mesh looks are first in the list. Each has its own free theme, a drifting gradient wallpaper, a few calm windows and one accent. Since 3.22 a fresh install uses midnight bloom. Light ones: pastel haze and peach fizz. Dark ones: midnight bloom, mint frost and onyx gold. If you have a mesh look from an older version, Hyprtile changes it to the closest look that we kept.</p>
 <p>Then the whole builds, which change borders, glass, corners, fonts and the clock, not only the colours:</p>
@@ -601,8 +609,8 @@ Each card shows the look painted for real. A look built on a pro theme shows a p
 <div class="pair"><figure><div class="phone"><img src="img/look-pastel-haze.webp" width="540" height="1200" loading="lazy" alt="The pastel haze look: a violet clock over a lilac and pink gradient with dark rounded windows."></div><figcaption>pastel haze</figcaption></figure><figure><div class="phone"><img src="img/look-midnight-bloom.webp" width="540" height="1200" loading="lazy" alt="The midnight bloom look: a mesh look in violet and pink."></div><figcaption>midnight bloom</figcaption></figure><figure><div class="phone"><img src="img/look-peach-fizz.webp" width="540" height="1200" loading="lazy" alt="The peach fizz look: a mesh look in warm sunset colours."></div><figcaption>peach fizz</figcaption></figure></div>
 <div class="pair"><figure><div class="phone"><img src="img/look-mint-frost.webp" width="540" height="1200" loading="lazy" alt="The mint frost look: a mesh look in aurora green."></div><figcaption>mint frost</figcaption></figure><figure><div class="phone"><img src="img/look-onyx-gold.webp" width="540" height="1200" loading="lazy" alt="The onyx gold look: a mesh look in black and old gold."></div><figcaption>onyx gold</figcaption></figure></div>
 <h3>The themes</h3>
-<p>There are 40 themes, each in its own original colours: the 6 mesh themes, one for each mesh look, and 34 more. The house looks are hyper, synthwave, cyberpunk, vaporwave, outrun, borealis, sunset, toxic, ice, blood moon, deep ocean, sakura, navy, forest, cream and eink, grey ink on paper. The themes that people use most are Tokyo Night, Catppuccin Mocha and Latte, Gruvbox, Nord, Rose Pine, Everforest, Kanagawa, Dracula, GitHub Dark, One Dark, Monokai, Solarized Dark, Night Owl, Ayu Mirage, Palenight, Matte Black, Osaka Jade and Ristretto.</p>
-<p>With pro, you get 29 more themes under <code>pro themes</code>: pure black, pure white, gold, ember, jade, orchid, rose gold, blueprint, dune, nebula, miami, glacier, c64, c128, night red, and the top rice variants like gruvbox material, rose pine moon and dawn, tokyo night storm and moon, kanagawa dragon, catppuccin frappe, oxocarbon, synthwave 84, monokai pro, flexoki light, lumon, cyberdream, hackerman and ethereal. Night red uses only reds on black, like an astronomy app, so your eyes keep their dark sight.</p>
+<p>There are 40 themes, each in its own original colours: the 6 mesh themes, one for each mesh look, and 34 more. The house looks are hyper, synthwave, cyberpunk, vaporwave, outrun, borealis, sunset, toxic, ice, blood moon, deep ocean, sakura, navy, forest, cream and eink. Eink is grey ink on paper. People use these themes most: Tokyo Night, Catppuccin Mocha and Latte, Gruvbox, Nord, Rose Pine, Everforest, Kanagawa, Dracula, GitHub Dark, One Dark, Monokai, Solarized Dark, Night Owl, Ayu Mirage, Palenight, Matte Black, Osaka Jade and Ristretto.</p>
+<p>With pro, you get 29 more themes under <code>pro themes</code>. These are the themes: pure black, pure white, gold, ember, jade, orchid, rose gold, blueprint, dune, nebula, miami, glacier, c64, c128 and night red. The top rice variants are gruvbox material, rose pine moon and dawn, tokyo night storm and moon, kanagawa dragon, catppuccin frappe, oxocarbon, synthwave 84, monokai pro, flexoki light, lumon, cyberdream, hackerman and ethereal. Night red uses only reds on black, like an astronomy app. Your eyes keep their dark sight.</p>
 <h3 id="daynight">Day and night</h3>
 <p>The theme can change by itself: one theme by day, another by night. Open the menu, <code>fine tune</code>, <code>day and night</code>:</p>
 <dl class="keys">
@@ -615,8 +623,8 @@ Each card shows the look painted for real. A look built on a pro theme shows a p
 <p>The <code>theme</code> row in fine tune changes the side on show, when that side has its own theme. The lock screen and the screen saver follow too. In hyprtile.conf the keys are <code>theme_auto</code> (off, sun or hours), <code>theme_day</code>, <code>theme_night</code> and <code>night_filter</code>.</p>
 <div class="pair"><figure><div class="phone"><img src="img/new-day.webp" width="540" height="1080" loading="lazy" alt="Day and night by the sun, by day: the Catppuccin Latte theme in light grey and violet over the synthwave scene, with a clock, a weather window for Tokyo, an app shelf row of Chrome, Gmail, Maps and Photos, a 2x2 app shelf and the moon."></div><figcaption>by day: the day theme</figcaption></figure><figure><div class="phone"><img src="img/new-night.webp" width="540" height="1080" loading="lazy" alt="The same home by night: the night theme in dark navy and teal, the weather window for London says drizzle, and the drizzle falls faintly over the wallpaper."></div><figcaption>by night: the night theme</figcaption></figure></div>
 <h3 id="wallpapers">Wallpapers</h3>
-<p>Menu, <code>wallpaper</code> (Background) has three entries: <code>your own picture</code>, <code>your own video</code>, and the list of wallpapers for your apps. Open the list. At the top you see live weather and see through. Then you see plain, black, your own picture (when you have one), the own wallpaper of your phone, 7 photographs and 14 animations.
-Each card has a small live preview. A tap paints that wallpaper behind the menu, so you can try them in turn. A dot marks the wallpaper on show.</p>
+<p>Menu, <code>wallpaper</code> (Background) has three entries: <code>your own picture</code>, <code>your own video</code>, and the list of wallpapers for your apps. Open the list. At the top you see live weather and see through. Then you see plain, black, your own picture (when you have one), the own wallpaper of your phone, 7 photographs and 14 animations.</p>
+<p>Each card has a small live preview. A tap paints that wallpaper behind the menu, so you can try them in turn. A dot marks the wallpaper that shows now.</p>
 <dl class="keys">
   <dt>plain</dt><dd>the theme colour alone, nothing drawn, nothing moving (old paper and none open this)</dd>
   <dt>black</dt><dd>true black on any theme, nothing else (a saved <code>wallpaper = black</code> is this again)</dd>
@@ -636,14 +644,15 @@ Each card has a small live preview. A tap paints that wallpaper behind the menu,
   <dt>phone</dt><dd>your phone's own wallpaper, from any wallpaper app, behind the windows</dd>
   <dt>image, video</dt><dd>your own picture or video, listed once you pick one</dd>
 </dl>
-<p>The photographs do not move, so an idle photo wallpaper draws nothing. The 14 animations move at 30 frames a second or more. If a conf has an older value for a wallpaper that is gone, Hyprtile opens the Cat's Paw instead. The gone wallpapers are (silk, liquid, graphite, navy, rose, emerald, cream, forest, pines, hilltree, pillars, cosmic cliffs, orion nebula, milky way, aurora, nebula, peaks, pastel, blackhole, sakura, rocket, earthrise, moonsea, mistforest, lofirain, crtboot). Hyprtile still reads the old <code>wallpaper_motion</code> key and ignores it. Or type <code>wall warp</code> in the terminal.</p>
+<p>The photographs do not move, so an idle photo wallpaper draws nothing. The 14 animations move at 30 frames a second or more. If a conf has an older value for a wallpaper that is gone, Hyprtile opens the Cat's Paw instead. These wallpapers are gone: silk, liquid, graphite, navy, rose, emerald, cream, forest, pines, hilltree, pillars, cosmic cliffs, orion nebula, milky way, aurora, nebula, peaks, pastel, blackhole, sakura, rocket, earthrise, moonsea, mistforest, lofirain and crtboot. Hyprtile still reads the old <code>wallpaper_motion</code> key and ignores it. Or type <code>wall warp</code> in the terminal.</p>
 <h3 id="gradient">Your own gradient wallpaper</h3>
 <p>Set a gradient of your own colours from <code>hyprtile.conf</code>. Give two to eight colour stops and, if you like, one angle:</p>
 <pre class="conf" tabindex="0" aria-label="Gradient wallpaper line"><span class="k">wallpaper</span> = <span class="v">gradient rgba(0a0a14ff) rgba(1a1636ff) rgba(8ec5ffff) 45deg</span></pre>
 <p>A stop is <code>rgba(rrggbbaa)</code>, <code>rgb(rrggbb)</code>, <code>rgb(r,g,b)</code> or <code>0xaarrggbb</code>. End the <code>aa</code> in <code>ff</code> for fully opaque. Do not start a colour with <code>#</code> in the conf. <code>#</code> starts a comment. The angle is CSS style: <code>0deg</code> runs bottom to top, <code>90deg</code> runs left to right, turning clockwise. Without an angle it is <code>45deg</code>.
-Hyprtile does not use a line that it cannot read.
-Examples are one colour, 9 colours, a word that is not a colour, a second angle and an angle that is not a number. The conf then shows <code>bad value for wallpaper</code> with the reason, and the wallpaper stays as it was. Hyprtile holds channels above 255 at 255. The gradient is still, so an idle screen draws nothing.
-It works as the desktop wallpaper and on the lock screen. Use <code>lockscreen { wallpaper = ... }</code>, or let the lock screen follow home. To go back, set <code>wallpaper = plain</code> or any scene name.</p>
+Hyprtile does not use a line that it cannot read.</p>
+<p>Examples are one colour, 9 colours, a word that is not a colour, a second angle and an angle that is not a number. The conf then shows <code>bad value for wallpaper</code> with the reason. The wallpaper stays as it was. Hyprtile holds channels above 255 at 255. The gradient is still, so an idle screen draws nothing.
+</p>
+<p>The gradient works as the desktop wallpaper and on the lock screen. For the lock screen, use <code>lockscreen { wallpaper = ... }</code>, or let the lock screen follow home. To go back, set <code>wallpaper = plain</code> or any scene name.</p>
 <h3 id="liveweather">Live weather</h3>
 <p>Turn on <code>live weather</code> in <code>wallpaper</code>, and the real weather falls over your wallpaper: rain, drizzle, heavy rain, snow, fog and thunder. It follows the place the weather window shows. A clear or cloudy sky adds nothing. It shows on home, on the lock screen and on the screen saver. In hyprtile.conf it is <code>wallpaper_weather = on</code>.</p>
 <p>It costs little: about half a point of CPU.</p>
@@ -697,7 +706,7 @@ It works as the desktop wallpaper and on the lock screen. Use <code>lockscreen {
 
 <section class="tile " id="lock" aria-labelledby="lock-h"><div class="title" aria-hidden="true">21</div><h2 id="lock-h">Lock screen</h2>
 
-<p>Android does not let an app replace the lock screen, but it shows your wallpaper behind it. Hyprtile comes with a live wallpaper in the hyprlock style: the same moving scene, a big clock, and widgets for battery, weather, your next event and more.</p>
+<p>Android does not let an app replace the lock screen, but it shows your wallpaper behind it. Hyprtile comes with a live wallpaper in the hyprlock style. It has the same moving scene, a big clock, and widgets for battery, weather, your next event and more.</p>
 <p>Open the menu, <code>settings</code>, <code>lock screen</code>. The main rows are there, the rest under <code>fine tune</code>:</p>
 <dl class="keys">
   <dt>set as lock screen</dt><dd>opens the live wallpaper picker. Pick "Lock screen" or "Home and lock screen".</dd>
@@ -714,9 +723,9 @@ It works as the desktop wallpaper and on the lock screen. Use <code>lockscreen {
   <dt>style</dt><dd>pills or card</dd>
   <dt>seconds</dt><dd>ring, trace or off</dd>
 </dl>
-<p>A countdown, pomodoro or stopwatch that runs shows as a pill. Your work time shows as a pill too while you are clocked in to punch. The time ticks each second. You do not need a notification, on every Android version that Hyprtile runs on.</p>
+<p>A countdown, pomodoro or stopwatch that runs shows as a pill. Your work time shows as a pill too while you clock in with punch. The time ticks each second. You do not need a notification, on every Android version that Hyprtile runs on.</p>
 <h3 id="lockwins">Your windows on the lock screen</h3>
-<p>Android keeps app widgets off the lock screen, but the own windows of Hyprtile can draw there, in frosted cards. <code>widgets on the lock</code> lists the windows that can go there. Anyone who holds the phone sees them, so the list has only windows with no private data. No notes, passwords, 2fa, clipboard, calendar titles, terminal, browser, notifications or Android widgets. Windows on the lock screen take no touch.</p>
+<p>Android keeps app widgets off the lock screen. The own windows of Hyprtile can draw there, in frosted cards. <code>widgets on the lock</code> lists the windows that can go there. Anyone who holds the phone sees them, so the list has only windows with no private data. The list has no notes, passwords, 2fa, clipboard, calendar titles, terminal, browser, notifications or Android widgets. Windows on the lock screen take no touch.</p>
 <p>The kinds: holidays, weather, forecast, sun, moon, battery, countdown, since, progress, life dots, word clock, gauges, storage, uptime, pomodoro, stopwatch, water, habits, clock, planets, world, donut, matrix, fire, aurora, wind, emergency info, and with pro, health and devices. Health and devices show after you allow them in their window on home. Emergency info shows after you fill it in.</p>
 <p>Tap a kind to add it or take it off; the number is its place. Two show side by side on a phone, three on a tablet or in landscape. On a short screen the windows step aside before they cover the clock. Since 3.27 the windows get smaller while the phone charges, instead of hiding. <code>none</code> takes them all off.</p>
 <h3 id="lockstat">Stat wallpaper</h3>
@@ -747,13 +756,14 @@ It works as the desktop wallpaper and on the lock screen. Use <code>lockscreen {
   <dt>lock now</dt><dd>try it</dd>
 </dl>
 <p>Double tap empty wallpaper or the empty part of the bar and the phone locks, like the power button. Fingerprint and face unlock keep working. Windows keep their double tap for full screen, and gaps keep theirs for flip split.</p>
-<p>Android only lets an app lock the screen through an accessibility service, so Hyprtile first says what the Hyprtile lock service does: it locks the screen, does not read your screen, sees no other apps, and collects and shares no data. Tap <code>agree and open settings</code>, then turn on Hyprtile lock in Accessibility (it may be under downloaded apps). <code>lock phone</code> is in the <code>pages</code> menu too. In hyprtile.conf it is <code>lock_gesture = double_tap</code> under <code>general</code>.</p>
+<p>Android lets an app lock the screen only through an accessibility service. So Hyprtile first says what the Hyprtile lock service does. It locks the screen. It does not read your screen. It sees no other apps. It collects and shares no data. </p>
+<p>Tap <code>agree and open settings</code>, then turn on Hyprtile lock in Accessibility. It can be under downloaded apps. <code>lock phone</code> is in the <code>pages</code> menu too. In hyprtile.conf it is <code>lock_gesture = double_tap</code> under <code>general</code>.</p>
 </section>
 <section class="tile " id="settings" aria-labelledby="settings-h"><div class="title" aria-hidden="true">23</div><h2 id="settings-h">The menu</h2>
 
 <p>There is one main menu, the door to every setting. Hold an empty spot and tap <code>menu</code> on the strip, or tap <code>≡</code> on the bar when it shows. With the bar hidden, <code>home screen ›</code> in the window menu has a <code>menu</code> row too. The rows, top down:</p>
 <dl class="keys">
-  <dt>finish setup</dt><dd>only while the first setup steps are not done, with how many are left. See <a href="#setupguide">the setup guide</a>.</dd>
+  <dt>finish setup</dt><dd>shows only while the first setup steps are not done, with the number of steps that remain. See <a href="#setupguide">the setup guide</a>.</dd>
   <dt>search settings</dt><dd>find any row as you type</dd>
 </dl>
 <h3>look</h3>
@@ -771,12 +781,12 @@ It works as the desktop wallpaper and on the lock screen. Use <code>lockscreen {
 </dl>
 <h3>system</h3>
 <dl class="keys">
-  <dt>home and apps</dt><dd>top bar, status bar, app dock, rotation, app order, open the only match, loop pages, app view tabs, apps open on, contacts in search and chosen people (pro), pull down, notifications, lock gesture, notification badges, quick actions (one list of switches that flip in place), real visualizer, hidden apps, private space (shown or hidden, Android 15 and later), app shelf labels, icon pack, icon size, hide passwords, how windows share the page, home button, top bar items, lock layout, link devices, text editor, editor look</dd>
+  <dt>home and apps</dt><dd>top bar, status bar, app dock, rotation, app order, open the only match, loop pages, app view tabs, apps open on, contacts in search and chosen people (pro), pull down, notifications, lock gesture, notification badges, quick actions, real visualizer, hidden apps, private space, app shelf labels, icon pack, icon size, hide passwords, how windows share the page, home button, top bar items, lock layout, link devices, text editor, editor look. Quick actions is one list of switches that flip in place. You can show or hide private space on Android 15 and later.</dd>
   <dt>clock and weather</dt><dd>clock, units, weather places, calendar app</dd>
-  <dt>pull down</dt><dd>since 3.26 a row on the settings page: what the pull opens, <code>two step pull</code>, <code>notification tabs</code>, <code>app filters</code> and the windows on the sheet. See <a href="#pulldown">pull down</a>.</dd>
+  <dt>pull down</dt><dd>since 3.26 a row on the settings page. It has what the pull opens, <code>two step pull</code>, <code>notification tabs</code>, <code>app filters</code> and the windows on the sheet. See <a href="#pulldown">pull down</a>.</dd>
   <dt>lock screen and saver</dt><dd><a href="#lock">lock screen</a> and <a href="#saver">screen saver</a></dd>
   <dt>tour and gestures</dt><dd>tour, gestures, setup guide</dd>
-  <dt>keyglow keyboard</dt><dd>Keyglow, our keyboard, one tap away on Google Play. It can take your wallpaper picture, glass and rounding along with the theme. Fileglow, the file manager, can take your theme too.</dd>
+  <dt>keyglow keyboard</dt><dd>Keyglow, our keyboard, is one tap away on Google Play. Keyglow can take your wallpaper picture, glass and rounding along with the theme. Fileglow, the file manager, can take your theme too.</dd>
   <dt>config file</dt><dd>hyprtile.conf, right on the settings page since 3.25. It no longer sits under <code>for ricers</code>, which holds all settings, sync with omarchy and termux.</dd>
 </dl>
 <h3>pro</h3>
@@ -796,18 +806,20 @@ It works as the desktop wallpaper and on the lock screen. Use <code>lockscreen {
   <dt>about</dt><dd>the version, and this user guide</dd>
   <dt>reset to defaults</dt><dd>the last row of help, see <a href="#reset">reset</a></dd>
 </dl>
-<p>Any row that is simply on or off, like <code>loop pages</code> or <code>app view tabs</code>, is drawn as a switch, so its state shows where you set it.</p>
-<p><code>rate us</code> sits in the main menu just above help: rate Hyprtile on Google Play, or tell us what is wrong. After a few good starts, never on the first, Google Play may show its own short rating sheet, at most once in 60 days.</p>
+<p>Any row that is only on or off, like <code>loop pages</code> or <code>app view tabs</code>, is a switch. Its state shows where you set it.</p>
+<p><code>rate us</code> sits in the main menu just above help: rate Hyprtile on Google Play, or tell us what is wrong. After a few good starts, Google Play can show its own short rating sheet. It never shows on the first start. It shows at most once in 60 days.</p>
 <p>New rows elsewhere: <code>clock font</code> (block, round, led, ascii, shade and round led) is in the <code>fine tune</code> of the look. <code>date</code> in <code>clock and weather</code> sets how the date reads. <code>hidden apps</code> in <code>settings</code> and <code>home</code> bring a hidden app back. <code>hinge gap</code> is in the <code>fine tune</code> of home. It keeps every window off the fold on a two screen phone. Work profile apps say "(work)".</p>
-<p id="foldable">On a foldable, the folded and the open screen each keep their own pages and windows, with their own places, sizes and splits. The first time you fold the phone, the folded screen starts as a copy of the open screen.
-After that, a change on one screen does not change the other. While you edit, a short note says which layout you change. In <code>hyprtile.conf</code> the folded screen has its own <code>folded_workspace</code> and <code>folded_split</code> lines (see <a href="config.html#s-top">workspace and split lines</a>). If you turn the open screen, it keeps its layout and Hyprtile only changes the size. Every window stays where you put it (since 3.08). Since 3.09 one more rule applies.
-You can save a turned layout before 3.08. The open screen of an unfolded foldable can then turn. In this case the turned layout does not replace the own layout of the page. Phones and tablets that turn keep their own turned layouts as before.
+<p id="foldable">On a foldable, the folded screen and the open screen each keep their own pages and windows. Each screen has its own places, sizes and splits. The first time you fold the phone, the folded screen starts as a copy of the open screen.
+After that, a change on one screen does not change the other.</p>
+<p>While you edit, a short note says which layout you change. In <code>hyprtile.conf</code> the folded screen has its own <code>folded_workspace</code> and <code>folded_split</code> lines. See <a href="config.html#s-top">workspace and split lines</a>.</p>
+<p>If you turn the open screen, it keeps its layout. Hyprtile only changes the size. Every window stays where you put it (since 3.08). Since 3.09 one more rule applies.</p>
+<p>You can save a turned layout before 3.08. The open screen of an unfolded foldable can then turn. In this case the turned layout does not replace the own layout of the page. Phones and tablets that turn keep their own turned layouts as before.
 A phone that you turn on its side still packs the page for the wide screen. On the short cover screen the windows stay above the keyboard and its toolbar. Phones that do not fold work as before.</p>
 <h3>support the developer</h3>
-<p>A short note says you can support Hyprtile if it helps you, then <code>insider</code>: an optional subscription of 0.99 a month through Google Play. It pays for bug fixes and the live feeds (weather, radar, the ISS, quakes and more). Insiders get new features before everyone else. Each one opens to every user on a set date.
-We read the bug reports and ideas of Insiders first. They also get an Insider mark in About with their date. Nothing free or in Pro ever moves behind it.
-The <a href="#browser">browser</a> window is the one thing for Insiders alone. It stays with Insider and does not come to pro. After you subscribe, the row says thank you and opens Google Play. There you can cancel any time.
-<code>about</code> is last. It shows the version and opens this user guide. One line under it says that Hyprtile has no server of its own, so we never see what it shows or fetches.</p>
+<p>A short note says you can support Hyprtile if it helps you. Then comes <code>insider</code>, an optional subscription of 0.99 a month through Google Play. It pays for bug fixes and the live feeds (weather, radar, the ISS, quakes and more). Insiders get new features before everyone else. Each new feature opens to every user on a set date.</p>
+<p>We read the bug reports and ideas of Insiders first. Insiders also get an Insider mark in About with their date. Nothing free or in Pro ever moves behind Insider.</p>
+<p>The <a href="#browser">browser</a> window is the one thing for Insiders alone. It stays with Insider and does not come to pro. After you subscribe, the row says thank you and opens Google Play. There you can cancel at any time.
+<code>about</code> is last. It shows the version and opens this user guide. One line under it says that Hyprtile has no server of its own. So we never see what it shows or fetches.</p>
 
 </section>
 
@@ -844,7 +856,7 @@ The <a href="#browser">browser</a> window is the one thing for Insiders alone. I
   <li>Contacts in search.</li>
   <li>29 more themes, night red among them, the 7 looks built on them, and the black page.</li>
 </ul>
-<p><code>restore purchase</code>, right under it in the menu, brings pro back on a new phone. Since 3.07 the menu stays open. The answer from Google Play shows under the restore row: pro restored, no pro on this google account, or why Play could not answer. If it says no pro on this google account, switch to the account you bought with in the Play Store and tap restore again.</p>
+<p><code>restore purchase</code>, right under it in the menu, brings pro back on a new phone. Since 3.07 the menu stays open. The answer from Google Play shows under the restore row. It is one of these: pro restored, no pro on this google account, or the reason why Play gave no answer. If it says no pro on this google account, switch to the account you bought with in the Play Store and tap restore again.</p>
 </section>
 <section class="tile " id="a11y" aria-labelledby="a11y-h"><div class="title" aria-hidden="true">27</div><h2 id="a11y-h">Accessibility</h2>
 
@@ -875,7 +887,7 @@ The <a href="#browser">browser</a> window is the one thing for Insiders alone. I
 </ul>
 <p>Hyprtile holds 23 permissions: 13 that Android asks you for, and 10 that it gives without asking. Every asked one is optional:</p>
 <dl class="keys">
-  <dt>location</dt><dd>weather for where you are, Hyprtile rounds the place to approximately 1 km before it sends it. A typed weather place works without it. Precise only for the gps window (pro), and that never leaves the phone.</dd>
+  <dt>location</dt><dd>weather for where you are. Hyprtile rounds the place to approximately 1 km before it sends it. A typed weather place works without it. Only the gps window (pro) uses the precise place, and that never leaves the phone.</dd>
   <dt>calendar</dt><dd>the calendar windows read your events on the phone. They write nothing</dd>
   <dt>notification access</dt><dd>the notifications window, badges and the music controls. Read on the phone, never sent.</dd>
   <dt>microphone</dt><dd>only for real audio bars in cava and cliamp: it reads how loud the music is. Hyprtile records, keeps and sends nothing.</dd>
