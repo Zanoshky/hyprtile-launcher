@@ -1,7 +1,7 @@
 {
   "app": "hyprtile",
   "file": "hyprtile.conf",
-  "version": "3.32",
+  "version": "3.33",
   "format": "Hyprland style: section { key = value }, # comments, one setting per line",
   "sections": [
     { "name": "", "about": "Top of the file. Lines with no section set the look of the whole phone." },
@@ -461,10 +461,10 @@
     { "section": "windows", "key": "life_ghosts", "group": "life", "kind": "bool", "default": "true", "about": "Dead cells leave a fading trace." },
     { "section": "windows", "key": "life_glow", "group": "life", "kind": "bool", "default": "true", "about": "Newborn cells glow." },
     { "section": "windows", "key": "life_ramp", "group": "life", "kind": "bool", "default": "true", "about": "Young cells bright, old ones settle." },
-    { "section": "windows", "key": "glyph_style", "group": "glyph", "kind": "word", "default": "round", "values": ["round", "square", "bare"], "about": "round square bare." },
+    { "section": "windows", "key": "glyph_style", "group": "glyph", "kind": "word", "default": "square", "values": ["round", "square", "bare"], "about": "square round bare." },
     { "section": "windows", "key": "glyph_glow", "group": "glyph", "kind": "bool", "default": "true", "about": "Bright dots glow." },
     { "section": "windows", "key": "glyph_fade", "group": "glyph", "kind": "bool", "default": "true", "about": "Dots ease on and off like leds." },
-    { "section": "windows", "key": "glyph_sweep", "group": "glyph", "kind": "bool", "default": "true", "about": "A dot sweeps the rim each second." },
+    { "section": "windows", "key": "glyph_sweep", "group": "glyph", "kind": "bool", "default": "true", "about": "A dot runs round the edge each second." },
     { "section": "windows", "key": "sea_style", "group": "sea", "kind": "word", "default": "waves", "values": ["waves", "surf", "calm"], "about": "waves surf calm." },
     { "section": "windows", "key": "sea_foam", "group": "sea", "kind": "bool", "default": "true", "about": "Whitecaps on the crests." },
     { "section": "windows", "key": "sea_glow", "group": "sea", "kind": "bool", "default": "true", "about": "The wave height glows." },

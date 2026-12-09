@@ -1,4 +1,4 @@
-# hyprtile.conf reference for Hyprtile 3.32
+# hyprtile.conf reference for Hyprtile 3.33
 # Hyprland style: section { key = value }, # comments, one setting per line.
 # Every option is shown as key = default, with its kind, range and meaning above it.
 # An option that is not in your file keeps its default. An option marked unset has no default value.
@@ -1272,13 +1272,13 @@ windows {
     # on or off. Young cells bright, old ones settle.
     life_ramp = true
     # ---- glyph ----
-    # one of the words, round, square, bare. round square bare.
-    glyph_style = round
+    # one of the words, round, square, bare. square round bare.
+    glyph_style = square
     # on or off. Bright dots glow.
     glyph_glow = true
     # on or off. Dots ease on and off like leds.
     glyph_fade = true
-    # on or off. A dot sweeps the rim each second.
+    # on or off. A dot runs round the edge each second.
     glyph_sweep = true
     # ---- sea ----
     # one of the words, waves, surf, calm. waves surf calm.
