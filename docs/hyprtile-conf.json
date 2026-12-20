@@ -1,7 +1,7 @@
 {
   "app": "hyprtile",
   "file": "hyprtile.conf",
-  "version": "3.34",
+  "version": "3.42",
   "format": "Hyprland style: section { key = value }, # comments, one setting per line",
   "sections": [
     { "name": "", "about": "Top of the file. Lines with no section set the look of the whole phone." },
@@ -52,6 +52,7 @@
     { "section": "general", "key": "rotation", "group": "", "kind": "word", "default": "system", "values": ["system", "portrait", "landscape", "auto"], "about": "Whether home turns. system follows your auto rotate. auto always turns." },
     { "section": "general", "key": "hinge_gap", "group": "", "kind": "text", "default": "auto", "about": "Two screen phones: the gap kept over the hinge. auto, off, or a size in dp from 8 to 80." },
     { "section": "general", "key": "lock_layout", "group": "", "kind": "bool", "default": "true", "about": "true: sizes and places change only in edit mode. Hold an empty spot to edit." },
+    { "section": "general", "key": "undo_close", "group": "", "kind": "bool", "default": "true", "about": "true: removing a window shows a removed, undo line for 6 seconds. false: it just closes." },
     { "section": "general", "key": "clock", "group": "", "kind": "word", "default": "phone", "values": ["phone", "12h", "24h"], "about": "The clock format everywhere. phone follows Android." },
     { "section": "general", "key": "units", "group": "", "kind": "word", "default": "c", "values": ["c", "f"], "about": "The temperature unit: c or f." },
     { "section": "general", "key": "date", "group": "", "kind": "text", "default": "auto", "about": "The date format. auto, or a pattern like %A %e %B, %e %b %Y, %b %e %Y, %d.%m.%Y, %m/%d/%Y, %Y-%m-%d." },

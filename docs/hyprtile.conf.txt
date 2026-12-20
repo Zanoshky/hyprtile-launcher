@@ -1,4 +1,4 @@
-# hyprtile.conf reference for Hyprtile 3.34
+# hyprtile.conf reference for Hyprtile 3.42
 # Hyprland style: section { key = value }, # comments, one setting per line.
 # Every option is shown as key = default, with its kind, range and meaning above it.
 # An option that is not in your file keeps its default. An option marked unset has no default value.
@@ -92,6 +92,9 @@ general {
     hinge_gap = auto
     # on or off. true: sizes and places change only in edit mode. Hold an empty spot to edit.
     lock_layout = true
+    # on or off. true: removing a window shows a removed, undo line for 6 seconds. false: it just
+    # closes.
+    undo_close = true
     # one of the words, phone, 12h, 24h. The clock format everywhere. phone follows Android.
     clock = phone
     # one of the words, c, f. The temperature unit: c or f.
