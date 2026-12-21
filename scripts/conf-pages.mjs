@@ -581,6 +581,8 @@ function pageHtml() {
 <meta name="description" content="${esc(desc)}">
 <meta name="theme-color" content="${esc(themeColor)}">
 <meta property="og:title" content="Config editor and reference · ${esc(siteTitle)}">
+<meta property="og:url" content="${esc(pageUrl)}">
+<link rel="canonical" href="${esc(pageUrl)}">
 <meta property="og:description" content="${esc(desc)}">
 ${ogImage ? '<meta property="og:image" content="' + esc(ogImage) + '">\n' : ''}${iconHref}
 <link rel="stylesheet" href="style.css">
