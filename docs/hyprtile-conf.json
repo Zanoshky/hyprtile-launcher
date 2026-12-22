@@ -1,7 +1,7 @@
 {
   "app": "hyprtile",
   "file": "hyprtile.conf",
-  "version": "3.43",
+  "version": "3.44",
   "format": "Hyprland style: section { key = value }, # comments, one setting per line",
   "sections": [
     { "name": "", "about": "Top of the file. Lines with no section set the look of the whole phone." },
