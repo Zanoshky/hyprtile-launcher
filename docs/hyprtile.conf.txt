@@ -1,4 +1,4 @@
-# hyprtile.conf reference for Hyprtile 3.42
+# hyprtile.conf reference for Hyprtile 3.43
 # Hyprland style: section { key = value }, # comments, one setting per line.
 # Every option is shown as key = default, with its kind, range and meaning above it.
 # An option that is not in your file keeps its default. An option marked unset has no default value.
@@ -259,6 +259,10 @@ bar {
     opacity = 0.5
     # one of the words, show, hide. Android's own status bar on top.
     status_bar = hide
+    # one of the words, off, fade, solid. What sits behind three button navigation. off lets the
+    # picture run under the buttons, fade lets the theme's background rise from the edge, solid puts
+    # the buttons on a band of it.
+    nav_band = off
     # one of the words, show, hide. An app dock along the bottom.
     dock = hide
     # whole number, 3 to 10. The number of apps in the dock.

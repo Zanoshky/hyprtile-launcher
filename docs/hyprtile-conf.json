@@ -1,7 +1,7 @@
 {
   "app": "hyprtile",
   "file": "hyprtile.conf",
-  "version": "3.42",
+  "version": "3.43",
   "format": "Hyprland style: section { key = value }, # comments, one setting per line",
   "sections": [
     { "name": "", "about": "Top of the file. Lines with no section set the look of the whole phone." },
@@ -97,6 +97,7 @@
     { "section": "bar", "key": "workspace_names", "group": "", "kind": "word", "default": "active", "values": ["active", "all", "off"], "about": "Pills with a name show it: for the page on show, for all pages, or never." },
     { "section": "bar", "key": "opacity", "group": "", "kind": "float", "default": "0.5", "min": 0, "max": 1, "about": "Bar opacity. 0 is clear and 1 is solid." },
     { "section": "bar", "key": "status_bar", "group": "", "kind": "word", "default": "hide", "values": ["show", "hide"], "about": "Android's own status bar on top." },
+    { "section": "bar", "key": "nav_band", "group": "", "kind": "word", "default": "off", "values": ["off", "fade", "solid"], "about": "What sits behind three button navigation. off lets the picture run under the buttons, fade lets the theme's background rise from the edge, solid puts the buttons on a band of it." },
     { "section": "bar", "key": "dock", "group": "", "kind": "word", "default": "hide", "values": ["show", "hide"], "about": "An app dock along the bottom." },
     { "section": "bar", "key": "dock_apps", "group": "", "kind": "int", "default": "5", "min": 3, "max": 10, "about": "The number of apps in the dock." },
     { "section": "bar", "key": "dock_fill", "group": "", "kind": "bool", "default": "true", "about": "Fill the slots after your own apps with the ones you open most." },
