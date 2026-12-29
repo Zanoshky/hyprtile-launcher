@@ -797,7 +797,8 @@ windows {
     # on or off. The time left ticks each second.
     countdown_seconds = true
     # ---- wordclock ----
-    # one of the words, auto, english, deutsch. english, deutsch, or auto for the phone's language.
+    # one of the words, auto, english, deutsch, espanol, francais, italiano, indonesia. english,
+    # deutsch, espanol, francais, italiano, indonesia, or auto for the phone's language.
     wordclock_language = auto
     # on or off. New words light up letter by letter.
     wordclock_ignite = true

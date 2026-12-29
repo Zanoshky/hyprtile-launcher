@@ -255,7 +255,7 @@
     { "section": "windows", "key": "countdown_glow", "group": "countdown", "kind": "bool", "default": "true", "about": "Glowing digits." },
     { "section": "windows", "key": "countdown_dots", "group": "countdown", "kind": "bool", "default": "true", "about": "A dot for each day or week of the wait." },
     { "section": "windows", "key": "countdown_seconds", "group": "countdown", "kind": "bool", "default": "true", "about": "The time left ticks each second." },
-    { "section": "windows", "key": "wordclock_language", "group": "wordclock", "kind": "word", "default": "auto", "values": ["auto", "english", "deutsch"], "about": "english, deutsch, or auto for the phone's language." },
+    { "section": "windows", "key": "wordclock_language", "group": "wordclock", "kind": "word", "default": "auto", "values": ["auto", "english", "deutsch", "espanol", "francais", "italiano", "indonesia"], "about": "english, deutsch, espanol, francais, italiano, indonesia, or auto for the phone's language." },
     { "section": "windows", "key": "wordclock_ignite", "group": "wordclock", "kind": "bool", "default": "true", "about": "New words light up letter by letter." },
     { "section": "windows", "key": "wordclock_shimmer", "group": "wordclock", "kind": "bool", "default": "true", "about": "A shimmer over the letters each minute." },
     { "section": "windows", "key": "aurora_sway", "group": "aurora", "kind": "bool", "default": "true", "about": "The curtain sways." },
