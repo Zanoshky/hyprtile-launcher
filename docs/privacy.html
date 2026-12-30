@@ -54,7 +54,7 @@
 <li>The app sends the coordinates over an encrypted connection to <a href="https://open-meteo.com/">Open Meteo</a> (<span style="white-space:nowrap">api.open-meteo.com</span>). This free weather service returns the forecast. Open Meteo needs no account or key. Their own privacy terms apply to that request.</li>
 <li>To show the name of your town, the app passes the coordinates to the geocoder built into Android. Your phone's system provides it (usually Google).</li>
 </ul>
-<p>We do not receive, store or see your location. Instead of location access, you can type a city in settings. Then the app sends only that city name to Open Meteo (<span style="white-space:nowrap">geocoding-api.open-meteo.com</span>), one time, to find its coordinates. The app then fetches the forecast for that city. If you use neither, the weather window stays empty and the app sends nothing.</p>
+<p>We do not receive, store or see your location. Instead of location access, you can type a city in settings. Then the app sends only that city name to Open Meteo (<span style="white-space:nowrap">geocoding-api.open-meteo.com</span>), one time, to find its coordinates. The app then fetches the forecast for that city. If you use neither, the weather window shows the weather of a large city in the time zone of your phone, as a sample. For that, the app sends only the coordinates of that city, not yours.</p>
 </section>
 <section class="tile" id="link-theme-sync-with-your-own-devices" aria-labelledby="link-theme-sync-with-your-own-devices-h"><div class="title" aria-hidden="true">link: theme sync with your own devices</div><h2 id="link-theme-sync-with-your-own-devices-h">Link: theme sync with your own devices</h2>
 <p>This applies only if you turn on <strong>link</strong> in the settings. Link is off until you turn it on. Link keeps the theme in step between your own phones and computers on the same wifi, the way KDE Connect does.</p>
@@ -64,6 +64,16 @@
 <li>The app talks only to devices that you paired. To pair, you compare a six digit code on both screens. The app sends those devices the theme name, a few theme colours and the opacity setting. It takes the same from them.</li>
 <li>Everything goes directly between your devices on your own network. The app sends nothing over the internet. Nothing reaches us. A key that only your paired devices share signs the messages.</li>
 <li>To stop, turn link off or forget a device in the link menu. If you uninstall the app, it removes the pairing keys. Android backups leave the keys out, so they never leave this phone.</li>
+</ul>
+</section>
+<section class="tile" id="looks-and-links-optional" aria-labelledby="looks-and-links-optional-h"><div class="title" aria-hidden="true">looks, links and your own windows (optional)</div><h2 id="looks-and-links-optional-h">Looks, links and your own windows (optional)</h2>
+<p>This applies only if you use one of these. The app never connects on its own. As with any visit to a website, each server sees your IP address. The app sends no account, name or other data.</p>
+<ul class="dots">
+<li><strong>Ask for a look.</strong> The app sends nothing. It gives a text to the app that you pick in the share sheet. The text has your sentence, the list of look options and your look now. It has no places, notes, feeds, apps or accounts. The terms of the app that you pick apply. The app reads the clipboard only when you tap paste the answer.</li>
+<li><strong>Share this look.</strong> The look is inside the link itself, after the # mark. A browser does not send that part to the server. We do not receive it.</li>
+<li><strong>Rice store.</strong> When you open it, the app gets the list of looks from GitHub Pages (<span style="white-space:nowrap">zanoshky.github.io</span>). When you publish a look, the browser opens GitHub. You send it there yourself. Your look and your GitHub name become public.</li>
+<li><strong>Paste a theme link.</strong> The app gets one file, colors.toml, from GitHub (<span style="white-space:nowrap">raw.githubusercontent.com</span>).</li>
+<li><strong>Your own windows.</strong> The app connects over an encrypted connection to the address that you type, only while the window is on screen. The text and the last values stay in the private storage of the app.</li>
 </ul>
 </section>
 <section class="tile" id="radio-optional" aria-labelledby="radio-optional-h"><div class="title" aria-hidden="true">radio (optional)</div><h2 id="radio-optional-h">Radio (optional)</h2>
