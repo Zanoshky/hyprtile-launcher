@@ -266,6 +266,20 @@
   <li><b>move to workspace:</b> Pick another page, or a new one. You can also drag the window there. In edit mode, drag it to the left or right side of the screen and wait half a second. The page turns and the window comes with you. Let go where you want it (3.52).</li>
   <li><b>replace with:</b> Turn this window into any other kind of window. It can also be an Android widget. The new window keeps the same place and size. See <a href="#replace">replace with</a>.</li>
 </ul>
+<h3 id="wincolour">A colour for each window</h3>
+<p>Every window can have a colour of its own (3.57). Do these steps:</p>
+<ol>
+  <li>Hold the window and let go.</li>
+  <li>Tap <code>options</code>.</li>
+  <li>Tap <code>colour</code> to step on. Tap the left side to step back.</li>
+</ol>
+<p>The colours are red, orange, yellow, green, cyan, blue, purple and pink. <code>mix</code> gives each kind of text its own colour. <code>auto</code> goes back to the colour of the theme. The border and the glow of the window change too.</p>
+<p>The colour is for this kind of window, on every page. App shelves and Android widgets do not have this row. Themes with one ink, like night red and eink, hide it.</p>
+<p>All colours are one line in <code>hyprtile.conf</code>. A look that you share carries it:</p>
+<pre class="conf" tabindex="0" aria-label="Window colours line">windows {
+    window_colours = wordclock:mix, weather:blue
+}</pre>
+<div class="pair"><figure><div class="phone"><img src="img/window-colour-menu.webp" width="540" height="1200" loading="lazy" alt="The options of the word clock. The colour row reads orange, and the word clock above it is orange."></div><figcaption>the colour row</figcaption></figure><figure><div class="phone"><img src="img/window-colour.webp" width="540" height="1200" loading="lazy" alt="A home with an orange word clock. The weather and moon windows keep the blue of the theme."></div><figcaption>one window in orange</figcaption></figure></div>
 <h3 id="winfocus">Where the menu opens</h3>
 <p>The menu opens as a sheet on the other side of the window. The sheet is only as tall as its rows. Its sides line up with the window borders. The rest of the screen blurs. Only the window that you edit stays sharp.</p>
 <p>You see the change when you tap. A tap outside the sheet closes it. The ‹ in the title goes up one menu.</p>
@@ -650,7 +664,7 @@ Tap the cross to remove a toggle. Add one from the tray. Drag to change the orde
 <div class="pair"><figure><div class="phone"><img src="img/look-pastel-haze.webp" width="540" height="1200" loading="lazy" alt="The pastel haze look shows a violet clock. The clock sits over a lilac and pink gradient. The windows are dark and rounded."></div><figcaption>pastel haze</figcaption></figure><figure><div class="phone"><img src="img/look-midnight-bloom.webp" width="540" height="1200" loading="lazy" alt="The midnight bloom look is a mesh look in violet and pink."></div><figcaption>midnight bloom</figcaption></figure><figure><div class="phone"><img src="img/look-peach-fizz.webp" width="540" height="1200" loading="lazy" alt="The peach fizz look is a mesh look in warm sunset colours."></div><figcaption>peach fizz</figcaption></figure></div>
 <div class="pair"><figure><div class="phone"><img src="img/look-mint-frost.webp" width="540" height="1200" loading="lazy" alt="The mint frost look is a mesh look in aurora green."></div><figcaption>mint frost</figcaption></figure><figure><div class="phone"><img src="img/look-onyx-gold.webp" width="540" height="1200" loading="lazy" alt="The onyx gold look is a mesh look in black and old gold."></div><figcaption>onyx gold</figcaption></figure></div>
 <h3>The themes</h3>
-<p>There are 40 themes, each in its own original colours. The 6 mesh themes come first, one for each mesh look, and 34 more follow. The house looks are hyper, synthwave, cyberpunk, vaporwave, outrun, borealis, sunset, toxic, ice, blood moon, deep ocean, sakura, navy, forest, cream and eink. Eink is grey ink on paper. These are the themes people use most: Tokyo Night, Catppuccin Mocha and Latte, Gruvbox, Nord, Rose Pine, Everforest, Kanagawa, Dracula, GitHub Dark, One Dark, Monokai, Solarized Dark, Night Owl, Ayu Mirage, Palenight, Matte Black, Osaka Jade and Ristretto.</p>
+<p>There are 41 themes, each in its own original colours. The 6 mesh themes come first, one for each mesh look, and 35 more follow. Prism (3.57) is a theme of many colours: values, labels and marks each have their own. The house looks are hyper, synthwave, cyberpunk, vaporwave, outrun, borealis, sunset, toxic, ice, blood moon, deep ocean, sakura, navy, forest, cream and eink. Eink is grey ink on paper. These are the themes people use most: Tokyo Night, Catppuccin Mocha and Latte, Gruvbox, Nord, Rose Pine, Everforest, Kanagawa, Dracula, GitHub Dark, One Dark, Monokai, Solarized Dark, Night Owl, Ayu Mirage, Palenight, Matte Black, Osaka Jade and Ristretto.</p>
 <p>With pro, you get 29 more themes under <code>pro themes</code>. These are the themes: pure black, pure white, gold, ember, jade, orchid, rose gold, blueprint, dune, nebula, miami, glacier, c64, c128 and night red. The top rice variants are gruvbox material, rose pine moon and dawn, tokyo night storm and moon, kanagawa dragon, catppuccin frappe, oxocarbon, synthwave 84, monokai pro, flexoki light, lumon, cyberdream, hackerman and ethereal. Night red uses only reds on black, like an astronomy app. Your eyes keep their dark sight.</p>
 <h3 id="daynight">Day and night</h3>
 <p>The theme can change by itself. One theme shows by day, and another shows by night. Open the menu. Then tap <code>fine tune</code>, then <code>day and night</code>:</p>
@@ -715,7 +729,7 @@ Tap the cross to remove a toggle. Add one from the tray. Drag to change the orde
 </section>
 <section class="tile " id="own" aria-labelledby="own-h"><div class="title" aria-hidden="true">19c</div><h2 id="own-h">Your own windows</h2>
 <p>You can build a window from a web address that answers JSON. Search for "own" in settings, or find it where you add a window. Start with one of the three samples. Then change the text.</p>
-<pre><code>own river {
+<pre class="conf" tabindex="0" aria-label="A window of your own as text">own river {
     source = https://example.org/river.json
     every = 30m
     title = river
@@ -723,7 +737,7 @@ Tap the cross to remove a toggle. Add one from the tray. Drag to change the orde
     bar = {level} / 600
     line = {history}
     note = updated {time}
-}</code></pre>
+}</pre>
 <ul class="dots">
 <li><strong>source</strong> is an https address, or <code>phone</code> for battery, storage and unread, or <code>tap</code> for a counter that you tap.</li>
 <li><strong>every</strong> is the time between two reads, from 5m to 24h. The window reads only while you see it.</li>
